@@ -4,7 +4,6 @@ import type { CladeTableData } from './types';
 import { mapObject } from '~/utils/object';
 import Plot from './Plot';
 import useResizeObserver from '~/utils/useResizeObserver';
-import { sum } from '~/utils/numbers';
 import { groupByKey } from '~/utils/collections';
 
 interface Props<T extends Record<string, ReactNode> = Record<string, ReactNode>> {
@@ -20,15 +19,12 @@ const Container = styled.div<{
   padding: 2px 0;
 
   & :where(& > table) {
+    border-collapse: collapse;
+    border-spacing: 0;
     line-height: 1;
     white-space: nowrap;
 
-    & td {
-      vertical-align: middle;
-    }
-
     & td:has(> svg.cladogram) {
-      border-right: 1px dashed var(--clr-line);
       min-width: ${props => props.cladogramWidth}px;
     }
 
@@ -41,7 +37,8 @@ const Container = styled.div<{
 
     & tbody {
       & td {
-        border-right: 1px dashed var(--clr-line);
+        line-height: 0;
+        padding: 0;
 
         &.cladogram-col,
         &.name-col {
@@ -82,12 +79,12 @@ const CladeTable = <T extends Record<string, ReactNode> = Record<string, ReactNo
   };
   const svgId = React.useId();
 
-  const [leafNodeRowHeights, setLeafNodeRowHeights] = React.useState<number[]>([]);
-
   const treeDepth = Math.max(...Object.values(data.nodes).map(node => node.depth));
   const vizWidth = (treeDepth + 0.5) * CLADE_NODE_DISTANCE;
   const leafCount = Math.max(...Object.values(data.nodes).map(node => node.leafCount));
-  const vizHeight = sum(leafNodeRowHeights) || leafCount * opts.defaultRowHeight;
+
+  const [vizHeight, setVizHeight] = React.useState(leafCount * opts.defaultRowHeight || 0);
+  const [rowCenters, setRowCenters] = React.useState<number[]>([]);
 
   const { parsedNodes, parsedEdges } = React.useMemo(() => {
     const edgesBySource = groupByKey(Object.values(data.edges), 'source');
@@ -97,11 +94,7 @@ const CladeTable = <T extends Record<string, ReactNode> = Record<string, ReactNo
       nodeYLevels[node.depth]++;
 
       let y = (nodeYLevels[node.depth] - 0.5) * opts.defaultRowHeight;
-      if (node.leafCount === 1) {
-        const currRowHeight = leafNodeRowHeights[nodeYLevels[node.depth] - 1];
-        const cumulativeRowHeight = sum(leafNodeRowHeights.slice(0, nodeYLevels[node.depth]));
-        y = cumulativeRowHeight - currRowHeight / 2 || y;
-      }
+      if (node.leafCount === 1) y = rowCenters[nodeYLevels[node.depth] - 1] ?? y;
 
       const x = treeDepth * CLADE_NODE_DISTANCE;
       const outgoingEdges = edgesBySource[nodeId];
@@ -124,20 +117,32 @@ const CladeTable = <T extends Record<string, ReactNode> = Record<string, ReactNo
       });
 
     return { parsedNodes, parsedEdges: data.edges };
-  }, [data.edges, data.nodes, opts.defaultRowHeight, treeDepth, leafNodeRowHeights]);
+  }, [data.edges, data.nodes, opts.defaultRowHeight, rowCenters, treeDepth]);
+
+  const leafNodes = Object.values(parsedNodes).filter(node => node.depth === 1);
 
   const handleTbodyResize = React.useCallback<ResizeObserverCallback>(entries => {
     if (!entries?.length) return;
 
     const [{ target: tbody }] = entries;
     const trows = tbody.querySelectorAll('tr');
+    const tbodyRect = tbody.getBoundingClientRect();
 
-    const heights = Array.from(trows).map(tr => tr.getBoundingClientRect().height || 0);
-    setLeafNodeRowHeights(heights);
+    const centers = Array.from(trows).map(tr => {
+      const r = tr.getBoundingClientRect();
+      return r.top - tbodyRect.top + r.height / 2;
+    });
+    setRowCenters(prevCenters => {
+      const isDirty =
+        prevCenters.length !== centers.length ||
+        prevCenters.some((center, i) => center !== centers[i]);
+
+      return isDirty ? centers : prevCenters;
+    });
+
+    setVizHeight(tbodyRect.height);
   }, []);
   const tbodyRef = useResizeObserver<HTMLTableSectionElement>(handleTbodyResize);
-
-  const leafNodes = Object.values(parsedNodes).filter(node => node.depth === 1);
 
   if (leafNodes.length < 2) return 'No data to render.';
   return (
@@ -158,6 +163,7 @@ const CladeTable = <T extends Record<string, ReactNode> = Record<string, ReactNo
               <svg
                 className="cladogram"
                 id={svgId}
+                height={vizHeight}
                 width={vizWidth}
                 viewBox={`0 0 ${vizWidth} ${vizHeight}`}
               >

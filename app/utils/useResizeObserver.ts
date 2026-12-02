@@ -1,4 +1,4 @@
-import React from "react";
+import React from 'react';
 
 /**
  * ResizeObservers trigger a callback every time an element is resized.

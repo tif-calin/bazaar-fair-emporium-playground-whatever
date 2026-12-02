@@ -9,7 +9,7 @@ import type { CladeTableData } from '../types';
 
 const ScrollContainer = styled.div`
   display: flex;
-  overflow: auto;
+  overflow-y: hidden;
   padding: 2px 0;
 `;
 

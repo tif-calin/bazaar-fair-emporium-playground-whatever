@@ -25,12 +25,13 @@ const Page = styled.div`
   --msr-input-height: 28px;
 
   background-image: url("data:image/svg+xml;base64,${bgSvg}");
+  background-repeat: repeat;
   display: flex;
    align-items: center;
    flex-direction: column;
    gap: 0.5rem;
   margin: auto;
-  min-height: calc(100vh - 2rem);
+  min-height: 100vh;
   padding: 1rem;
   position: relative;
 
@@ -88,10 +89,11 @@ const IMPLEMENTATIONS = {
 const ImplementationSelector = styled.ul`
   display: flex;
    gap: 1rem;
+  list-style: none;
+  max-width: 100%;
   overflow-x: auto;
   padding: 2px;
   position: relative;
-  max-width: 100%;
 
   & > .implementation-option {
     border: 1px solid var(--clr-line);
