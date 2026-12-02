@@ -50,7 +50,8 @@ const RelatedAndWellKnownSpeciesForm = ({
 
       setIsLoading(true);
       setSavedLatinName(latinName || '');
-      setSearchParams({ ...searchParams, latinName });
+      searchParams.set('latinName', latinName);
+      setSearchParams(searchParams);
       const { newick, csv } = await withInMemoryCache(orchestrateInducedTree, latinName, {
         oneZoomApiKey,
         oneZoomMaxQuery: oneZoomApiKey === '0' ? 100 : 3_270,
@@ -63,7 +64,7 @@ const RelatedAndWellKnownSpeciesForm = ({
   );
 
   return (
-    <FormContainer id={formId} action={handleFormAction}>
+    <FormContainer id={formId} action={handleFormAction} method="post">
       <Input
         defaultValue={urlLatinName || savedLatinName}
         kind="text"

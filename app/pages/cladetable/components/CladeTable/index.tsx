@@ -25,7 +25,18 @@ const Container = styled.div<{
     white-space: nowrap;
 
     & td:has(> svg.cladogram) {
+      box-sizing: content-box;
       min-width: ${props => props.cladogramWidth}px;
+      padding: 0;
+      vertical-align: top;
+
+      & svg.cladogram {
+          position: absolute;
+          top: 0;
+          left: 0;
+          display: block;
+          max-width: none;
+      }
     }
 
     & thead td:not(:empty) {
@@ -36,10 +47,14 @@ const Container = styled.div<{
     }
 
     & tbody {
-      & td {
-        line-height: 0;
-        padding: 0;
+      & a { text-decoration: none; }
 
+      & tr.collapsed-row {
+        height: 6px;
+        & td * { display: none; }
+      }
+
+      & td {
         &.cladogram-col,
         &.name-col {
           position: sticky;
@@ -133,6 +148,7 @@ const CladeTable = <T extends Record<string, ReactNode> = Record<string, ReactNo
       return r.top - tbodyRect.top + r.height / 2;
     });
     setRowCenters(prevCenters => {
+      return centers;
       const isDirty =
         prevCenters.length !== centers.length ||
         prevCenters.some((center, i) => center !== centers[i]);
@@ -163,7 +179,6 @@ const CladeTable = <T extends Record<string, ReactNode> = Record<string, ReactNo
               <svg
                 className="cladogram"
                 id={svgId}
-                height={vizHeight}
                 width={vizWidth}
                 viewBox={`0 0 ${vizWidth} ${vizHeight}`}
               >
