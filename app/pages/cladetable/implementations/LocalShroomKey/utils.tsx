@@ -66,8 +66,7 @@ export const generateMycomorphboxViz = async (
   DATA ||= (await import('./mycomorphbox-data.json')) as MycomorphboxData;
 
   // 2. Fetch data
-  const currentMonth = new Date().getMonth() + 12;
-  const months = [currentMonth - 1, currentMonth, currentMonth + 1].map(m => ((m + 12) % 12) + 1);
+  const months = getNeabyMonthsForINaturalist();
   const inatData = await getNearbySpecies({
     latitude,
     longitude,

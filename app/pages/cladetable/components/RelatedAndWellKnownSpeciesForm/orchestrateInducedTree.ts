@@ -139,6 +139,7 @@ export const orchestrateInducedTree = async (latinName: string, opts: Partial<Op
     wikidataIds,
     opentreeData,
     parent,
+    relatednessList,
     popularityList,
     popularityThreshold,
     popularKids,
