@@ -40,13 +40,26 @@ export const getNeabyMonthsForINaturalist = () => {
   return [currentMonth - 1, currentMonth, currentMonth + 1].map(m => ((m + 12) % 12) + 1);
 };
 
+type GenerateMycomorphboxVizOptions = {
+  radius: number;
+  trimSingleParents: boolean;
+};
+
 // TODO: figure out an automated way to handle this (culi)
 const ottidsThatCauseErrors = new Set(['1044745', '212213', '459131', '466871', '687148']);
-export const generateMycomorphboxViz = async (latitude: number, longitude: number) => {
+
+export const generateMycomorphboxViz = async (
+  latitude: number,
+  longitude: number,
+  options?: Partial<GenerateMycomorphboxVizOptions>
+) => {
   // 0. Setup opts
   const opts = {
+    /** Console logs the most observed iNat fungi species not included in this. */
+    logMissingSpecies: true,
     radius: 12,
     trimSingleParents: true,
+    ...options,
   };
 
   // 1. Load local data
@@ -102,6 +115,16 @@ export const generateMycomorphboxViz = async (latitude: number, longitude: numbe
     ['ottid', 'name', ...MORPHOLOGY_CATEGORIES],
     ...csvData.map(s => Object.values(s)),
   ]);
+
+  // TODO(culi): display this info in the UX along with why it failed?
+  if (opts.logMissingSpecies) {
+    const capturedSpeciesIds = new Set(csvData.map(s => s.inatid));
+    const missingTop50 = inatData.results
+      .slice(0, 50)
+      .filter(sp => !capturedSpeciesIds.has(`${sp.taxon.id}`))
+      .map(sp => sp.taxon.name);
+    console.log('missingTop50', missingTop50);
+  }
 
   const inducedSubtree = await getInducedSubtree(
     csvData.map(s => s.ottid),

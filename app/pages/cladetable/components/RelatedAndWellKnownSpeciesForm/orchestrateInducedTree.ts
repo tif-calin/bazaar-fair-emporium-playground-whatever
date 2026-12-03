@@ -42,6 +42,16 @@ const constructRelatednessRanking = async (parentOttId: string, locusOttId: stri
   return relatednessList;
 };
 
+const getStatistics = (values: number[]) => {
+  const total = sum(values);
+  const average = total / values.length;
+  const sumOfSquares = values.reduce((a, b) => a + Math.pow(b - average, 2), 0);
+  const variance = sumOfSquares / values.length;
+  const standardDeviation = Math.sqrt(variance);
+
+  return { average, standardDeviation };
+};
+
 type Opts = {
   /**
    * Not counting the locus node.
