@@ -2,7 +2,7 @@ import { styled } from '@linaria/react';
 import type { CladeTableData } from '../../components/CladeTable/types';
 import InlineIcon from './InlineIcon';
 import { unparseCsv } from '../../utils/csv';
-import { objectFromEntries } from '~/utils/object';
+import { filterObject, objectFromEntries, objectKeys } from '~/utils/object';
 import { tally } from '~/utils/collections';
 import { parseNewick, unparseNewick } from '../../utils/newick';
 import { trimUnnecessaryParents } from '../../components/PhylogeneticCladeTable/utils/prepareNewickTree';
@@ -24,8 +24,8 @@ export const MORPHOLOGY_CATEGORIES = [
   'sporePrintColor',
 ] as const;
 
-type MorphologyCategory = (typeof MORPHOLOGY_CATEGORIES)[number];
-type MorphologyTag = `${MorphologyCategory}:${string}`;
+export type MorphologyCategory = (typeof MORPHOLOGY_CATEGORIES)[number];
+export type MorphologyTag = `${MorphologyCategory}:${string}`;
 type MycomorphboxData = {
   pages: Record<
     string,
@@ -49,7 +49,7 @@ export const generateMycomorphboxViz = async (latitude: number, longitude: numbe
     trimSingleParents: true,
   };
 
-  // 1. Load data
+  // 1. Load local data
   DATA ||= (await import('./mycomorphbox-data.json')) as MycomorphboxData;
 
   // 2. Fetch data
@@ -130,7 +130,7 @@ export const generateMycomorphboxViz = async (latitude: number, longitude: numbe
 /**
  * See: https://en.wikipedia.org/wiki/Template:Mycomorphbox
  */
-const ICON_TO_TAG: Record<MorphologyTag, string> = {
+export const ICON_TO_TAG: Record<MorphologyTag, string> = {
   'capShape:campanulate': 'Campanulate_cap_icon',
   'capShape:conical': 'Conical_cap_icon',
   'capShape:convex': 'Convex_cap_icon',
@@ -247,8 +247,14 @@ const MorphologyCell = styled.div<{
 const PositionedIcon = styled.span<{
   positionIndex: number;
 }>`
-  position: ${p => (p.positionIndex ? 'absolute' : 'unset')};
+  filter: drop-shadow(0 0 1.25px var(--color-white));
+  position: ${p => (p.positionIndex ? 'absolute' : 'static')};
   left: ${p => (p.positionIndex ? `${p.positionIndex * 2}rem` : 'unset')};
+
+  & img {
+    height: 2rem;
+    width: 2rem;
+  }
 `;
 
 export const makePredefinedColumn = (
@@ -308,7 +314,7 @@ export const makePredefinedColumn = (
           if (typeof node.data?.[key] !== 'string') return null;
           const values = node.data?.[key].split(', ').toSorted();
           const keyVals =
-            tallies?.[key] && key !== 'howEdible'
+            tallies?.[key] && key !== 'howEdible' && key !== 'ecologicalType'
               ? Object.keys(tallies?.[key]).filter(tag => !!tag && tag !== 'not-applicable')
               : [];
           return (
@@ -318,7 +324,7 @@ export const makePredefinedColumn = (
                 const fileName = ICON_TO_TAG[tag];
                 const pathToIcon = fileName ? `/assets/mycoicons/${fileName}.png` : '';
 
-                let position = i;
+                let position = 0;
                 if (keyVals.length) position = keyVals.indexOf(tagVal);
                 if (tagVal === 'not-applicable') position = i;
 
