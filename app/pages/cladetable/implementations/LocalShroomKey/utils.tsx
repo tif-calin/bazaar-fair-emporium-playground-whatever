@@ -180,7 +180,7 @@ const ICON_TO_TAG: Record<MorphologyTag, string> = {
   'whichGills:subdecurrent': 'Subdecurrent_gills_icon2',
 };
 
-const COLUMN_LABELS: Record<MorphologyCategory, string> = {
+export const COLUMN_LABELS: Record<MorphologyCategory, string> = {
   hymeniumType: 'Hymenium',
   capShape: 'Cap Shape',
   whichGills: 'Gills',
@@ -238,8 +238,7 @@ const SporePrintCell = styled.div`
 const MorphologyCell = styled.div<{
   iconCount: number;
 }>`
-  display: flex;
-   align-items: center;
+  line-height: 0;
   font-size: 2rem;
   min-width: ${p => (p.iconCount || 1) * 2}rem;
   height: 2rem;

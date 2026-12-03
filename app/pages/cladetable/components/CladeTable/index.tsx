@@ -148,7 +148,6 @@ const CladeTable = <T extends Record<string, ReactNode> = Record<string, ReactNo
       return r.top - tbodyRect.top + r.height / 2;
     });
     setRowCenters(prevCenters => {
-      return centers;
       const isDirty =
         prevCenters.length !== centers.length ||
         prevCenters.some((center, i) => center !== centers[i]);
@@ -196,7 +195,7 @@ const CladeTable = <T extends Record<string, ReactNode> = Record<string, ReactNo
             ))}
           </tr>
           {leafNodes.slice(1).map(node => (
-            <tr key={node.id}>
+            <tr key={node.id} className={node.shouldCollapse ? 'collapsed-row' : ''}>
               {data.columns.map((col, colIndex) => (
                 <td key={col.key} className={colIndex ? '' : 'name-col'}>
                   {col.onRender ? col.onRender(node) : <div>{node.data?.[col.key]}</div>}

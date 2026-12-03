@@ -36,6 +36,7 @@ body {
   & button,
   & input[type=checkbox]:not(:disabled),
   & input[type=radio]:not(:disabled),
+  & label[for],
   & summary {
     cursor: pointer;
   }

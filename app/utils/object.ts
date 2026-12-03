@@ -12,7 +12,11 @@ export const mapObject = <U, T extends Record<string, T[keyof T]> = Record<strin
  */
 export const filterObject = <T extends Record<string, T[keyof T]>>(
   object: T,
-  fn: (key: keyof T, value: T[keyof T], i: number, array: [keyof T, T[keyof T]][]) => boolean
+  fn: (key: keyof T, value: T[keyof T], i: number, array: [keyof T, T[keyof T]][]) => boolean = (
+    _k,
+    v,
+    _r
+  ) => Boolean(v)
 ): Record<keyof T, T[keyof T]> =>
   Object.fromEntries(Object.entries(object).filter(([k, v], i, arr) => fn(k, v, i, arr))) as Record<
     keyof T,
@@ -25,6 +29,12 @@ export const filterObject = <T extends Record<string, T[keyof T]>>(
 export const objectFromEntries = <T extends ReadonlyArray<readonly [PropertyKey, U]>, U = unknown>(
   entries: T
 ) => Object.fromEntries(entries) as { [K in T[number] as K[0]]: K[1] };
+
+/**
+ * A type-preserving version of Object.keys().
+ */
+export const objectKeys = <T extends Record<string, unknown>>(obj: T): (keyof T)[] =>
+  Object.keys(obj) as (keyof T)[];
 
 /**
  * A type-preserving version of Object.entries().

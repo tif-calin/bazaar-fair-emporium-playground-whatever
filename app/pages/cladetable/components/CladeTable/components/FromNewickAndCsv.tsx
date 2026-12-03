@@ -57,13 +57,10 @@ const FromNewickAndCsv = ({ csv, newick, vizId, predefinedColumns }: Props) => {
     }
 
     const predefinedColumnsLookup = keyByFunction(predefinedColumns || [], column => column.key);
-
     const columns = header.slice(1).map(key => {
-      return {
-        key,
-        label: predefinedColumnsLookup[key]?.label || key,
-        onRender: predefinedColumnsLookup[key]?.onRender,
-      };
+      const possibleMatch = predefinedColumnsLookup[key];
+
+      return { ...possibleMatch, key, label: possibleMatch?.label || key };
     });
 
     return { columns, nodes, edges };

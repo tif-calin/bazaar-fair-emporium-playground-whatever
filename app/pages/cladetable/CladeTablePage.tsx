@@ -96,27 +96,28 @@ const ImplementationSelector = styled.ul`
   position: relative;
 
   & > .implementation-option {
-    border: 1px solid var(--clr-line);
-     border-radius: var(--msr-radius);
-    cursor: pointer;
+    display: flex;
     transition: backdrop-filter 0.15s ease-in-out;
     min-width: max(80%, 350px);
 
     & p { line-height: 1.45; }
 
     & > button {
+      background: none;
+      border: 1px solid var(--clr-line);
+       border-radius: var(--msr-radius);
       padding: 0.5rem;
+
+      &:focus-within {
+        border-color: #0000;
+        outline: 2px dashed var(--clr-focus);
+      }
     }
 
     &.is-active {
       backdrop-filter: invert(0.1);
 
       &:not(:focus-within) { border-color: var(--clr-focus); }
-    }
-
-    &:focus-within {
-      border-color: #0000;
-      outline: 2px dashed var(--clr-focus);
     }
   }
 `;
