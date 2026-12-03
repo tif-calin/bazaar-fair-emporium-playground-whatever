@@ -78,32 +78,31 @@ export const generateMycomorphboxViz = async (
 
   // 3. Prepare data
   const speciesNearMe = new Set(inatData.results.map(sp => sp.taxon.name));
+  const speciesNearMeById = new Set(inatData.results.map(sp => `${sp.taxon.id}`));
 
   const csvData = Object.entries(DATA.pages)
     .filter(
       ([k, p]) =>
         p.identifiers['Open Tree of Life'] &&
         // sometimes the accepted latin name is different from the page name
-        [k, p.latinName].some(s => speciesNearMe.has(s)) &&
+        ([k, p.latinName].some(s => speciesNearMe.has(s)) ||
+          speciesNearMeById.has(p.identifiers['iNaturalist'])) &&
         !ottidsThatCauseErrors.has(p.identifiers['Open Tree of Life'])
     )
     .map(([_k, s]) => ({
       ottid: s.identifiers['Open Tree of Life'],
       name: s.latinName,
-      mrph: s.morphologyTags,
-    }))
-    .map(({ mrph, ...s }) => ({
-      ...s,
       ...objectFromEntries(
         MORPHOLOGY_CATEGORIES.map(colKey => [
           colKey,
-          mrph
+          s.morphologyTags
             .filter(tag => tag.startsWith(colKey))
             .toSorted()
             .map(tag => tag.split(':')[1])
             .join(', '),
         ])
       ),
+      inatid: s.identifiers['iNaturalist'],
     }));
 
   const csv = unparseCsv([
