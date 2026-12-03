@@ -13,6 +13,8 @@ import {
   prettyCoord,
 } from './utils';
 import { withInMemoryCache } from '~/utils/cache';
+import FiltersForm from './DiagnosticFeaturesFiltersForm';
+import useDiagnosticFeaturesFilters from './useDiagnosticFeaturesFilters';
 
 const CoordinateActions = styled.form`
   display: flex;
@@ -39,7 +41,7 @@ const iNatWebsiteLink = (lat: number, lng: number, radius = 12) => {
   const params = new URLSearchParams({
     lat: lat.toString(),
     lng: lng.toString(),
-    months: getNeabyMonthsForINaturalist().join(','),
+    month: getNeabyMonthsForINaturalist().join(','),
     radius: radius.toString(),
     taxon_id: '47170',
     view: 'species',
@@ -79,11 +81,13 @@ const LocalShroomKey = () => {
     setTallies(tallies);
   }, [latitude, longitude]);
 
+  const { toggles, handleToggle } = useDiagnosticFeaturesFilters();
+
   const predefinedColumns: CladeTableData['columns'] = useMemo(() => {
     return (['name', ...MORPHOLOGY_CATEGORIES] as const).map(key =>
-      makePredefinedColumn(key, tallies)
+      makePredefinedColumn(key, tallies, toggles)
     );
-  }, [tallies]);
+  }, [tallies, toggles]);
 
   const vizId = useId();
 
@@ -113,6 +117,7 @@ const LocalShroomKey = () => {
         </Button>
         <Button>Submit</Button>
       </CoordinateActions>
+      {csv && newick && <FiltersForm csv={csv} handleToggle={handleToggle} toggles={toggles} />}
       <FromNewickAndCsv
         csv={csv}
         newick={newick}

@@ -107,14 +107,14 @@ export const generateMycomorphboxViz = async (
       ),
     }));
 
-  const tallies = objectFromEntries(
-    MORPHOLOGY_CATEGORIES.map(key => [key, tally(csvData.map(row => row[key].split(', ')).flat())])
-  );
-
   const csv = unparseCsv([
     ['ottid', 'name', ...MORPHOLOGY_CATEGORIES],
     ...csvData.map(s => Object.values(s)),
   ]);
+
+  const tallies = objectFromEntries(
+    MORPHOLOGY_CATEGORIES.map(key => [key, tally(csvData.map(row => row[key].split(', ')).flat())])
+  );
 
   // TODO(culi): display this info in the UX along with why it failed?
   if (opts.logMissingSpecies) {
