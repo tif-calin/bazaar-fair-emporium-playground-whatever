@@ -280,9 +280,22 @@ const PositionedIcon = styled.span<{
   }
 `;
 
+const checkShouldRowCollapse = (
+  category: MorphologyCategory,
+  vals: string,
+  filters: Record<string, boolean>
+) => {
+  const categoriesThatHaveSomeSelected = new Set(
+    objectKeys(filterObject(filters)).map(key => key.split(':')[0] as MorphologyCategory)
+  );
+  if (!categoriesThatHaveSomeSelected.has(category)) return false;
+  return !vals.split(', ').some(val => filters[`${category}:${val}`]);
+};
+
 export const makePredefinedColumn = (
   key: MorphologyCategory | 'name',
-  tallies?: Awaited<ReturnType<typeof generateMycomorphboxViz>>['tallies']
+  tallies: Awaited<ReturnType<typeof generateMycomorphboxViz>>['tallies'] | undefined,
+  filters: Record<string, boolean>
 ): CladeTableData['columns'][number] => {
   switch (key) {
     case 'name':
@@ -321,8 +334,13 @@ export const makePredefinedColumn = (
             .map((_, i) => `${hexes[Math.floor(i / 2)]} ${i * 7.55}px`)
             .join(', ');
 
+          const shouldCollapse = checkShouldRowCollapse(key, node.data?.[key], filters);
+
           return (
-            <SporePrintCell style={{ background: `repeating-linear-gradient(45deg, ${gradient})` }}>
+            <SporePrintCell
+              className={shouldCollapse ? 'collapsed-row' : ''}
+              style={{ background: `repeating-linear-gradient(45deg, ${gradient})` }}
+            >
               <span>{colors.join(' or ')}</span>
             </SporePrintCell>
           );
@@ -340,6 +358,8 @@ export const makePredefinedColumn = (
             tallies?.[key] && key !== 'howEdible' && key !== 'ecologicalType'
               ? Object.keys(tallies?.[key]).filter(tag => !!tag && tag !== 'not-applicable')
               : [];
+
+          const shouldCollapse = checkShouldRowCollapse(key, node.data?.[key], filters);
           return (
             <MorphologyCell key={`${node.id}-${key}`} iconCount={keyVals.length || values?.length}>
               {values.map((tagVal, i) => {
@@ -352,7 +372,11 @@ export const makePredefinedColumn = (
                 if (tagVal === 'not-applicable') position = i;
 
                 return (
-                  <PositionedIcon key={`${node.id}-${key}-${tagVal}`} positionIndex={position}>
+                  <PositionedIcon
+                    className={shouldCollapse ? 'collapsed-row' : ''}
+                    key={`${node.id}-${key}-${tagVal}`}
+                    positionIndex={position}
+                  >
                     <InlineIcon
                       altText={`Mycomorphbox Icon for ${tag} ${key}`}
                       fallback={tagVal}

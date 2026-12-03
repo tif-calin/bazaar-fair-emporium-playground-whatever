@@ -49,9 +49,10 @@ const Container = styled.div<{
     & tbody {
       & a { text-decoration: none; }
 
-      & tr.collapsed-row {
+      & tr.collapsed-row,
+      & tr:has(.collapsed-row) {
         height: 6px;
-        & td * { display: none; }
+        & td > *:not(svg) { display: none; }
       }
 
       & td {
@@ -195,7 +196,7 @@ const CladeTable = <T extends Record<string, ReactNode> = Record<string, ReactNo
             ))}
           </tr>
           {leafNodes.slice(1).map(node => (
-            <tr key={node.id} className={node.shouldCollapse ? 'collapsed-row' : ''}>
+            <tr key={node.id}>
               {data.columns.map((col, colIndex) => (
                 <td key={col.key} className={colIndex ? '' : 'name-col'}>
                   {col.onRender ? col.onRender(node) : <div>{node.data?.[col.key]}</div>}
