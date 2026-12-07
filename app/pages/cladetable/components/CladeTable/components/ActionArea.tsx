@@ -22,6 +22,7 @@ const ActionArea = ({
   cladeTableId: string;
   children?: React.ReactNode;
 }) => {
+  // TODO: download is broken now due to images
   const handleClickDownload = React.useCallback(() => {
     const node = document.getElementById(cladeTableId);
     if (!node) return;

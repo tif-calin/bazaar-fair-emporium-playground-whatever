@@ -12,6 +12,8 @@ interface Props<T extends Record<string, ReactNode> = Record<string, ReactNode>>
   title: string;
 }
 
+const CLADE_STICKY_MARGIN = 37;
+
 const Container = styled.div<{
   cladogramWidth: number;
 }>`
@@ -59,17 +61,19 @@ const Container = styled.div<{
         &.cladogram-col,
         &.name-col {
           position: sticky;
-          filter:
-            drop-shadow(1px 1px var(--clr-bg))
-            drop-shadow(1px -1px var(--clr-bg))
-            drop-shadow(-1px -1px var(--clr-bg))
-            drop-shadow(-1px 1px var(--clr-bg))
-            drop-shadow(0 0 1px var(--clr-bg))
-          ;
           z-index: 1;
+          & a {
+            filter:
+              drop-shadow(1px 1px var(--clr-bg))
+              drop-shadow(1px -1px var(--clr-bg))
+              drop-shadow(-1px -1px var(--clr-bg))
+              drop-shadow(-1px 1px var(--clr-bg))
+              drop-shadow(0 0 1px var(--clr-bg))
+            ;
+          }
         }
-        &.cladogram-col { left: ${p => -p.cladogramWidth + 30}px; }
-        &.name-col { left: 30px; }
+        &.cladogram-col { left: ${p => -p.cladogramWidth + CLADE_STICKY_MARGIN}px; }
+        &.name-col { left: ${CLADE_STICKY_MARGIN}px; }
       }
 
       & tr {

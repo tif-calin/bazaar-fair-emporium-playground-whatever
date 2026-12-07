@@ -15,10 +15,10 @@ export const prettyCoord = (coord: string | number) => Math.round(Number(coord) 
 // #region Generate Viz                 //
 
 export const MORPHOLOGY_CATEGORIES = [
-  'hymeniumType',
-  'capShape',
-  'whichGills',
   'stipeCharacter',
+  'whichGills',
+  'capShape',
+  'hymeniumType',
   'ecologicalType',
   'howEdible',
   'sporePrintColor',
@@ -46,6 +46,15 @@ type GenerateMycomorphboxVizOptions = {
 };
 
 // TODO: figure out an automated way to handle this (culi)
+const ottidsThatCauseErrors = new Set([
+  '1044745', // Trichaptum abietinum (purplepore bracket)
+  // '212213', // Cyathus striatus (fluted bird's nest)
+  '459131', // Pseudohydnum gelatinosum (toothed jelly fungus)
+  '466871', // Tremellodendropsis tuberosa (ashen coral)
+  // '620435', // Nidulariaceae (bird's nest fungi)
+  '687148', // Trichaptum biforme (violet-toothed polypore)
+]);
+
 /**
  * These are clades of fungi that aren't "mushroom"-forming and would never have a Mycomorphbox.
  */
@@ -90,7 +99,7 @@ export const generateMycomorphboxViz = async (
   const opts = {
     /** Console logs the most observed iNat fungi species not included in this. */
     logMissingSpecies: true,
-    radius: 12,
+    perPage: 200,
     trimSingleParents: true,
     ...options,
   };
@@ -104,6 +113,7 @@ export const generateMycomorphboxViz = async (
     latitude,
     longitude,
     months,
+    per_page: opts.perPage,
     radius: opts.radius,
     taxon_id: 47170,
   });
@@ -157,6 +167,9 @@ export const generateMycomorphboxViz = async (
 
       return row;
     });
+
+  const csvHeaders = ['ottid', 'name', 'imageUrl', ...MORPHOLOGY_CATEGORIES] as const;
+  const csv = unparseCsv([[...csvHeaders], ...csvData.map(s => csvHeaders.map(key => s[key]))]);
 
   const tallies = objectFromEntries(
     MORPHOLOGY_CATEGORIES.map(key => [key, tally(csvData.map(row => row[key].split(', ')).flat())])

@@ -36,6 +36,7 @@ export const getNearbySpecies = async (args: {
   latitude: number;
   longitude: number;
   months?: number[];
+  per_page?: number;
   radius: number;
   taxon_id: number;
 }) => {
@@ -50,7 +51,7 @@ export const getNearbySpecies = async (args: {
         lng: args.longitude.toString(),
         locale: 'en-US',
         month: args.months?.join(',') || '',
-        per_page: '190',
+        per_page: args.per_page?.toString() || '190',
         radius: args.radius.toString(),
         spam: 'false',
         taxon_id: `${args.taxon_id}`,
