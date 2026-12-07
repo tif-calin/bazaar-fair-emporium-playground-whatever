@@ -46,7 +46,40 @@ type GenerateMycomorphboxVizOptions = {
 };
 
 // TODO: figure out an automated way to handle this (culi)
-const ottidsThatCauseErrors = new Set(['1044745', '212213', '459131', '466871', '687148']);
+/**
+ * These are clades of fungi that aren't "mushroom"-forming and would never have a Mycomorphbox.
+ */
+export const EXCLUDED_ANCESTOR_INATIDS = [
+  // --- Strictly microscopic fungal clades ---
+  123763, // Mucorales (bread/pin molds)
+  125609, // Chytridiomycota (aquatic/soil chytrids)
+  151868, // Glomeromycota (microscopic arbuscular mycorrhizal soil fungi)
+  152029, // Laboulbeniomycetes (microscopic insect ectoparasites)
+  152525, // Taphrinales (Taphrina leaf-curls)
+  55525, // Erysiphaceae (powdery mildews)
+  791866, // Aspergillaceae (Penicillium/Aspergillus molds)
+  793974, // Saccharomycotina (single-celled yeasts)
+
+  // --- Strictly rusts & smuts ---
+  69968, // Pucciniales (rusts)
+  83713, // Ustilaginales (true smuts)
+
+  // --- Strictly flat/crustose/foliose/strap lichens ---
+  1094443, // Umbilicariales (rock tripe lichens)
+  152028, // Arthoniomycetes (flat script/crust lichens)
+  152035, // Pertusariales (flat wart/crust lichens)
+  152529, // Lichinales (tiny dark gelatinous crust/tuft lichens)
+  152550, // Candelariales (tiny yellow crust/micro-foliose lichens)
+  48326, // Ramalinaceae (Ramalina strap/crust lichens)
+  48712, // Peltigerales (foliose dog/lung lichens)
+  50253, // Lecanoraceae (flat rim/crust lichens)
+  54321, // Parmeliaceae (Evernia, Flavoparmelia, Flavopunctelia, Xanthoparmelia, Usnea)
+  54755, // Teloschistales (Xanthoria, Xanthomendoza, Teloschistes, Caloplaca)
+  60717, // Physciaceae (Physcia, Phaeophyscia rosette/crust lichens)
+];
+const RE_EXCLUDED_ANCESTOR_INATIDS = new RegExp(
+  `(?:^|/)(?:${EXCLUDED_ANCESTOR_INATIDS.join('|')})(?:/|$)`
+);
 
 export const generateMycomorphboxViz = async (
   latitude: number,
@@ -117,11 +150,28 @@ export const generateMycomorphboxViz = async (
   // TODO(culi): display this info in the UX along with why it failed?
   if (opts.logMissingSpecies) {
     const capturedSpeciesIds = new Set(csvData.map(s => s.inatid));
-    const missingTop50 = inatData.results
-      .slice(0, 50)
+    const mostObservedExcludedSpecies = inatData.results
       .filter(sp => !capturedSpeciesIds.has(`${sp.taxon.id}`))
-      .map(sp => sp.taxon.name);
-    console.log('missingTop50', missingTop50);
+      .filter(sp => !RE_EXCLUDED_ANCESTOR_INATIDS.test(sp.taxon.ancestry))
+      .map(({ count, taxon }) => ({ count, ...taxon }));
+    console.log('Excluded most-observed mushrooms:', mostObservedExcludedSpecies);
+    console.log(
+      'Most are missing because of taxonomic changes on iNaturalist that Wikidata has not yet ' +
+        'caught up with. The other most common reason is that the Wikipedia page does not have a ' +
+        'Mycomorphbox yet. If a species is in the clade but are missing pictures , it likely ' +
+        'means the iNaturalist ID listed on Wikidata is not up to date but the latin name is the ' +
+        'same. This list does not take into account species that are dropped because their OTOL ' +
+        'node is fucked.'
+      /**
+       * Checks:
+       * - does it match the same name as the Wikipedia page? What about the Wikidata name?
+       * - does it have a Mycomorphbox on the Wikipedia page? Or is it part of a clade that won't
+       *   have a Mycomorphbox like molds/lichen/smuts?
+       * - do the OTTIDs cause some sort of error?
+       * - is the Wikidata-listed iNaturalist ID valid and up to date?
+       * - is the Open Tree of Life ID valid and up to date?
+       */
+    );
   }
 
   const inducedSubtree = await getInducedSubtree(

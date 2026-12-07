@@ -12,6 +12,7 @@ type GetNearbySpeciesResult = {
     taxon: {
       id: number;
       ancestor_ids: string[];
+      ancestry: string;
       default_photo: { id: number; attribution: string; license_code: string; square_url: string };
       name: string;
       preferred_common_name: string;
