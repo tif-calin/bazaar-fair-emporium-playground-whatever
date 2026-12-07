@@ -99,12 +99,30 @@ const NameCell = styled.span`
   display: flex;
    align-items: center;
    gap: 0.5rem;
-  font-style: italic;
 
   & picture {
-    font-size: 2rem;
+    aspect-ratio: 1 / 1;
     height: 2rem;
     width: 2rem;
+  }
+
+  & .latin-name {
+    color: inherit;
+    font-style: italic;
+  }
+
+  & p:has(.common-name) {
+    display: flex;
+     flex-direction: column;
+
+    & .common-name {
+      text-transform: lowercase;
+    }
+
+    & .latin-name:not(:empty) {
+      font-size: 0.75em;
+      opacity: 0.8;
+    }
   }
 `;
 const SporePrintCell = styled.div`
@@ -171,6 +189,7 @@ export const makePredefinedColumn = (
         label: 'Latin Name',
         onRender: node => {
           const nameLatin = node.data?.name || '';
+          const nameCommon = node.data?.commonName || '';
 
           return (
             <NameCell>
@@ -179,8 +198,10 @@ export const makePredefinedColumn = (
                 path={(node.data?.imageUrl || '').toString()}
                 title={''}
               />
-              <p>
+              <p className="name-label">
+                {nameCommon && <span className="common-name">{nameCommon}</span>}
                 <a
+                  className="latin-name"
                   href={`https://en.wikipedia.org/wiki/${`${nameLatin}`.replaceAll(/\s/g, '_')}`}
                   target="_blank"
                 >

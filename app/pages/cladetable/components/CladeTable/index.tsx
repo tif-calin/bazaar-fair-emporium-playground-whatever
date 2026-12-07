@@ -62,7 +62,7 @@ const Container = styled.div<{
         &.name-col {
           position: sticky;
           z-index: 1;
-          & a {
+          & .name-label {
             filter:
               drop-shadow(1px 1px var(--clr-bg))
               drop-shadow(1px -1px var(--clr-bg))

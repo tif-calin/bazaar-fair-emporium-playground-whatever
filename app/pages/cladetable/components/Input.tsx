@@ -61,7 +61,7 @@ const InputStyled = styled.div<{ gridSpan: number }>`
     &:focus + .label,
     &:not(:placeholder-shown) + .label {
       background: var(--clr-bg);
-      font-size: 0.8em;
+      font-size: 0.75em;
       left: 4px;
       padding: 0 4px;
       top: -12px;

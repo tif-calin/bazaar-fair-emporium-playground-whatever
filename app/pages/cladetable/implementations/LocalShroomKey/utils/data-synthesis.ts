@@ -154,6 +154,7 @@ export const generateMycomorphboxViz = async (
         ),
         inatid,
         imageUrl: inatEntry?.taxon?.default_photo?.square_url || '',
+        commonName: inatEntry?.taxon?.preferred_common_name || '',
       };
 
       if (!row.imageUrl) console.log(`No image found for ${row.name}`, row);
@@ -161,7 +162,7 @@ export const generateMycomorphboxViz = async (
       return row;
     });
 
-  const csvHeaders = ['ottid', 'name', 'imageUrl', ...MORPHOLOGY_CATEGORIES] as const;
+  const csvHeaders = ['ottid', 'name', 'imageUrl', 'commonName', ...MORPHOLOGY_CATEGORIES] as const;
   const csv = unparseCsv([[...csvHeaders], ...csvData.map(s => csvHeaders.map(key => s[key]))]);
 
   const tallies = objectFromEntries(
