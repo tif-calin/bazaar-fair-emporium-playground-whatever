@@ -8,13 +8,13 @@ import type { CladeTableData } from '../../components/CladeTable/types';
 import {
   generateMycomorphboxViz,
   getNeabyMonthsForINaturalist,
-  makePredefinedColumn,
   MORPHOLOGY_CATEGORIES,
-  prettyCoord,
-} from './utils';
+} from './utils/data-synthesis';
 import { withInMemoryCache } from '~/utils/cache';
 import FiltersForm from './DiagnosticFeaturesFiltersForm';
 import useDiagnosticFeaturesFilters from './useDiagnosticFeaturesFilters';
+import { makePredefinedColumn } from './utils/column-rendering';
+import { prettyCoord } from './utils/common';
 
 const CoordinateActions = styled.form`
   display: flex;

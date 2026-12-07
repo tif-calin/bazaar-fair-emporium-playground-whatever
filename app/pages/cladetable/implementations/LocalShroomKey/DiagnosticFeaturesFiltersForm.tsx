@@ -1,16 +1,12 @@
 import { styled } from '@linaria/react';
 import InlineIcon from './InlineIcon';
-import {
-  COLUMN_LABELS,
-  ICON_TO_TAG,
-  MORPHOLOGY_CATEGORIES,
-  type MorphologyCategory,
-} from './utils';
+import { MORPHOLOGY_CATEGORIES, type MorphologyCategory } from './utils/data-synthesis';
 import { useMemo } from 'react';
 import { parseCsv } from '../../utils/csv';
 import { tally } from '~/utils/collections';
 import { filterObject, objectEntries, objectKeys } from '~/utils/object';
 import type useDiagnosticFeaturesFilters from './useDiagnosticFeaturesFilters';
+import { COLUMN_LABELS, ICON_TO_TAG } from './utils/column-rendering';
 
 const Styles = styled.details`
   & summary {
