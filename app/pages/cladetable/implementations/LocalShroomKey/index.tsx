@@ -50,6 +50,8 @@ const iNatWebsiteLink = (lat: number, lng: number, radius = 12) => {
   return `https://www.inaturalist.org/observations?${params}`;
 };
 
+const VIZ_OPTIONS = { onlyRenderPredefinedColumns: true };
+
 const LocalShroomKey = () => {
   const [csv, setCsv] = useState('');
   const [newick, setNewick] = useState('');
@@ -121,6 +123,7 @@ const LocalShroomKey = () => {
       <FromNewickAndCsv
         csv={csv}
         newick={newick}
+        options={VIZ_OPTIONS}
         predefinedColumns={predefinedColumns}
         vizId={vizId}
       />

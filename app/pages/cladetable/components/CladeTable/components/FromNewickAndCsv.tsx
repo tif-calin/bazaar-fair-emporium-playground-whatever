@@ -3,7 +3,7 @@ import CladeTable from '..';
 import { parseNewick } from '../../../utils/newick';
 import parseNewickNodeForCladeTable from '../utils/parseNewickNodeForCladeTable';
 import { parseCsv } from '../../../utils/csv';
-import { keyByFunction } from '~/utils/collections';
+import { keyByFunction, notEmpty } from '~/utils/collections';
 import { styled } from '@linaria/react';
 import type { CladeTableData } from '../types';
 
@@ -22,11 +22,21 @@ type Props = {
    * Node labels are expected to serve as the identifier for the csv.
    */
   newick: string;
+  options?: Partial<{
+    /**
+     * By default, every header in the csv is rendered as a regular string cell. If you want to
+     * ignore some headers and only use the columns that were predefined, set this to `true`.
+     *
+     * @default false
+     */
+    onlyRenderPredefinedColumns?: boolean;
+  }>;
   /**
    * By default columns defined by the csv are rendered as simple strings. If you want them
    * rendered in a more complex way, define them here.
    */
   predefinedColumns?: CladeTableData['columns'];
+  /** Important for a11y */
   vizId: string;
 };
 
@@ -34,7 +44,12 @@ type Props = {
  * This is meant to be an alternative API for the `CladeTable` component that builds a CladeTable
  * from just a newick string and a csv string.
  */
-const FromNewickAndCsv = ({ csv, newick, vizId, predefinedColumns }: Props) => {
+const FromNewickAndCsv = ({ csv, newick, vizId, predefinedColumns, options }: Props) => {
+  const opts = {
+    onlyRenderPredefinedColumns: false,
+    ...options,
+  };
+
   const data = React.useMemo(() => {
     if (!newick) return { columns: [], nodes: {}, edges: {} };
 
@@ -57,14 +72,19 @@ const FromNewickAndCsv = ({ csv, newick, vizId, predefinedColumns }: Props) => {
     }
 
     const predefinedColumnsLookup = keyByFunction(predefinedColumns || [], column => column.key);
-    const columns = header.slice(1).map(key => {
-      const possibleMatch = predefinedColumnsLookup[key];
+    const columns = header
+      .slice(1)
+      .map(key => {
+        const possibleMatch = predefinedColumnsLookup[key];
 
-      return { ...possibleMatch, key, label: possibleMatch?.label || key };
-    });
+        if (opts.onlyRenderPredefinedColumns && !possibleMatch) return null;
+
+        return { ...possibleMatch, key, label: possibleMatch?.label || key };
+      })
+      .filter(notEmpty);
 
     return { columns, nodes, edges };
-  }, [csv, newick, predefinedColumns]);
+  }, [csv, newick, opts.onlyRenderPredefinedColumns, predefinedColumns]);
 
   const nodeCount = Object.keys(data?.nodes).length;
   if (!nodeCount) return <span key="empty">No data to render</span>;

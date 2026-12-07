@@ -114,34 +114,49 @@ export const generateMycomorphboxViz = async (
   const speciesNearMeById = new Set(inatData.results.map(sp => `${sp.taxon.id}`));
 
   const csvData = Object.entries(DATA.pages)
-    .filter(
-      ([k, p]) =>
-        p.identifiers['Open Tree of Life'] &&
-        // sometimes the accepted latin name is different from the page name
-        ([k, p.latinName].some(s => speciesNearMe.has(s)) ||
-          speciesNearMeById.has(p.identifiers['iNaturalist'])) &&
-        !ottidsThatCauseErrors.has(p.identifiers['Open Tree of Life'])
-    )
-    .map(([_k, s]) => ({
-      ottid: s.identifiers['Open Tree of Life'],
-      name: s.latinName,
-      ...objectFromEntries(
-        MORPHOLOGY_CATEGORIES.map(colKey => [
-          colKey,
-          s.morphologyTags
-            .filter(tag => tag.startsWith(colKey))
-            .toSorted()
-            .map(tag => tag.split(':')[1])
-            .join(', '),
-        ])
-      ),
-      inatid: s.identifiers['iNaturalist'],
-    }));
+    .filter(([k, p]) => {
+      let inatMatch = false;
 
-  const csv = unparseCsv([
-    ['ottid', 'name', ...MORPHOLOGY_CATEGORIES],
-    ...csvData.map(s => Object.values(s)),
-  ]);
+      // sometimes the accepted latin name is different from the page name
+      if ([k, p.latinName].some(s => speciesNearMe.has(s))) inatMatch = true;
+      if (speciesNearMeById.has(p.identifiers['iNaturalist'])) inatMatch = true;
+
+      const ottid = p.identifiers['Open Tree of Life'];
+      if (!ottid) {
+        if (inatMatch) console.log(`No Open Tree of Life ID for ${p.latinName}`, p);
+        return false;
+      }
+      if (ottidsThatCauseErrors.has(ottid)) return false;
+
+      return inatMatch;
+    })
+    .map(([k, s]) => {
+      const inatid = s.identifiers['iNaturalist'];
+      const inatEntry = inatData.results.find(
+        res => `${res.taxon.id}` === inatid || [k, s.latinName].includes(res.taxon.name)
+      );
+
+      const row = {
+        ottid: s.identifiers['Open Tree of Life'],
+        name: s.latinName,
+        ...objectFromEntries(
+          MORPHOLOGY_CATEGORIES.map(colKey => [
+            colKey,
+            s.morphologyTags
+              .filter(tag => tag.startsWith(colKey))
+              .toSorted()
+              .map(tag => tag.split(':')[1])
+              .join(', '),
+          ])
+        ),
+        inatid,
+        imageUrl: inatEntry?.taxon?.default_photo?.square_url || '',
+      };
+
+      if (!row.imageUrl) console.log(`No image found for ${row.name}`, row);
+
+      return row;
+    });
 
   const tallies = objectFromEntries(
     MORPHOLOGY_CATEGORIES.map(key => [key, tally(csvData.map(row => row[key].split(', ')).flat())])
@@ -286,7 +301,16 @@ const COLOR_LABELS: Record<string, string> = {
 };
 
 const NameCell = styled.span`
+  display: flex;
+   align-items: center;
+   gap: 0.5rem;
   font-style: italic;
+
+  & picture {
+    font-size: 2rem;
+    height: 2rem;
+    width: 2rem;
+  }
 `;
 const SporePrintCell = styled.div`
   align-content: center;
@@ -352,14 +376,22 @@ export const makePredefinedColumn = (
         label: 'Latin Name',
         onRender: node => {
           const nameLatin = node.data?.name || '';
+
           return (
             <NameCell>
-              <a
-                href={`https://en.wikipedia.org/wiki/${`${nameLatin}`.replaceAll(/\s/g, '_')}`}
-                target="_blank"
-              >
-                {nameLatin}
-              </a>
+              <InlineIcon
+                altText={`Photograph of ${nameLatin}`}
+                path={(node.data?.imageUrl || '').toString()}
+                title={''}
+              />
+              <p>
+                <a
+                  href={`https://en.wikipedia.org/wiki/${`${nameLatin}`.replaceAll(/\s/g, '_')}`}
+                  target="_blank"
+                >
+                  {nameLatin}
+                </a>
+              </p>
             </NameCell>
           );
         },
