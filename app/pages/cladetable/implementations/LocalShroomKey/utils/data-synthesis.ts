@@ -40,10 +40,10 @@ type GenerateMycomorphboxVizOptions = {
 // TODO: figure out an automated way to handle this (culi)
 const ottidsThatCauseErrors = new Set([
   '1044745', // Trichaptum abietinum (purplepore bracket)
-  // '212213', // Cyathus striatus (fluted bird's nest)
+  '212213', // Cyathus striatus (fluted bird's nest)
   '459131', // Pseudohydnum gelatinosum (toothed jelly fungus)
   '466871', // Tremellodendropsis tuberosa (ashen coral)
-  // '620435', // Nidulariaceae (bird's nest fungi)
+  '620435', // Nidulariaceae (bird's nest fungi)
   '687148', // Trichaptum biforme (violet-toothed polypore)
 ]);
 
@@ -92,7 +92,7 @@ export const generateMycomorphboxViz = async (
     /** Console logs the most observed iNat fungi species not included in this. */
     logMissingSpecies: true,
     perPage: 200,
-    radius: 17,
+    radius: 30,
     trimSingleParents: true,
     ...options,
   };
@@ -175,7 +175,7 @@ export const generateMycomorphboxViz = async (
     const mostObservedExcludedSpecies = inatData.results
       .filter(sp => !capturedSpeciesIds.has(`${sp.taxon.id}`))
       .filter(sp => !RE_EXCLUDED_ANCESTOR_INATIDS.test(sp.taxon.ancestry))
-      .map(({ count, taxon }) => ({ count, ...taxon }));
+      .map(({ count, taxon }) => ({ count, name: taxon.name, taxon }));
     console.log('Excluded most-observed mushrooms:', mostObservedExcludedSpecies);
     console.log(
       'Most are missing because of taxonomic changes on iNaturalist that Wikidata has not yet ' +
