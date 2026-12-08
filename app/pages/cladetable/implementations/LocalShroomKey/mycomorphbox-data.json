@@ -1,6 +1,6 @@
 {
   "__version__": "0.2.2",
-  "__lastTaxaListScrape__": 1796527485564,
+  "__lastTaxaListScrape__": 1796691349797,
   "taxaList": [
     "Abortiporus biennis",
     "Acanthophysium",
@@ -229,10 +229,12 @@
     "Auriscalpium vulgare",
     "Austrocortinarius australiensis",
     "Baeospora myosura",
+    "Baeospora myriadophylla",
     "Baorangia bicolor",
     "Battarrea phalloides",
     "Bjerkandera adusta",
     "Blusher",
+    "Bolbitius corrugatus",
     "Bolbitius titubans",
     "Boletellus ananas",
     "Boletinellus monticola",
@@ -288,6 +290,7 @@
     "Calocera viscosa",
     "Calocybe carnea",
     "Calocybe gambosa",
+    "Calocybe onychina",
     "Calonarius aureofulvus",
     "Calonarius flavipavonius",
     "Calonarius oliveopetasatus",
@@ -352,6 +355,7 @@
     "Chlorophyllum agaricoides",
     "Chlorophyllum hortense",
     "Chlorophyllum molybdites",
+    "Chlorophyllum rhacodes",
     "Chondrostereum purpureum",
     "Chroogomphus ochraceus",
     "Chroogomphus tomentosus",
@@ -394,6 +398,7 @@
     "Clitopaxillus alexandri",
     "Clitopilus hobsonii",
     "Clitopilus prunulus",
+    "Collybia bakerensis",
     "Collybia brunneocephala",
     "Collybia cirrhata",
     "Collybia cookei",
@@ -583,6 +588,7 @@
     "Fistulinella wolfeana",
     "Flammula alnicola",
     "Flammulina filiformis",
+    "Flammulina populicola",
     "Flammulina velutipes",
     "Floccularia albolanaripes",
     "Fomes fasciatus",
@@ -904,6 +910,7 @@
     "Helvella atra",
     "Helvella corium",
     "Helvella crispa",
+    "Helvella dryophila",
     "Helvella elastica",
     "Helvella lacunosa",
     "Hemileccinum hortonii",
@@ -1436,6 +1443,7 @@
     "Phlegmacium superbum",
     "Phlegmacium triumphans",
     "Phlegmacium variosimile",
+    "Phloeomana speirea",
     "Pholiota aurivella",
     "Pholiota avellaneifolia",
     "Pholiota brunnescens",
@@ -1866,21 +1874,19 @@
     "Zhuliangomyces illinitus"
   ],
   "taxaToSkip": [
-    "Amanita petalinivolva",
-    "Cantharellus subg. Cantharellus",
-    "Cantharellus subg. Cinnabarinus",
-    "Cantharellus subg. Magni",
-    "Cantharellus subg. Parvocantharellus",
-    "Cantharellus subg. Pseudocantharellus",
     "Cantharellus subg. Rubrini",
-    "Chanterelle",
-    "Leucocoprinus flammeotinctus",
-    "Puffball",
-    "Pulverolepiota petasiformis",
     "Tricholoma atrofibrillosum",
-    "Tricholoma megalophaeum",
+    "Leucocoprinus flammeotinctus",
+    "Cantharellus subg. Parvocantharellus",
+    "Amanita petalinivolva",
+    "Cantharellus subg. Cinnabarinus",
+    "Puffball",
     "Tricholoma platyphyllum",
-    "Shaggy parasol"
+    "Tricholoma megalophaeum",
+    "Cantharellus subg. Cantharellus",
+    "Cantharellus subg. Pseudocantharellus",
+    "Chanterelle",
+    "Cantharellus subg. Magni"
   ],
   "pages": {
     "Abortiporus biennis": {
@@ -1921,7 +1927,7 @@
       ]
     },
     "Acanthophysium": {
-      "__lastScrape__": 1796615775117,
+      "__lastScrape__": 1796690792438,
       "latinName": "Acanthophysium",
       "identifiers": {
         "Wikidata": "Q1046563",
@@ -2032,7 +2038,7 @@
       ]
     },
     "Agaricus amicosus": {
-      "__lastScrape__": 1796615780902,
+      "__lastScrape__": 1796690801629,
       "latinName": "Agaricus amicosus",
       "identifiers": {
         "Wikidata": "Q28185402",
@@ -2143,7 +2149,7 @@
       ]
     },
     "Agaricus augustus": {
-      "__lastScrape__": 1796615771931,
+      "__lastScrape__": 1796690788982,
       "latinName": "Agaricus augustus",
       "identifiers": {
         "Wikidata": "Q267538",
@@ -2636,7 +2642,7 @@
       ]
     },
     "Agaricus excellens": {
-      "__lastScrape__": 1796623177305,
+      "__lastScrape__": 1796690831207,
       "latinName": "Agaricus excellens",
       "identifiers": {
         "Wikidata": "Q4691336",
@@ -2770,7 +2776,7 @@
       ]
     },
     "Agaricus lanatoniger": {
-      "__lastScrape__": 1796623182027,
+      "__lastScrape__": 1796690835563,
       "latinName": "Agaricus lanatoniger",
       "identifiers": {
         "Wikidata": "Q10403043",
@@ -3244,7 +3250,7 @@
       ]
     },
     "Agaricus xanthodermus": {
-      "__lastScrape__": 1796615771666,
+      "__lastScrape__": 1796690788611,
       "latinName": "Agaricus xanthodermus",
       "identifiers": {
         "Wikidata": "Q1349044",
@@ -3310,7 +3316,7 @@
       ]
     },
     "Agrocybe pallida": {
-      "__lastScrape__": 1796623192782,
+      "__lastScrape__": 1796690851167,
       "latinName": "Agrocybe pallida",
       "identifiers": {
         "Wikidata": "Q107477034",
@@ -3534,7 +3540,7 @@
       ]
     },
     "Albatrellus ovinus": {
-      "__lastScrape__": 1796623197250,
+      "__lastScrape__": 1796690858679,
       "latinName": "Albatrellus ovinus",
       "identifiers": {
         "Wikidata": "Q331465",
@@ -3769,7 +3775,7 @@
       ]
     },
     "Amanita abrupta": {
-      "__lastScrape__": 1796623192181,
+      "__lastScrape__": 1796690850387,
       "latinName": "Amanita abrupta",
       "identifiers": {
         "Wikidata": "Q1943327",
@@ -3947,7 +3953,7 @@
       ]
     },
     "Amanita arenicola": {
-      "__lastScrape__": 1796615779856,
+      "__lastScrape__": 1796690800509,
       "latinName": "Amanita arenicola",
       "identifiers": {
         "Wikidata": "Q107480534",
@@ -3999,7 +4005,7 @@
       ]
     },
     "Amanita arocheae": {
-      "__lastScrape__": 1796615781108,
+      "__lastScrape__": 1796690804157,
       "latinName": "Amanita arocheae",
       "identifiers": {
         "Wikidata": "Q2841086",
@@ -4100,7 +4106,7 @@
       ]
     },
     "Amanita australis": {
-      "__lastScrape__": 1796615784479,
+      "__lastScrape__": 1796690805514,
       "latinName": "Amanita australis",
       "identifiers": {
         "Wikidata": "Q4739869",
@@ -4292,7 +4298,7 @@
       ]
     },
     "Amanita calyptroderma": {
-      "__lastScrape__": 1796623196183,
+      "__lastScrape__": 1796690857531,
       "latinName": "Amanita calyptroderma",
       "identifiers": {
         "Wikidata": "Q1947934",
@@ -4322,7 +4328,7 @@
       ]
     },
     "Amanita caojizong": {
-      "__lastScrape__": 1796623196394,
+      "__lastScrape__": 1796690857936,
       "latinName": "Amanita caojizong",
       "identifiers": {
         "Wikidata": "Q107480609",
@@ -4659,7 +4665,7 @@
       ]
     },
     "Amanita eliae": {
-      "__lastScrape__": 1796623181296,
+      "__lastScrape__": 1796690835186,
       "latinName": "Amanita eliae",
       "identifiers": {
         "Wikidata": "Q1673664",
@@ -5138,7 +5144,7 @@
       ]
     },
     "Amanita groenlandica": {
-      "__lastScrape__": 1796623186425,
+      "__lastScrape__": 1796690839906,
       "latinName": "Amanita groenlandica",
       "identifiers": {
         "Wikidata": "Q10407303",
@@ -5241,7 +5247,7 @@
       ]
     },
     "Amanita ibotengutake": {
-      "__lastScrape__": 1796615795431,
+      "__lastScrape__": 1796690823768,
       "latinName": "Amanita ibotengutake",
       "identifiers": {
         "Wikidata": "Q11287021",
@@ -5396,7 +5402,7 @@
       ]
     },
     "Amanita longipes": {
-      "__lastScrape__": 1796615771012,
+      "__lastScrape__": 1796690785525,
       "latinName": "Amanita longipes",
       "identifiers": {
         "Wikidata": "Q4033856",
@@ -5550,7 +5556,7 @@
       ]
     },
     "Amanita muscaria": {
-      "__lastScrape__": 1796615789549,
+      "__lastScrape__": 1796690812340,
       "latinName": "Amanita muscaria",
       "identifiers": {
         "Wikidata": "Q131227",
@@ -5663,7 +5669,7 @@
       ]
     },
     "Amanita mutabilis": {
-      "__lastScrape__": 1796615785298,
+      "__lastScrape__": 1796690808966,
       "latinName": "Amanita mutabilis",
       "identifiers": {
         "Wikidata": "Q10407309",
@@ -5778,7 +5784,7 @@
       ]
     },
     "Amanita ocreata": {
-      "__lastScrape__": 1796615776400,
+      "__lastScrape__": 1796690793694,
       "latinName": "Amanita ocreata",
       "identifiers": {
         "Wikidata": "Q588770",
@@ -6140,7 +6146,7 @@
       ]
     },
     "Amanita porphyria": {
-      "__lastScrape__": 1796623182860,
+      "__lastScrape__": 1796690838423,
       "latinName": "Amanita porphyria",
       "identifiers": {
         "Wikidata": "Q259135",
@@ -6701,7 +6707,7 @@
       ]
     },
     "Amanita umbrinella": {
-      "__lastScrape__": 1796623188016,
+      "__lastScrape__": 1796690846241,
       "latinName": "Amanita umbrinella",
       "identifiers": {
         "Wikidata": "Q105049261",
@@ -6844,7 +6850,7 @@
       ]
     },
     "Amanita verna": {
-      "__lastScrape__": 1796623186221,
+      "__lastScrape__": 1796690839676,
       "latinName": "Amanita verna",
       "identifiers": {
         "Wikidata": "Q571885",
@@ -7074,7 +7080,7 @@
       ]
     },
     "Amauroderma rude": {
-      "__lastScrape__": 1796615789743,
+      "__lastScrape__": 1796690812424,
       "latinName": "Amauroderma rude",
       "identifiers": {
         "Wikidata": "Q10407544",
@@ -7159,7 +7165,7 @@
       ]
     },
     "Ampulloclitocybe clavipes": {
-      "__lastScrape__": 1796615766821,
+      "__lastScrape__": 1796690780797,
       "latinName": "Ampulloclitocybe clavipes",
       "identifiers": {
         "Wikidata": "Q54356860",
@@ -7341,7 +7347,7 @@
       ]
     },
     "Armillaria mellea": {
-      "__lastScrape__": 1796615790988,
+      "__lastScrape__": 1796690816229,
       "latinName": "Armillaria mellea",
       "identifiers": {
         "Wikidata": "Q473745",
@@ -7612,7 +7618,7 @@
       ]
     },
     "Astraeus asiaticus": {
-      "__lastScrape__": 1796623185756,
+      "__lastScrape__": 1796690839136,
       "latinName": "Astraeus asiaticus",
       "identifiers": {
         "Wikidata": "Q4811182",
@@ -7793,7 +7799,7 @@
       ]
     },
     "Atheniella flavoalba": {
-      "__lastScrape__": 1796615785111,
+      "__lastScrape__": 1796690808567,
       "latinName": "Mycena flavoalba",
       "identifiers": {
         "Wikidata": "Q3914302",
@@ -8168,6 +8174,38 @@
         "howEdible:unknown"
       ]
     },
+    "Baeospora myriadophylla": {
+      "__lastScrape__": 1796691672072,
+      "latinName": "Baeospora myriadophylla",
+      "identifiers": {
+        "Wikidata": "Q14946847",
+        "BioLib": "313832",
+        "CoL": "KCQM",
+        "EoL": "189779",
+        "EPPO": "BAESMD",
+        "GBIF (old)": "2537965",
+        "iNaturalist": "560219",
+        "IndexFungorum": "271947",
+        "IRMNG": "10916952",
+        "IUCN": "147135428",
+        "MycoBank": "271947",
+        "NatureServe": "2.921259",
+        "NCBI": "71867",
+        "Open Tree of Life": "477581",
+        "SpeciesFungorum": "271947"
+      },
+      "morphologyTags": [
+        "hymeniumType:gills",
+        "capShape:convex",
+        "whichGills:adnate",
+        "whichGills:emarginate",
+        "stipeCharacter:bare",
+        "sporePrintColor:ffffff",
+        "ecologicalType:saprotrophic",
+        "howEdible:unknown",
+        "howEdible:inedible"
+      ]
+    },
     "Baorangia bicolor": {
       "__lastScrape__": 1796623532532,
       "latinName": "Baorangia bicolor",
@@ -8196,7 +8234,7 @@
       ]
     },
     "Battarrea phalloides": {
-      "__lastScrape__": 1796623190815,
+      "__lastScrape__": 1796690846446,
       "latinName": "Battarrea phalloides",
       "identifiers": {
         "Wikidata": "Q2092258",
@@ -8298,6 +8336,29 @@
         "howEdible:caution-not-recommended"
       ]
     },
+    "Bolbitius corrugatus": {
+      "__lastScrape__": 1796691671360,
+      "latinName": "Bolbitius corrugatus",
+      "identifiers": {
+        "Wikidata": "Q142400485",
+        "CoL": "VCJCN",
+        "GBIF (new)": "VCJCN",
+        "iNaturalist": "1656924",
+        "IndexFungorum": "859598",
+        "MycoBank": "859598",
+        "SpeciesFungorum": "859598"
+      },
+      "morphologyTags": [
+        "hymeniumType:gills",
+        "capShape:campanulate",
+        "capShape:convex",
+        "whichGills:free",
+        "whichGills:adnexed",
+        "sporePrintColor:67321a",
+        "ecologicalType:saprotrophic",
+        "howEdible:unknown"
+      ]
+    },
     "Bolbitius titubans": {
       "__lastScrape__": 1796623230094,
       "latinName": "Bolbitius titubans",
@@ -8336,7 +8397,7 @@
       ]
     },
     "Boletellus ananas": {
-      "__lastScrape__": 1796623494979,
+      "__lastScrape__": 1796691351008,
       "latinName": "Boletellus ananas",
       "identifiers": {
         "Wikidata": "Q1076281",
@@ -8481,7 +8542,7 @@
       ]
     },
     "Boletus barrowsii": {
-      "__lastScrape__": 1796623471049,
+      "__lastScrape__": 1796691386466,
       "latinName": "Boletus barrowsii",
       "identifiers": {
         "Wikidata": "Q1102113",
@@ -8507,7 +8568,7 @@
       ]
     },
     "Boletus chilensis": {
-      "__lastScrape__": 1796615790719,
+      "__lastScrape__": 1796690813243,
       "latinName": "Boletus chilensis",
       "identifiers": {
         "Wikidata": "Q81798215",
@@ -8584,7 +8645,7 @@
       ]
     },
     "Boletus fibrillosus": {
-      "__lastScrape__": 1796625364144,
+      "__lastScrape__": 1796691411303,
       "latinName": "Boletus fibrillosus",
       "identifiers": {
         "Wikidata": "Q2909349",
@@ -8656,7 +8717,7 @@
       ]
     },
     "Boletus nobilis": {
-      "__lastScrape__": 1796623192377,
+      "__lastScrape__": 1796690850531,
       "latinName": "Boletus nobilis",
       "identifiers": {
         "Wikidata": "Q2909353",
@@ -8781,7 +8842,7 @@
       "morphologyTags": ["hymeniumType:pores", "capShape:convex", "ecologicalType:mycorrhizal"]
     },
     "Boletus regineus": {
-      "__lastScrape__": 1796625392873,
+      "__lastScrape__": 1796691358209,
       "latinName": "Boletus regineus",
       "identifiers": {
         "Wikidata": "Q2909367",
@@ -9017,7 +9078,7 @@
       ]
     },
     "Boletus subluridellus": {
-      "__lastScrape__": 1796623254390,
+      "__lastScrape__": 1796691379495,
       "latinName": "Boletus subluridellus",
       "identifiers": {
         "Wikidata": "Q4035283",
@@ -9112,7 +9173,7 @@
       ]
     },
     "Boletus umbrinipileus": {
-      "__lastScrape__": 1796623219985,
+      "__lastScrape__": 1796691362346,
       "latinName": "Boletus umbrinipileus",
       "identifiers": {
         "Wikidata": "Q107527112",
@@ -9290,7 +9351,7 @@
       ]
     },
     "Britzelmayria multipedata": {
-      "__lastScrape__": 1796615776138,
+      "__lastScrape__": 1796690793507,
       "latinName": "Britzelmayria multipedata",
       "identifiers": {
         "Wikidata": "Q105125651",
@@ -9402,7 +9463,7 @@
       ]
     },
     "Butyriboletus roseoflavus": {
-      "__lastScrape__": 1796623506194,
+      "__lastScrape__": 1796691374906,
       "latinName": "Butyriboletus roseoflavus",
       "identifiers": {
         "Wikidata": "Q17153027",
@@ -9425,7 +9486,7 @@
       ]
     },
     "Calbovista": {
-      "__lastScrape__": 1796623183103,
+      "__lastScrape__": 1796690838959,
       "latinName": "Calbovista",
       "identifiers": {
         "Wikidata": "Q5018653",
@@ -9508,7 +9569,7 @@
       ]
     },
     "Callistosporium vinosobrunneum": {
-      "__lastScrape__": 1796625312613,
+      "__lastScrape__": 1796691416950,
       "latinName": "Callistosporium vinosobrunneum",
       "identifiers": {
         "Wikidata": "Q5022818",
@@ -9533,7 +9594,7 @@
       ]
     },
     "Caloboletus calopus": {
-      "__lastScrape__": 1796615781454,
+      "__lastScrape__": 1796690804805,
       "latinName": "Caloboletus calopus",
       "identifiers": {
         "Wikidata": "Q29784429",
@@ -9604,7 +9665,7 @@
       ]
     },
     "Caloboletus radicans": {
-      "__lastScrape__": 1796615780633,
+      "__lastScrape__": 1796690801000,
       "latinName": "Caloboletus radicans",
       "identifiers": {
         "Wikidata": "Q64785775",
@@ -9630,7 +9691,7 @@
       ]
     },
     "Caloboletus rubripes": {
-      "__lastScrape__": 1796615794943,
+      "__lastScrape__": 1796690820469,
       "latinName": "Caloboletus rubripes",
       "identifiers": {
         "Wikidata": "Q41632318",
@@ -9655,7 +9716,7 @@
       ]
     },
     "Calocera cornea": {
-      "__lastScrape__": 1796623476600,
+      "__lastScrape__": 1796691433918,
       "latinName": "Calocera cornea",
       "identifiers": {
         "Wikidata": "Q175548",
@@ -9690,7 +9751,7 @@
       ]
     },
     "Calocera viscosa": {
-      "__lastScrape__": 1796615770617,
+      "__lastScrape__": 1796690784962,
       "latinName": "Calocera viscosa",
       "identifiers": {
         "Wikidata": "Q256970",
@@ -9724,7 +9785,7 @@
       ]
     },
     "Calocybe carnea": {
-      "__lastScrape__": 1796615767030,
+      "__lastScrape__": 1796690781295,
       "latinName": "Calocybe carnea",
       "identifiers": {
         "Wikidata": "Q3490762",
@@ -9786,6 +9847,35 @@
         "ecologicalType:mycorrhizal",
         "ecologicalType:saprotrophic",
         "howEdible:choice"
+      ]
+    },
+    "Calocybe onychina": {
+      "__lastScrape__": 1796691371621,
+      "latinName": "Calocybe onychina",
+      "identifiers": {
+        "Wikidata": "Q10610363",
+        "CoL": "697FF",
+        "EPPO": "CLCBON",
+        "GBIF (old)": "2530567",
+        "iNaturalist": "381455",
+        "IndexFungorum": "253688",
+        "IRMNG": "11440018",
+        "MycoBank": "253688",
+        "NBN": "NBNSYS0000162269",
+        "NCBI": "1703247",
+        "NZOR": "bda18d61-e88a-4cd2-9b15-9d17d333a065",
+        "NZPCN": "calocybe-onychina",
+        "SpeciesFungorum": "253688"
+      },
+      "morphologyTags": [
+        "hymeniumType:gills",
+        "capShape:convex",
+        "capShape:flat",
+        "whichGills:adnexed",
+        "whichGills:emarginate",
+        "stipeCharacter:bare",
+        "sporePrintColor:ffffff",
+        "howEdible:caution-not-recommended"
       ]
     },
     "Calonarius aureofulvus": {
@@ -9979,7 +10069,7 @@
       ]
     },
     "Calonarius xanthodryophilus": {
-      "__lastScrape__": 1796623486246,
+      "__lastScrape__": 1796691354982,
       "latinName": "Cortinarius xanthodryophilus",
       "identifiers": {
         "Wikidata": "Q21070707",
@@ -10187,7 +10277,7 @@
       ]
     },
     "Calvatia gigantea": {
-      "__lastScrape__": 1796623524240,
+      "__lastScrape__": 1796691354475,
       "latinName": "Calvatia gigantea",
       "identifiers": {
         "Wikidata": "Q222449",
@@ -10220,7 +10310,7 @@
       ]
     },
     "Calvatia pachyderma": {
-      "__lastScrape__": 1796623202802,
+      "__lastScrape__": 1796691387952,
       "latinName": "Calvatia pachyderma",
       "identifiers": {
         "Wikidata": "Q81185374",
@@ -10332,7 +10422,7 @@
       ]
     },
     "Candy cap": {
-      "__lastScrape__": 1796623505987,
+      "__lastScrape__": 1796691359385,
       "latinName": "Lactarius camphoratus",
       "identifiers": {
         "Wikidata": "Q28951",
@@ -10402,7 +10492,7 @@
       ]
     },
     "Cantharellus": {
-      "__lastScrape__": 1796615771330,
+      "__lastScrape__": 1796690785924,
       "latinName": "Cantharellus",
       "identifiers": {
         "Wikidata": "Q922335",
@@ -10491,7 +10581,7 @@
       ]
     },
     "Cantharellus appalachiensis": {
-      "__lastScrape__": 1796623187492,
+      "__lastScrape__": 1796690843022,
       "latinName": "Cantharellus appalachiensis",
       "identifiers": {
         "Wikidata": "Q4035835",
@@ -10541,7 +10631,7 @@
       ]
     },
     "Cantharellus californicus": {
-      "__lastScrape__": 1796625347199,
+      "__lastScrape__": 1796691362690,
       "latinName": "Cantharellus californicus",
       "identifiers": {
         "Wikidata": "Q2936589",
@@ -10686,7 +10776,7 @@
       ]
     },
     "Cantharellus flavus": {
-      "__lastScrape__": 1796615796309,
+      "__lastScrape__": 1796690827387,
       "latinName": "Cantharellus flavus",
       "identifiers": {
         "Wikidata": "Q5033733",
@@ -10714,7 +10804,7 @@
       ]
     },
     "Cantharellus formosus": {
-      "__lastScrape__": 1796623210866,
+      "__lastScrape__": 1796691429643,
       "latinName": "Cantharellus formosus",
       "identifiers": {
         "Wikidata": "Q5033734",
@@ -10742,7 +10832,7 @@
       ]
     },
     "Cantharellus friesii": {
-      "__lastScrape__": 1796625399523,
+      "__lastScrape__": 1796691357995,
       "latinName": "Cantharellus friesii",
       "identifiers": {
         "Wikidata": "Q596896",
@@ -10858,7 +10948,7 @@
       ]
     },
     "Cantharellus persicinus": {
-      "__lastScrape__": 1796625306460,
+      "__lastScrape__": 1796691371705,
       "latinName": "Cantharellus persicinus",
       "identifiers": {
         "Wikidata": "Q5033743",
@@ -10902,7 +10992,7 @@
       "morphologyTags": ["hymeniumType:gills", "capShape:convex", "howEdible:edible"]
     },
     "Cantharellus roseocanus": {
-      "__lastScrape__": 1796623191454,
+      "__lastScrape__": 1796690847140,
       "latinName": "Cantharellus roseocanus",
       "identifiers": {
         "Wikidata": "Q18386535",
@@ -11061,7 +11151,7 @@
       ]
     },
     "Catathelasma imperiale": {
-      "__lastScrape__": 1796615795154,
+      "__lastScrape__": 1796690820687,
       "latinName": "Catathelasma imperiale",
       "identifiers": {
         "Wikidata": "Q973516",
@@ -11091,7 +11181,7 @@
       ]
     },
     "Catathelasma ventricosum": {
-      "__lastScrape__": 1796623234457,
+      "__lastScrape__": 1796691361819,
       "latinName": "Catathelasma ventricosum",
       "identifiers": {
         "Wikidata": "Q10443831",
@@ -11149,7 +11239,7 @@
       ]
     },
     "Cerioporus squamosus": {
-      "__lastScrape__": 1796623226604,
+      "__lastScrape__": 1796691395862,
       "latinName": "Cerioporus squamosus",
       "identifiers": {
         "Wikidata": "Q96934111",
@@ -11372,7 +11462,7 @@
       ]
     },
     "Chlorophyllum molybdites": {
-      "__lastScrape__": 1796623476074,
+      "__lastScrape__": 1796691375752,
       "latinName": "Chlorophyllum molybdites",
       "identifiers": {
         "Wikidata": "Q146693",
@@ -11406,6 +11496,42 @@
         "sporePrintColor:7c8a68",
         "ecologicalType:saprotrophic",
         "howEdible:poisonous"
+      ]
+    },
+    "Chlorophyllum rhacodes": {
+      "__lastScrape__": 1796691671609,
+      "latinName": "Chlorophyllum rhacodes",
+      "identifiers": {
+        "Wikidata": "Q757119",
+        "Wikispecies": "Chlorophyllum rhacodes",
+        "AusFungi": "60022298",
+        "BioLib": "60528",
+        "CoL": "69XQ8",
+        "EoL": "196338",
+        "EPPO": "MLEPRH",
+        "GBIF (old)": "5955395",
+        "iNaturalist": "56535",
+        "IndexFungorum": "374433",
+        "IRMNG": "11410664",
+        "MycoBank": "374433",
+        "NatureServe": "2.911992",
+        "NBN": "NHMSYS0001477405",
+        "NCBI": "34436",
+        "NZOR": "b262905a-2f7d-4fe7-a8f6-f545bbeca7ed",
+        "Observation.org": "15363",
+        "Open Tree of Life": "484264",
+        "SpeciesFungorum": "374433"
+      },
+      "morphologyTags": [
+        "hymeniumType:gills",
+        "capShape:umbonate",
+        "capShape:convex",
+        "whichGills:free",
+        "stipeCharacter:ring",
+        "sporePrintColor:ffffff",
+        "ecologicalType:saprotrophic",
+        "howEdible:caution-not-recommended",
+        "howEdible:choice"
       ]
     },
     "Chondrostereum purpureum": {
@@ -11446,7 +11572,7 @@
       ]
     },
     "Chroogomphus ochraceus": {
-      "__lastScrape__": 1796615767834,
+      "__lastScrape__": 1796690784788,
       "latinName": "Chroogomphus ochraceus",
       "identifiers": {
         "Wikidata": "Q10451741",
@@ -11530,7 +11656,7 @@
       ]
     },
     "Clathrus archeri": {
-      "__lastScrape__": 1796625375440,
+      "__lastScrape__": 1796691379736,
       "latinName": "Clathrus archeri",
       "identifiers": {
         "Wikidata": "Q1757951",
@@ -11560,7 +11686,7 @@
       ]
     },
     "Clathrus baumii": {
-      "__lastScrape__": 1796623177852,
+      "__lastScrape__": 1796690831824,
       "latinName": "Clathrus baumii",
       "identifiers": {
         "Wikidata": "Q5128555",
@@ -11583,7 +11709,7 @@
       ]
     },
     "Clathrus bicolumnatus": {
-      "__lastScrape__": 1796623196597,
+      "__lastScrape__": 1796690858011,
       "latinName": "Clathrus bicolumnatus",
       "identifiers": {
         "Wikidata": "Q5128556",
@@ -11706,7 +11832,7 @@
       ]
     },
     "Clathrus delicatus": {
-      "__lastScrape__": 1796623175609,
+      "__lastScrape__": 1796690827465,
       "latinName": "Clathrus delicatus",
       "identifiers": {
         "Wikidata": "Q5128565",
@@ -11729,7 +11855,7 @@
       ]
     },
     "Clathrus hainanensis": {
-      "__lastScrape__": 1796625390022,
+      "__lastScrape__": 1796691374577,
       "latinName": "Clathrus hainanensis",
       "identifiers": {
         "Wikidata": "Q5128566",
@@ -11771,7 +11897,7 @@
       ]
     },
     "Clathrus mauritianus": {
-      "__lastScrape__": 1796623511217,
+      "__lastScrape__": 1796691425606,
       "latinName": "Clathrus mauritianus",
       "identifiers": {
         "Wikidata": "Q5128568",
@@ -11852,7 +11978,7 @@
       ]
     },
     "Clavaria fragilis": {
-      "__lastScrape__": 1796623492261,
+      "__lastScrape__": 1796691413663,
       "latinName": "Clavaria fragilis",
       "identifiers": {
         "Wikidata": "Q2424229",
@@ -11920,7 +12046,7 @@
       ]
     },
     "Clavariadelphus ligula": {
-      "__lastScrape__": 1796623541335,
+      "__lastScrape__": 1796691367349,
       "latinName": "Clavariadelphus ligula",
       "identifiers": {
         "Wikidata": "Q2978650",
@@ -11952,7 +12078,7 @@
       ]
     },
     "Clavariadelphus pistillaris": {
-      "__lastScrape__": 1796623177496,
+      "__lastScrape__": 1796690831301,
       "latinName": "Clavariadelphus pistillaris",
       "identifiers": {
         "Wikidata": "Q378947",
@@ -12146,7 +12272,7 @@
       ]
     },
     "Clavulinopsis corniculata": {
-      "__lastScrape__": 1796623178108,
+      "__lastScrape__": 1796690831937,
       "latinName": "Clavulinopsis corniculata",
       "identifiers": {
         "Wikidata": "Q3680341",
@@ -12380,7 +12506,7 @@
       ]
     },
     "Clitocybe glacialis": {
-      "__lastScrape__": 1796623196852,
+      "__lastScrape__": 1796690858152,
       "latinName": "Clitocybe glacialis",
       "identifiers": {
         "Wikidata": "Q15637421",
@@ -12531,7 +12657,7 @@
       ]
     },
     "Clitocybe violaceifolia": {
-      "__lastScrape__": 1796615791201,
+      "__lastScrape__": 1796690816307,
       "latinName": "Clitocybe violaceifolia",
       "identifiers": {
         "Wikidata": "Q107575118",
@@ -12574,7 +12700,7 @@
       ]
     },
     "Clitopaxillus alexandri": {
-      "__lastScrape__": 1796615785976,
+      "__lastScrape__": 1796690811823,
       "latinName": "Clitopaxillus alexandri",
       "identifiers": {
         "Wikidata": "Q101150492",
@@ -12702,6 +12828,34 @@
         "howEdible:unknown"
       ]
     },
+    "Collybia bakerensis": {
+      "__lastScrape__": 1796691395563,
+      "latinName": "Collybia bakerensis",
+      "identifiers": {
+        "Wikidata": "Q49632370",
+        "CoL": "X527",
+        "GBIF (old)": "3325840",
+        "iNaturalist": "499639",
+        "IndexFungorum": "285474",
+        "IUCN": "195923828",
+        "MycoBank": "285474",
+        "NatureServe": "2.979837",
+        "NCBI": "654685",
+        "Open Tree of Life": "1031642",
+        "SpeciesFungorum": "285474"
+      },
+      "morphologyTags": [
+        "hymeniumType:gills",
+        "capShape:convex",
+        "capShape:flat",
+        "whichGills:adnexed",
+        "whichGills:decurrent",
+        "stipeCharacter:bare",
+        "sporePrintColor:ffffff",
+        "ecologicalType:saprotrophic",
+        "howEdible:unknown"
+      ]
+    },
     "Collybia brunneocephala": {
       "__lastScrape__": 1796666302902,
       "latinName": "Collybia brunneocephala",
@@ -12752,7 +12906,7 @@
       ]
     },
     "Collybia cookei": {
-      "__lastScrape__": 1796615791415,
+      "__lastScrape__": 1796690816612,
       "latinName": "Collybia cookei",
       "identifiers": {
         "Wikidata": "Q5147601",
@@ -12904,7 +13058,7 @@
       ]
     },
     "Collybia rivulosa": {
-      "__lastScrape__": 1796615781318,
+      "__lastScrape__": 1796690804350,
       "latinName": "Clitocybe rivulosa",
       "identifiers": {
         "Wikidata": "Q2720076",
@@ -12938,7 +13092,7 @@
       ]
     },
     "Collybia tuberosa": {
-      "__lastScrape__": 1796623520418,
+      "__lastScrape__": 1796691371844,
       "latinName": "Collybia tuberosa",
       "identifiers": {
         "Wikidata": "Q5147602",
@@ -12971,7 +13125,7 @@
       ]
     },
     "Collybiopsis confluens": {
-      "__lastScrape__": 1796623240474,
+      "__lastScrape__": 1796691426507,
       "latinName": "Collybiopsis confluens",
       "identifiers": {
         "Wikidata": "Q109524981",
@@ -13164,7 +13318,7 @@
       ]
     },
     "Conocybe crispella": {
-      "__lastScrape__": 1796625380630,
+      "__lastScrape__": 1796691366820,
       "latinName": "Conocybe crispella",
       "identifiers": {
         "Wikidata": "Q10458476",
@@ -13192,7 +13346,7 @@
       ]
     },
     "Conocybe macrospora": {
-      "__lastScrape__": 1796623258056,
+      "__lastScrape__": 1796691358530,
       "latinName": "Conocybe macrospora",
       "identifiers": {
         "Wikidata": "Q10657200",
@@ -13285,7 +13439,7 @@
       ]
     },
     "Conocybe rugosa": {
-      "__lastScrape__": 1796623467165,
+      "__lastScrape__": 1796691387692,
       "latinName": "Conocybe rugosa",
       "identifiers": {
         "Wikidata": "Q10458525",
@@ -13406,7 +13560,7 @@
       ]
     },
     "Conocybe vaginata": {
-      "__lastScrape__": 1796625339681,
+      "__lastScrape__": 1796691426593,
       "latinName": "Conocybe vaginata",
       "identifiers": {
         "Wikidata": "Q107588354",
@@ -13455,7 +13609,7 @@
       ]
     },
     "Conocybe volviornata": {
-      "__lastScrape__": 1796625388433,
+      "__lastScrape__": 1796691391005,
       "latinName": "Conocybe volviornata",
       "identifiers": {
         "Wikidata": "Q107588367",
@@ -13561,7 +13715,7 @@
       ]
     },
     "Coprinellus domesticus": {
-      "__lastScrape__": 1796623500464,
+      "__lastScrape__": 1796691351285,
       "latinName": "Coprinellus domesticus",
       "identifiers": {
         "Wikidata": "Q5168907",
@@ -13664,7 +13818,7 @@
       ]
     },
     "Coprinopsis aesontiensis": {
-      "__lastScrape__": 1796625356612,
+      "__lastScrape__": 1796691388071,
       "latinName": "Coprinopsis aesontiensis",
       "identifiers": {
         "Wikidata": "Q107588561",
@@ -13985,7 +14139,7 @@
       ]
     },
     "Coprinopsis uliginicola": {
-      "__lastScrape__": 1796615780436,
+      "__lastScrape__": 1796690800877,
       "latinName": "Coprinopsis uliginicola",
       "identifiers": {
         "Wikidata": "Q107588772",
@@ -14037,7 +14191,7 @@
       ]
     },
     "Coprinus comatus": {
-      "__lastScrape__": 1796615795661,
+      "__lastScrape__": 1796690823975,
       "latinName": "Coprinus comatus",
       "identifiers": {
         "Wikidata": "Q275125",
@@ -14106,7 +14260,7 @@
       ]
     },
     "Cordyceps militaris": {
-      "__lastScrape__": 1796625321737,
+      "__lastScrape__": 1796691365903,
       "latinName": "Cordyceps militaris",
       "identifiers": {
         "Wikidata": "Q2118699",
@@ -14168,7 +14322,7 @@
       ]
     },
     "Cortinarius alboglobosus": {
-      "__lastScrape__": 1796623186926,
+      "__lastScrape__": 1796690842709,
       "latinName": "Cortinarius alboglobosus",
       "identifiers": {
         "Wikidata": "Q107596749",
@@ -14193,7 +14347,7 @@
       ]
     },
     "Cortinarius alboviolaceus": {
-      "__lastScrape__": 1796625398736,
+      "__lastScrape__": 1796691404208,
       "latinName": "Cortinarius alboviolaceus",
       "identifiers": {
         "Wikidata": "Q3915839",
@@ -14228,7 +14382,7 @@
       ]
     },
     "Cortinarius anomalodelicatus": {
-      "__lastScrape__": 1796615787028,
+      "__lastScrape__": 1796690812011,
       "latinName": "Cortinarius anomalodelicatus",
       "identifiers": {
         "Wikidata": "Q136708950",
@@ -14413,7 +14567,7 @@
       ]
     },
     "Cortinarius boulderensis": {
-      "__lastScrape__": 1796623542543,
+      "__lastScrape__": 1796691378512,
       "latinName": "Cortinarius boulderensis",
       "identifiers": {
         "Wikidata": "Q49447948",
@@ -14439,7 +14593,7 @@
       ]
     },
     "Cortinarius camphoratus": {
-      "__lastScrape__": 1796625359585,
+      "__lastScrape__": 1796691430013,
       "latinName": "Cortinarius camphoratus",
       "identifiers": {
         "Wikidata": "Q3915831",
@@ -14530,7 +14684,7 @@
       ]
     },
     "Cortinarius cardinalis": {
-      "__lastScrape__": 1796623500106,
+      "__lastScrape__": 1796691421778,
       "latinName": "Cortinarius cardinalis",
       "identifiers": {
         "Wikidata": "Q104083755",
@@ -14615,7 +14769,7 @@
       ]
     },
     "Cortinarius collinitus": {
-      "__lastScrape__": 1796623486769,
+      "__lastScrape__": 1796691378988,
       "latinName": "Cortinarius collinitus",
       "identifiers": {
         "Wikidata": "Q2591152",
@@ -14696,7 +14850,7 @@
       ]
     },
     "Cortinarius elatior": {
-      "__lastScrape__": 1796623195728,
+      "__lastScrape__": 1796690854757,
       "latinName": "Cortinarius elatior",
       "identifiers": {
         "Wikidata": "Q1805407",
@@ -14791,7 +14945,7 @@
       ]
     },
     "Cortinarius gentilis": {
-      "__lastScrape__": 1796623191987,
+      "__lastScrape__": 1796690847418,
       "latinName": "Cortinarius gentilis",
       "identifiers": {
         "Wikidata": "Q2614222",
@@ -14906,7 +15060,7 @@
       ]
     },
     "Cortinarius laniger": {
-      "__lastScrape__": 1796623472838,
+      "__lastScrape__": 1796691416778,
       "latinName": "Cortinarius laniger",
       "identifiers": {
         "Wikidata": "Q10708778",
@@ -14967,7 +15121,7 @@
       ]
     },
     "Cortinarius mucosus": {
-      "__lastScrape__": 1796623519173,
+      "__lastScrape__": 1796691383389,
       "latinName": "Cortinarius mucosus",
       "identifiers": {
         "Wikidata": "Q1593907",
@@ -15021,7 +15175,7 @@
       ]
     },
     "Cortinarius nettieae": {
-      "__lastScrape__": 1796615770782,
+      "__lastScrape__": 1796690785045,
       "latinName": "Cortinarius nettieae",
       "identifiers": {
         "Wikidata": "Q136719684",
@@ -15236,7 +15390,7 @@
       ]
     },
     "Cortinarius seidliae": {
-      "__lastScrape__": 1796623249838,
+      "__lastScrape__": 1796691354891,
       "latinName": "Cortinarius seidliae",
       "identifiers": {
         "Wikidata": "Q53338650",
@@ -15317,7 +15471,7 @@
       ]
     },
     "Cortinarius traganus": {
-      "__lastScrape__": 1796623225764,
+      "__lastScrape__": 1796691394884,
       "latinName": "Cortinarius traganus",
       "identifiers": {
         "Wikidata": "Q948871",
@@ -15347,7 +15501,7 @@
       ]
     },
     "Cortinarius trivialis": {
-      "__lastScrape__": 1796615780827,
+      "__lastScrape__": 1796690801082,
       "latinName": "Cortinarius trivialis",
       "identifiers": {
         "Wikidata": "Q2566605",
@@ -15441,7 +15595,7 @@
       ]
     },
     "Cortinarius vanduzerensis": {
-      "__lastScrape__": 1796623187855,
+      "__lastScrape__": 1796690843395,
       "latinName": "Cortinarius vanduzerensis",
       "identifiers": {
         "Wikidata": "Q4036575",
@@ -15557,7 +15711,7 @@
       ]
     },
     "Craterellus": {
-      "__lastScrape__": 1796623192587,
+      "__lastScrape__": 1796690850962,
       "latinName": "Craterellus",
       "identifiers": {
         "Wikidata": "Q2097845",
@@ -15673,7 +15827,7 @@
       ]
     },
     "Craterellus cornucopioides": {
-      "__lastScrape__": 1796623187101,
+      "__lastScrape__": 1796690842815,
       "latinName": "Craterellus cornucopioides",
       "identifiers": {
         "Wikidata": "Q857903",
@@ -15735,7 +15889,7 @@
       ]
     },
     "Craterellus ignicolor": {
-      "__lastScrape__": 1796623221614,
+      "__lastScrape__": 1796691392046,
       "latinName": "Craterellus ignicolor",
       "identifiers": {
         "Wikidata": "Q107600504",
@@ -15761,7 +15915,7 @@
       ]
     },
     "Craterellus lutescens": {
-      "__lastScrape__": 1796615780081,
+      "__lastScrape__": 1796690800601,
       "latinName": "Craterellus lutescens",
       "identifiers": {
         "Wikidata": "Q1478429",
@@ -15823,7 +15977,7 @@
       ]
     },
     "Crepidotus applanatus": {
-      "__lastScrape__": 1796615791622,
+      "__lastScrape__": 1796690816730,
       "latinName": "Crepidotus applanatus",
       "identifiers": {
         "Wikidata": "Q4240246",
@@ -15853,7 +16007,7 @@
       ]
     },
     "Crepidotus cesatii": {
-      "__lastScrape__": 1796623195935,
+      "__lastScrape__": 1796690855087,
       "latinName": "Crepidotus cesatii",
       "identifiers": {
         "Wikidata": "Q4240239",
@@ -16069,7 +16223,7 @@
       ]
     },
     "Crinipellis zonata": {
-      "__lastScrape__": 1796623185970,
+      "__lastScrape__": 1796690839284,
       "latinName": "Crinipellis zonata",
       "identifiers": {
         "Wikidata": "Q4036680",
@@ -16126,7 +16280,7 @@
       ]
     },
     "Cryptoporus volvatus": {
-      "__lastScrape__": 1796623499745,
+      "__lastScrape__": 1796691399472,
       "latinName": "Cryptoporus volvatus",
       "identifiers": {
         "Wikidata": "Q855952",
@@ -16156,7 +16310,7 @@
       ]
     },
     "Cuphophyllus pratensis": {
-      "__lastScrape__": 1796623510792,
+      "__lastScrape__": 1796691383248,
       "latinName": "Cuphophyllus pratensis",
       "identifiers": {
         "Wikidata": "Q934772",
@@ -16188,7 +16342,7 @@
       ]
     },
     "Cuphophyllus rainierensis": {
-      "__lastScrape__": 1796625383833,
+      "__lastScrape__": 1796691374290,
       "latinName": "Cuphophyllus rainierensis",
       "identifiers": {
         "Wikidata": "Q107608824",
@@ -16209,7 +16363,7 @@
       ]
     },
     "Cuphophyllus russocoriaceus": {
-      "__lastScrape__": 1796615767191,
+      "__lastScrape__": 1796690781395,
       "latinName": "Cuphophyllus russocoriaceus",
       "identifiers": {
         "Wikidata": "Q84335114",
@@ -16397,7 +16551,7 @@
       ]
     },
     "Cyclocybe aegerita": {
-      "__lastScrape__": 1796623473186,
+      "__lastScrape__": 1796691363314,
       "latinName": "Cyclocybe aegerita",
       "identifiers": {
         "Wikidata": "Q27668537",
@@ -16455,7 +16609,7 @@
       ]
     },
     "Cyclocybe parasitica": {
-      "__lastScrape__": 1796623176147,
+      "__lastScrape__": 1796690827632,
       "latinName": "Cyclocybe parasitica",
       "identifiers": {
         "Wikidata": "Q62852738",
@@ -16512,7 +16666,7 @@
       ]
     },
     "Cyptotrama chrysopepla": {
-      "__lastScrape__": 1796615784936,
+      "__lastScrape__": 1796690808132,
       "latinName": "Cyptotrama chrysopeplum",
       "identifiers": {
         "Wikidata": "Q5200566",
@@ -16591,7 +16745,7 @@
       ]
     },
     "Cystoagaricus strobilomyces": {
-      "__lastScrape__": 1796625336560,
+      "__lastScrape__": 1796691353733,
       "latinName": "Cystoagaricus strobilomyces",
       "identifiers": {
         "Wikidata": "Q10465213",
@@ -16620,7 +16774,7 @@
       ]
     },
     "Cystoderma amianthinum": {
-      "__lastScrape__": 1796623534509,
+      "__lastScrape__": 1796691429282,
       "latinName": "Cystoderma amianthinum",
       "identifiers": {
         "Wikidata": "Q470766",
@@ -16655,7 +16809,7 @@
       ]
     },
     "Cystoderma carcharias": {
-      "__lastScrape__": 1796615772472,
+      "__lastScrape__": 1796690789821,
       "latinName": "Cystoderma carcharias",
       "identifiers": {
         "Wikidata": "Q2640662",
@@ -16687,7 +16841,7 @@
       ]
     },
     "Cystoderma carcharias var. fallax": {
-      "__lastScrape__": 1796615784002,
+      "__lastScrape__": 1796690805191,
       "latinName": "Cystoderma fallax",
       "identifiers": {
         "Wikidata": "Q10465235",
@@ -16853,7 +17007,7 @@
       ]
     },
     "Cystolepiota potassiovirens": {
-      "__lastScrape__": 1796623458303,
+      "__lastScrape__": 1796691395032,
       "latinName": "Cystolepiota potassiovirens",
       "identifiers": {
         "Wikidata": "Q107611716",
@@ -17099,7 +17253,7 @@
       ]
     },
     "Destuntzia rubra": {
-      "__lastScrape__": 1796623191207,
+      "__lastScrape__": 1796690847030,
       "latinName": "Destuntzia rubra",
       "identifiers": {
         "Wikidata": "Q10469876",
@@ -17125,7 +17279,7 @@
       ]
     },
     "Dictyocephalos": {
-      "__lastScrape__": 1796615767652,
+      "__lastScrape__": 1796690781775,
       "latinName": "Dictyocephalos attenuatus",
       "identifiers": {
         "Wikidata": "Q10471659",
@@ -17175,7 +17329,7 @@
       ]
     },
     "Discina gigas": {
-      "__lastScrape__": 1796615794733,
+      "__lastScrape__": 1796690819967,
       "latinName": "Discina gigas",
       "identifiers": {
         "Wikidata": "Q107643749",
@@ -17198,7 +17352,7 @@
       ]
     },
     "Disciotis venosa": {
-      "__lastScrape__": 1796615785531,
+      "__lastScrape__": 1796690809307,
       "latinName": "Disciotis venosa",
       "identifiers": {
         "Wikidata": "Q1553596",
@@ -17234,7 +17388,7 @@
       ]
     },
     "Dissingia leucomelaena": {
-      "__lastScrape__": 1796623176867,
+      "__lastScrape__": 1796690828265,
       "latinName": "Dissingia leucomelaena",
       "identifiers": {
         "Wikidata": "Q108933624",
@@ -17332,7 +17486,7 @@
       ]
     },
     "Echinodontium tinctorium": {
-      "__lastScrape__": 1796623177083,
+      "__lastScrape__": 1796690830891,
       "latinName": "Echinodontium tinctorium",
       "identifiers": {
         "Wikidata": "Q5332475",
@@ -17361,7 +17515,7 @@
       ]
     },
     "Entocybe nitida": {
-      "__lastScrape__": 1796625380252,
+      "__lastScrape__": 1796691411809,
       "latinName": "Entocybe nitida",
       "identifiers": {
         "Wikidata": "Q23034863",
@@ -17436,7 +17590,7 @@
       ]
     },
     "Entoloma bloxamii": {
-      "__lastScrape__": 1796625379339,
+      "__lastScrape__": 1796691374411,
       "latinName": "Entoloma bloxamii",
       "identifiers": {
         "Wikidata": "Q1956186",
@@ -17467,7 +17621,7 @@
       ]
     },
     "Entoloma ferruginans": {
-      "__lastScrape__": 1796615790205,
+      "__lastScrape__": 1796690812650,
       "latinName": "Entoloma ferruginans",
       "identifiers": {
         "Wikidata": "Q21162598",
@@ -17513,7 +17667,7 @@
       ]
     },
     "Entoloma formosum": {
-      "__lastScrape__": 1796623519086,
+      "__lastScrape__": 1796691429380,
       "latinName": "Entoloma formosum",
       "identifiers": {
         "Wikidata": "Q10484623",
@@ -17731,7 +17885,7 @@
       ]
     },
     "Entoloma sericellum": {
-      "__lastScrape__": 1796615789920,
+      "__lastScrape__": 1796690812570,
       "latinName": "Entoloma sericellum",
       "identifiers": {
         "Wikidata": "Q4038106",
@@ -17909,7 +18063,7 @@
       ]
     },
     "Exsudoporus frostii": {
-      "__lastScrape__": 1796625398597,
+      "__lastScrape__": 1796691422577,
       "latinName": "Exsudoporus frostii",
       "identifiers": {
         "Wikidata": "Q41712963",
@@ -17934,7 +18088,7 @@
       ]
     },
     "Faerberia": {
-      "__lastScrape__": 1796623546371,
+      "__lastScrape__": 1796691404095,
       "latinName": "Faerberia",
       "identifiers": {
         "Wikidata": "Q5429328",
@@ -17963,7 +18117,7 @@
       ]
     },
     "Favolaschia calocera": {
-      "__lastScrape__": 1796625321364,
+      "__lastScrape__": 1796691395277,
       "latinName": "Favolaschia calocera",
       "identifiers": {
         "Wikidata": "Q1610696",
@@ -17993,7 +18147,7 @@
       ]
     },
     "Fistulina hepatica": {
-      "__lastScrape__": 1796623466135,
+      "__lastScrape__": 1796691378902,
       "latinName": "Fistulina hepatica",
       "identifiers": {
         "Wikidata": "Q631566",
@@ -18112,6 +18266,35 @@
         "howEdible:choice"
       ]
     },
+    "Flammulina populicola": {
+      "__lastScrape__": 1796691672590,
+      "latinName": "Flammulina populicola",
+      "identifiers": {
+        "Wikidata": "Q10496299",
+        "CoL": "6J83F",
+        "EoL": "6697737",
+        "GBIF (old)": "5459196",
+        "iNaturalist": "498109",
+        "IndexFungorum": "460399",
+        "MycoBank": "460399",
+        "NatureServe": "2.1062408",
+        "NBN": "BMSSYS0000045497",
+        "NCBI": "72155",
+        "Open Tree of Life": "409448",
+        "SpeciesFungorum": "460399"
+      },
+      "morphologyTags": [
+        "hymeniumType:gills",
+        "capShape:convex",
+        "capShape:flat",
+        "whichGills:adnexed",
+        "whichGills:emarginate",
+        "stipeCharacter:bare",
+        "sporePrintColor:ffffff",
+        "ecologicalType:saprotrophic",
+        "howEdible:edible"
+      ]
+    },
     "Flammulina velutipes": {
       "__lastScrape__": 1796666321782,
       "latinName": "Flammulina velutipes",
@@ -18196,7 +18379,7 @@
       "morphologyTags": ["hymeniumType:pores", "howEdible:inedible"]
     },
     "Fomes fomentarius": {
-      "__lastScrape__": 1796615776503,
+      "__lastScrape__": 1796690796532,
       "latinName": "Fomes fomentarius",
       "identifiers": {
         "Wikidata": "Q229814",
@@ -18259,7 +18442,7 @@
       ]
     },
     "Fomitopsis mounceae": {
-      "__lastScrape__": 1796625311228,
+      "__lastScrape__": 1796691404293,
       "latinName": "Fomitopsis mounceae",
       "identifiers": {
         "Wikidata": "Q100152243",
@@ -18285,7 +18468,7 @@
       ]
     },
     "Fomitopsis pinicola": {
-      "__lastScrape__": 1796623462012,
+      "__lastScrape__": 1796691387417,
       "latinName": "Fomitopsis pinicola",
       "identifiers": {
         "Wikidata": "Q1928270",
@@ -18348,7 +18531,7 @@
       ]
     },
     "Fuscoporia gilva": {
-      "__lastScrape__": 1796623187303,
+      "__lastScrape__": 1796690842946,
       "latinName": "Fuscoporia gilva",
       "identifiers": {
         "Wikidata": "Q105054429",
@@ -18412,7 +18595,7 @@
       ]
     },
     "Galerina semilanceata": {
-      "__lastScrape__": 1796623215827,
+      "__lastScrape__": 1796691433425,
       "latinName": "Galera semilanceata",
       "identifiers": {
         "Wikidata": "Q63533615",
@@ -18526,7 +18709,7 @@
       ]
     },
     "Ganoderma australe": {
-      "__lastScrape__": 1796623182302,
+      "__lastScrape__": 1796690835670,
       "latinName": "Ganoderma australe",
       "identifiers": {
         "Wikidata": "Q5521455",
@@ -18559,7 +18742,7 @@
       ]
     },
     "Ganoderma curtisii": {
-      "__lastScrape__": 1796615784667,
+      "__lastScrape__": 1796690808054,
       "latinName": "Ganoderma curtisii",
       "identifiers": {
         "Wikidata": "Q5521447",
@@ -18680,7 +18863,7 @@
       ]
     },
     "Ganoderma tsugae": {
-      "__lastScrape__": 1796623229984,
+      "__lastScrape__": 1796691390887,
       "latinName": "Ganoderma tsugae",
       "identifiers": {
         "Wikidata": "Q5521451",
@@ -18709,7 +18892,7 @@
       ]
     },
     "Gastroboletus valdivianus": {
-      "__lastScrape__": 1796623191011,
+      "__lastScrape__": 1796690846875,
       "latinName": "Gastroboletus valdivianus",
       "identifiers": {
         "Wikidata": "Q10503312",
@@ -18752,7 +18935,7 @@
       ]
     },
     "Gautieria monticola": {
-      "__lastScrape__": 1796625306649,
+      "__lastScrape__": 1796691351101,
       "latinName": "Gautieria monticola",
       "identifiers": {
         "Wikidata": "Q5527937",
@@ -18959,7 +19142,7 @@
       ]
     },
     "Geastrum entomophilum": {
-      "__lastScrape__": 1796623183286,
+      "__lastScrape__": 1796690839037,
       "latinName": "Geastrum entomophilum",
       "identifiers": {
         "Wikidata": "Q5529517",
@@ -19069,7 +19252,7 @@
       ]
     },
     "Geastrum leptospermum": {
-      "__lastScrape__": 1796625317641,
+      "__lastScrape__": 1796691374999,
       "latinName": "Geastrum leptospermum",
       "identifiers": {
         "Wikidata": "Q5529521",
@@ -19153,7 +19336,7 @@
       ]
     },
     "Geastrum saccatum": {
-      "__lastScrape__": 1796615772189,
+      "__lastScrape__": 1796690789290,
       "latinName": "Geastrum saccatum",
       "identifiers": {
         "Wikidata": "Q5225905",
@@ -19324,7 +19507,7 @@
       ]
     },
     "Geopyxis vulcanalis": {
-      "__lastScrape__": 1796615775721,
+      "__lastScrape__": 1796690793233,
       "latinName": "Geopyxis vulcanalis",
       "identifiers": {
         "Wikidata": "Q21010345",
@@ -19508,7 +19691,7 @@
       ]
     },
     "Glutinoglossum glutinosum": {
-      "__lastScrape__": 1796615775035,
+      "__lastScrape__": 1796690790006,
       "latinName": "Glutinoglossum glutinosum",
       "identifiers": {
         "Wikidata": "Q14916824",
@@ -19662,7 +19845,7 @@
       ]
     },
     "Gomphidius smithii": {
-      "__lastScrape__": 1796625400151,
+      "__lastScrape__": 1796691357899,
       "latinName": "Gomphidius smithii",
       "identifiers": {
         "Wikidata": "Q24976389",
@@ -19749,7 +19932,7 @@
       ]
     },
     "Grifola frondosa": {
-      "__lastScrape__": 1796625359687,
+      "__lastScrape__": 1796691413420,
       "latinName": "Grifola frondosa",
       "identifiers": {
         "Wikidata": "Q1165686",
@@ -19864,7 +20047,7 @@
       ]
     },
     "Gymnopilus aculeatus": {
-      "__lastScrape__": 1796615785816,
+      "__lastScrape__": 1796690811740,
       "latinName": "Gymnopilus aculeatus",
       "identifiers": {
         "Wikidata": "Q5624700",
@@ -19932,7 +20115,7 @@
       ]
     },
     "Gymnopilus alienus": {
-      "__lastScrape__": 1796623511317,
+      "__lastScrape__": 1796691391249,
       "latinName": "Gymnopilus alienus",
       "identifiers": {
         "Wikidata": "Q10763385",
@@ -19995,7 +20178,7 @@
       ]
     },
     "Gymnopilus amarissimus": {
-      "__lastScrape__": 1796623466950,
+      "__lastScrape__": 1796691350455,
       "latinName": "Gymnopilus amarissimus",
       "identifiers": {
         "Wikidata": "Q5624709",
@@ -20034,7 +20217,7 @@
       ]
     },
     "Gymnopilus anomalus": {
-      "__lastScrape__": 1796625325745,
+      "__lastScrape__": 1796691421968,
       "latinName": "Gymnopilus anomalus",
       "identifiers": {
         "Wikidata": "Q105055491",
@@ -20089,7 +20272,7 @@
       ]
     },
     "Gymnopilus aromaticus": {
-      "__lastScrape__": 1796625326905,
+      "__lastScrape__": 1796691370137,
       "latinName": "Gymnopilus aromaticus",
       "identifiers": {
         "Wikidata": "Q5624722",
@@ -20170,7 +20353,7 @@
       ]
     },
     "Gymnopilus aureobrunneus": {
-      "__lastScrape__": 1796623461571,
+      "__lastScrape__": 1796691425525,
       "latinName": "Gymnopilus aureobrunneus",
       "identifiers": {
         "Wikidata": "Q5624723",
@@ -20190,7 +20373,7 @@
       ]
     },
     "Gymnopilus austropicreus": {
-      "__lastScrape__": 1796623532921,
+      "__lastScrape__": 1796691403835,
       "latinName": "Gymnopilus austropicreus",
       "identifiers": {
         "Wikidata": "Q5624727",
@@ -20272,7 +20455,7 @@
       ]
     },
     "Gymnopilus bakeri": {
-      "__lastScrape__": 1796623176441,
+      "__lastScrape__": 1796690828041,
       "latinName": "Gymnopilus bakeri",
       "identifiers": {
         "Wikidata": "Q5624733",
@@ -20292,7 +20475,7 @@
       ]
     },
     "Gymnopilus bellulus": {
-      "__lastScrape__": 1796615776905,
+      "__lastScrape__": 1796690797203,
       "latinName": "Gymnopilus bellulus",
       "identifiers": {
         "Wikidata": "Q5624735",
@@ -20381,7 +20564,7 @@
       ]
     },
     "Gymnopilus brunneodiscus": {
-      "__lastScrape__": 1796625365389,
+      "__lastScrape__": 1796691367445,
       "latinName": "Gymnopilus brunneodiscus",
       "identifiers": {
         "Wikidata": "Q5624740",
@@ -20400,7 +20583,7 @@
       ]
     },
     "Gymnopilus bryophilus": {
-      "__lastScrape__": 1796623547999,
+      "__lastScrape__": 1796691355163,
       "latinName": "Gymnopilus bryophilus",
       "identifiers": {
         "Wikidata": "Q5624738",
@@ -20419,7 +20602,7 @@
       ]
     },
     "Gymnopilus caerulovirescens": {
-      "__lastScrape__": 1796615790534,
+      "__lastScrape__": 1796690813066,
       "latinName": "Gymnopilus caerulovirescens",
       "identifiers": {
         "Wikidata": "Q5624742",
@@ -20534,7 +20717,7 @@
       ]
     },
     "Gymnopilus chrysimyces": {
-      "__lastScrape__": 1796625370108,
+      "__lastScrape__": 1796691354335,
       "latinName": "Gymnopilus chrysimyces",
       "identifiers": {
         "Wikidata": "Q5624753",
@@ -20572,7 +20755,7 @@
       ]
     },
     "Gymnopilus chrysopellus": {
-      "__lastScrape__": 1796623263178,
+      "__lastScrape__": 1796691434104,
       "latinName": "Gymnopilus chrysopellus",
       "identifiers": {
         "Wikidata": "Q5624757",
@@ -20690,7 +20873,7 @@
       ]
     },
     "Gymnopilus croceoluteus": {
-      "__lastScrape__": 1796615767466,
+      "__lastScrape__": 1796690781668,
       "latinName": "Gymnopilus croceoluteus",
       "identifiers": {
         "Wikidata": "Q5624767",
@@ -20778,7 +20961,7 @@
       ]
     },
     "Gymnopilus decipiens": {
-      "__lastScrape__": 1796623501086,
+      "__lastScrape__": 1796691362219,
       "latinName": "Gymnopilus decipiens",
       "identifiers": {
         "Wikidata": "Q5227993",
@@ -20804,7 +20987,7 @@
       ]
     },
     "Gymnopilus decoratus": {
-      "__lastScrape__": 1796623177694,
+      "__lastScrape__": 1796690831522,
       "latinName": "Gymnopilus decoratus",
       "identifiers": {
         "Wikidata": "Q5624775",
@@ -20842,7 +21025,7 @@
       ]
     },
     "Gymnopilus depressus": {
-      "__lastScrape__": 1796625326267,
+      "__lastScrape__": 1796691422358,
       "latinName": "Gymnopilus depressus",
       "identifiers": {
         "Wikidata": "Q5624776",
@@ -20861,7 +21044,7 @@
       ]
     },
     "Gymnopilus dilepis": {
-      "__lastScrape__": 1796623496301,
+      "__lastScrape__": 1796691400356,
       "latinName": "Gymnopilus dilepis",
       "identifiers": {
         "Wikidata": "Q5231707",
@@ -20893,7 +21076,7 @@
       ]
     },
     "Gymnopilus earlei": {
-      "__lastScrape__": 1796625399102,
+      "__lastScrape__": 1796691379196,
       "latinName": "Gymnopilus earlei",
       "identifiers": {
         "Wikidata": "Q15636115",
@@ -21053,7 +21236,7 @@
       ]
     },
     "Gymnopilus farinaceus": {
-      "__lastScrape__": 1796623216821,
+      "__lastScrape__": 1796691362516,
       "latinName": "Gymnopilus farinaceus",
       "identifiers": {
         "Wikidata": "Q5624789",
@@ -21095,7 +21278,7 @@
       ]
     },
     "Gymnopilus fibrillosipes": {
-      "__lastScrape__": 1796615775329,
+      "__lastScrape__": 1796690792519,
       "latinName": "Gymnopilus fibrillosipes",
       "identifiers": {
         "Wikidata": "Q5624793",
@@ -21196,7 +21379,7 @@
       ]
     },
     "Gymnopilus flavus": {
-      "__lastScrape__": 1796623186741,
+      "__lastScrape__": 1796690842636,
       "latinName": "Gymnopilus flavus",
       "identifiers": {
         "Wikidata": "Q5235814",
@@ -21223,7 +21406,7 @@
       ]
     },
     "Gymnopilus foedatus": {
-      "__lastScrape__": 1796625345244,
+      "__lastScrape__": 1796691350045,
       "latinName": "Gymnopilus foedatus",
       "identifiers": {
         "Wikidata": "Q10763388",
@@ -21269,7 +21452,7 @@
       ]
     },
     "Gymnopilus fulvellus": {
-      "__lastScrape__": 1796625361179,
+      "__lastScrape__": 1796691429179,
       "latinName": "Gymnopilus fulvellus",
       "identifiers": {
         "Wikidata": "Q5624805",
@@ -21288,7 +21471,7 @@
       ]
     },
     "Gymnopilus fulvicolor": {
-      "__lastScrape__": 1796623201844,
+      "__lastScrape__": 1796691407090,
       "latinName": "Gymnopilus fulvicolor",
       "identifiers": {
         "Wikidata": "Q5624803",
@@ -21307,7 +21490,7 @@
       ]
     },
     "Gymnopilus fulviconicus": {
-      "__lastScrape__": 1796623195489,
+      "__lastScrape__": 1796690854560,
       "latinName": "Gymnopilus fulviconicus",
       "identifiers": {
         "Wikidata": "Q5624807",
@@ -21611,7 +21794,7 @@
       ]
     },
     "Gymnopilus imperialis": {
-      "__lastScrape__": 1796623175830,
+      "__lastScrape__": 1796690827540,
       "latinName": "Gymnopilus imperialis",
       "identifiers": {
         "Wikidata": "Q5624828",
@@ -21672,7 +21855,7 @@
       ]
     },
     "Gymnopilus janthinosarx": {
-      "__lastScrape__": 1796623527644,
+      "__lastScrape__": 1796691417296,
       "latinName": "Gymnopilus janthinosarx",
       "identifiers": {
         "Wikidata": "Q5624836",
@@ -21753,7 +21936,7 @@
       ]
     },
     "Gymnopilus karnalensis": {
-      "__lastScrape__": 1796623491493,
+      "__lastScrape__": 1796691362604,
       "latinName": "Gymnopilus karnalensis",
       "identifiers": {
         "Wikidata": "Q10763389",
@@ -21773,7 +21956,7 @@
       ]
     },
     "Gymnopilus karrara": {
-      "__lastScrape__": 1796623197633,
+      "__lastScrape__": 1796690858992,
       "latinName": "Gymnopilus karrara",
       "identifiers": {
         "Wikidata": "Q305092",
@@ -21794,7 +21977,7 @@
       ]
     },
     "Gymnopilus konkinyerius": {
-      "__lastScrape__": 1796615779670,
+      "__lastScrape__": 1796690797722,
       "latinName": "Gymnopilus konkinyerius",
       "identifiers": {
         "Wikidata": "Q5624838",
@@ -21914,7 +22097,7 @@
       ]
     },
     "Gymnopilus levis": {
-      "__lastScrape__": 1796615775906,
+      "__lastScrape__": 1796690793333,
       "latinName": "Gymnopilus levis",
       "identifiers": {
         "Wikidata": "Q5624846",
@@ -22003,7 +22186,7 @@
       ]
     },
     "Gymnopilus ludovicianus": {
-      "__lastScrape__": 1796623266437,
+      "__lastScrape__": 1796691362115,
       "latinName": "Gymnopilus ludovicianus",
       "identifiers": {
         "Wikidata": "Q5624852",
@@ -22177,7 +22360,7 @@
       ]
     },
     "Gymnopilus magnus": {
-      "__lastScrape__": 1796615790875,
+      "__lastScrape__": 1796690816086,
       "latinName": "Gymnopilus magnus",
       "identifiers": {
         "Wikidata": "Q5624862",
@@ -22216,7 +22399,7 @@
       ]
     },
     "Gymnopilus marginatus": {
-      "__lastScrape__": 1796623220642,
+      "__lastScrape__": 1796691430495,
       "latinName": "Gymnopilus marginatus",
       "identifiers": {
         "Wikidata": "Q5624865",
@@ -22237,7 +22420,7 @@
       ]
     },
     "Gymnopilus maritimus": {
-      "__lastScrape__": 1796623504935,
+      "__lastScrape__": 1796691407707,
       "latinName": "Gymnopilus maritimus",
       "identifiers": {
         "Wikidata": "Q5624867",
@@ -22296,7 +22479,7 @@
       "morphologyTags": ["hymeniumType:gills", "capShape:convex"]
     },
     "Gymnopilus megasporus": {
-      "__lastScrape__": 1796623180672,
+      "__lastScrape__": 1796690832018,
       "latinName": "Gymnopilus megasporus",
       "identifiers": {
         "Wikidata": "Q5624871",
@@ -22477,7 +22660,7 @@
       ]
     },
     "Gymnopilus mullaunius": {
-      "__lastScrape__": 1796625326594,
+      "__lastScrape__": 1796691422182,
       "latinName": "Gymnopilus mullaunius",
       "identifiers": {
         "Wikidata": "Q5624887",
@@ -22615,7 +22798,7 @@
       ]
     },
     "Gymnopilus noviholocirrhus": {
-      "__lastScrape__": 1796623457325,
+      "__lastScrape__": 1796691420471,
       "latinName": "Gymnopilus noviholocirrhus",
       "identifiers": {
         "Wikidata": "Q5624897",
@@ -22674,7 +22857,7 @@
       ]
     },
     "Gymnopilus ochraceus": {
-      "__lastScrape__": 1796623263600,
+      "__lastScrape__": 1796691361991,
       "latinName": "Gymnopilus ochraceus",
       "identifiers": {
         "Wikidata": "Q5624902",
@@ -22774,7 +22957,7 @@
       ]
     },
     "Gymnopilus oregonensis": {
-      "__lastScrape__": 1796625365180,
+      "__lastScrape__": 1796691382856,
       "latinName": "Gymnopilus oregonensis",
       "identifiers": {
         "Wikidata": "Q5624906",
@@ -22816,7 +22999,7 @@
       ]
     },
     "Gymnopilus oxylepis": {
-      "__lastScrape__": 1796623197448,
+      "__lastScrape__": 1796690858915,
       "latinName": "Gymnopilus oxylepis",
       "identifiers": {
         "Wikidata": "Q5624914",
@@ -22895,7 +23078,7 @@
       ]
     },
     "Gymnopilus panelloides": {
-      "__lastScrape__": 1796625359165,
+      "__lastScrape__": 1796691407991,
       "latinName": "Gymnopilus panelloides",
       "identifiers": {
         "Wikidata": "Q5624922",
@@ -22975,7 +23158,7 @@
       ]
     },
     "Gymnopilus parvisquamulosus": {
-      "__lastScrape__": 1796615794203,
+      "__lastScrape__": 1796690816803,
       "latinName": "Gymnopilus parvisquamulosus",
       "identifiers": {
         "Wikidata": "Q5624924",
@@ -23076,7 +23259,7 @@
       ]
     },
     "Gymnopilus permollis": {
-      "__lastScrape__": 1796623234998,
+      "__lastScrape__": 1796691362774,
       "latinName": "Gymnopilus permollis",
       "identifiers": {
         "Wikidata": "Q5624931",
@@ -23117,7 +23300,7 @@
       ]
     },
     "Gymnopilus pholiotoides": {
-      "__lastScrape__": 1796615779523,
+      "__lastScrape__": 1796690797537,
       "latinName": "Gymnopilus pholiotoides",
       "identifiers": {
         "Wikidata": "Q5624930",
@@ -23155,7 +23338,7 @@
       ]
     },
     "Gymnopilus picreus": {
-      "__lastScrape__": 1796623527992,
+      "__lastScrape__": 1796691411645,
       "latinName": "Gymnopilus picreus",
       "identifiers": {
         "Wikidata": "Q5624939",
@@ -23258,7 +23441,7 @@
       ]
     },
     "Gymnopilus pratensis": {
-      "__lastScrape__": 1796615768024,
+      "__lastScrape__": 1796690784865,
       "latinName": "Gymnopilus pratensis",
       "identifiers": {
         "Wikidata": "Q5624945",
@@ -23297,7 +23480,7 @@
       ]
     },
     "Gymnopilus psamminus": {
-      "__lastScrape__": 1796625364447,
+      "__lastScrape__": 1796691416358,
       "latinName": "Gymnopilus psamminus",
       "identifiers": {
         "Wikidata": "Q5624948",
@@ -23359,7 +23542,7 @@
       ]
     },
     "Gymnopilus pulchrifolius": {
-      "__lastScrape__": 1796625354361,
+      "__lastScrape__": 1796691351191,
       "latinName": "Gymnopilus pulchrifolius",
       "identifiers": {
         "Wikidata": "Q5624946",
@@ -23378,7 +23561,7 @@
       ]
     },
     "Gymnopilus punctifolius": {
-      "__lastScrape__": 1796623176656,
+      "__lastScrape__": 1796690828117,
       "latinName": "Gymnopilus punctifolius",
       "identifiers": {
         "Wikidata": "Q5624950",
@@ -23534,7 +23717,7 @@
       ]
     },
     "Gymnopilus robustus": {
-      "__lastScrape__": 1796583389768,
+      "__lastScrape__": 1796690809081,
       "latinName": "Gymnopilus robustus",
       "identifiers": {
         "Wikidata": "Q5624964",
@@ -23575,7 +23758,7 @@
       ]
     },
     "Gymnopilus rufobrunneus": {
-      "__lastScrape__": 1796583398056,
+      "__lastScrape__": 1796691398961,
       "latinName": "Gymnopilus rufobrunneus",
       "identifiers": {
         "Wikidata": "Q5624961",
@@ -23724,7 +23907,7 @@
       ]
     },
     "Gymnopilus sordidostipes": {
-      "__lastScrape__": 1796623243103,
+      "__lastScrape__": 1796691403157,
       "latinName": "Gymnopilus sordidostipes",
       "identifiers": {
         "Wikidata": "Q5624972",
@@ -23783,7 +23966,7 @@
       ]
     },
     "Gymnopilus spinulifer": {
-      "__lastScrape__": 1796583348974,
+      "__lastScrape__": 1796690849880,
       "latinName": "Gymnopilus spinulifer",
       "identifiers": {
         "Wikidata": "Q5624981",
@@ -23865,7 +24048,7 @@
       ]
     },
     "Gymnopilus subbellulus": {
-      "__lastScrape__": 1796625330827,
+      "__lastScrape__": 1796691375328,
       "latinName": "Gymnopilus subbellulus",
       "identifiers": {
         "Wikidata": "Q5624984",
@@ -23923,7 +24106,7 @@
       ]
     },
     "Gymnopilus subearlei": {
-      "__lastScrape__": 1796583393579,
+      "__lastScrape__": 1796690828371,
       "latinName": "Gymnopilus subearlei",
       "identifiers": {
         "Wikidata": "Q5624994",
@@ -23945,7 +24128,7 @@
       ]
     },
     "Gymnopilus suberis": {
-      "__lastScrape__": 1796583407056,
+      "__lastScrape__": 1796690789469,
       "latinName": "Gymnopilus suberis",
       "identifiers": {
         "Wikidata": "Q5624995",
@@ -23967,7 +24150,7 @@
       ]
     },
     "Gymnopilus subflavidus": {
-      "__lastScrape__": 1796583195189,
+      "__lastScrape__": 1796691408352,
       "latinName": "Gymnopilus subflavidus",
       "identifiers": {
         "Wikidata": "Q10763396",
@@ -24025,7 +24208,7 @@
       ]
     },
     "Gymnopilus subgeminellus": {
-      "__lastScrape__": 1796583063144,
+      "__lastScrape__": 1796691350829,
       "latinName": "Gymnopilus subgeminellus",
       "identifiers": {
         "Wikidata": "Q5625001",
@@ -24045,7 +24228,7 @@
       ]
     },
     "Gymnopilus submarasmioides": {
-      "__lastScrape__": 1796623181067,
+      "__lastScrape__": 1796690834730,
       "latinName": "Gymnopilus submarasmioides",
       "identifiers": {
         "Wikidata": "Q10763397",
@@ -24065,7 +24248,7 @@
       ]
     },
     "Gymnopilus subpenetrans": {
-      "__lastScrape__": 1796615776066,
+      "__lastScrape__": 1796690793420,
       "latinName": "Gymnopilus subpenetrans",
       "identifiers": {
         "Wikidata": "Q5625004",
@@ -24246,7 +24429,7 @@
       ]
     },
     "Gymnopilus terrestris": {
-      "__lastScrape__": 1796623533926,
+      "__lastScrape__": 1796691375418,
       "latinName": "Gymnopilus terrestris",
       "identifiers": {
         "Wikidata": "Q5625017",
@@ -24287,7 +24470,7 @@
       ]
     },
     "Gymnopilus testaceus": {
-      "__lastScrape__": 1796623248635,
+      "__lastScrape__": 1796691350138,
       "latinName": "Gymnopilus testaceus",
       "identifiers": {
         "Wikidata": "Q5625022",
@@ -24388,7 +24571,7 @@
       ]
     },
     "Gymnopilus tropicus": {
-      "__lastScrape__": 1796625378284,
+      "__lastScrape__": 1796691374658,
       "latinName": "Gymnopilus tropicus",
       "identifiers": {
         "Wikidata": "Q5625029",
@@ -24450,7 +24633,7 @@
       ]
     },
     "Gymnopilus unicolor": {
-      "__lastScrape__": 1796583247294,
+      "__lastScrape__": 1796690813169,
       "latinName": "Gymnopilus unicolor",
       "identifiers": {
         "Wikidata": "Q5625036",
@@ -24531,7 +24714,7 @@
       ]
     },
     "Gymnopilus ventricosus": {
-      "__lastScrape__": 1796583247457,
+      "__lastScrape__": 1796691358984,
       "latinName": "Gymnopilus ventricosus",
       "identifiers": {
         "Wikidata": "Q5625037",
@@ -24575,7 +24758,7 @@
       ]
     },
     "Gymnopilus viridans": {
-      "__lastScrape__": 1796583412621,
+      "__lastScrape__": 1796690834849,
       "latinName": "Gymnopilus viridans",
       "identifiers": {
         "Wikidata": "Q5625040",
@@ -24635,7 +24818,7 @@
       ]
     },
     "Gymnopus brassicolens": {
-      "__lastScrape__": 1796583218735,
+      "__lastScrape__": 1796691383845,
       "latinName": "Gymnopus brassicolens",
       "identifiers": {
         "Wikidata": "Q105055504",
@@ -24766,7 +24949,7 @@
       ]
     },
     "Gyromitra californica": {
-      "__lastScrape__": 1796615771182,
+      "__lastScrape__": 1796690785615,
       "latinName": "Gyromitra californica",
       "identifiers": {
         "Wikidata": "Q65048944",
@@ -24886,7 +25069,7 @@
       ]
     },
     "Gyroporus cyanescens": {
-      "__lastScrape__": 1796623240098,
+      "__lastScrape__": 1796691365780,
       "latinName": "Gyroporus cyanescens",
       "identifiers": {
         "Wikidata": "Q1462231",
@@ -24949,7 +25132,7 @@
       ]
     },
     "Hapalopilus croceus": {
-      "__lastScrape__": 1796583210144,
+      "__lastScrape__": 1796690834968,
       "latinName": "Hapalopilus croceus",
       "identifiers": {
         "Wikidata": "Q10659979",
@@ -24979,7 +25162,7 @@
       ]
     },
     "Hapalopilus rutilans": {
-      "__lastScrape__": 1796615775548,
+      "__lastScrape__": 1796690792965,
       "latinName": "Hapalopilus rutilans",
       "identifiers": {
         "Wikidata": "Q10571732",
@@ -25010,7 +25193,7 @@
       ]
     },
     "Harrya chromapes": {
-      "__lastScrape__": 1796583383083,
+      "__lastScrape__": 1796691410866,
       "latinName": "Harrya chromapes",
       "identifiers": {
         "Wikidata": "Q4368160",
@@ -25032,7 +25215,7 @@
       ]
     },
     "Hebeloma aminophilum": {
-      "__lastScrape__": 1796583117230,
+      "__lastScrape__": 1796691383110,
       "latinName": "Hebeloma aminophilum",
       "identifiers": {
         "Wikidata": "Q5695538",
@@ -25110,7 +25293,7 @@
       ]
     },
     "Hebeloma cavipes": {
-      "__lastScrape__": 1796583394033,
+      "__lastScrape__": 1796690854676,
       "latinName": "Hebeloma cavipes",
       "identifiers": {
         "Wikidata": "Q5695573",
@@ -25143,7 +25326,7 @@
       ]
     },
     "Hebeloma crustuliniforme": {
-      "__lastScrape__": 1796615790283,
+      "__lastScrape__": 1796690812794,
       "latinName": "Hebeloma crustuliniforme",
       "identifiers": {
         "Wikidata": "Q180150",
@@ -25302,7 +25485,7 @@
       ]
     },
     "Hebeloma praeolidum": {
-      "__lastScrape__": 1796623197834,
+      "__lastScrape__": 1796690859069,
       "latinName": "Hebeloma praeolidum",
       "identifiers": {
         "Wikidata": "Q107721770",
@@ -25328,7 +25511,7 @@
       ]
     },
     "Hebeloma sacchariolens": {
-      "__lastScrape__": 1796583363848,
+      "__lastScrape__": 1796690807973,
       "latinName": "Hebeloma sacchariolens",
       "identifiers": {
         "Wikidata": "Q10475329",
@@ -25422,7 +25605,7 @@
       ]
     },
     "Helvella acetabulum": {
-      "__lastScrape__": 1796583104316,
+      "__lastScrape__": 1796691391802,
       "latinName": "Helvella acetabulum",
       "identifiers": {
         "Wikidata": "Q3388167",
@@ -25483,7 +25666,7 @@
       ]
     },
     "Helvella corium": {
-      "__lastScrape__": 1796583189686,
+      "__lastScrape__": 1796691349946,
       "latinName": "Helvella corium",
       "identifiers": {
         "Wikidata": "Q3913782",
@@ -25541,6 +25724,31 @@
         "ecologicalType:saprotrophic",
         "ecologicalType:mycorrhizal",
         "howEdible:poisonous"
+      ]
+    },
+    "Helvella dryophila": {
+      "__lastScrape__": 1796691671134,
+      "latinName": "Helvella dryophila",
+      "identifiers": {
+        "Wikidata": "Q15632920",
+        "CoL": "3KJXJ",
+        "GBIF (old)": "7564028",
+        "iNaturalist": "354699",
+        "IndexFungorum": "802331",
+        "MycoBank": "802331",
+        "NatureServe": "2.1089052",
+        "NCBI": "1256058",
+        "Open Tree of Life": "461096",
+        "SpeciesFungorum": "802331"
+      },
+      "morphologyTags": [
+        "hymeniumType:smooth",
+        "capShape:convex",
+        "whichGills:not-applicable",
+        "stipeCharacter:bare",
+        "sporePrintColor:ffffff",
+        "ecologicalType:mycorrhizal",
+        "howEdible:caution-not-recommended"
       ]
     },
     "Helvella elastica": {
@@ -25633,7 +25841,7 @@
       ]
     },
     "Hemileccinum impolitum": {
-      "__lastScrape__": 1796583097410,
+      "__lastScrape__": 1796691370286,
       "latinName": "Hemileccinum impolitum",
       "identifiers": {
         "Wikidata": "Q1323787",
@@ -25745,7 +25953,7 @@
       ]
     },
     "Hericium coralloides": {
-      "__lastScrape__": 1796583219145,
+      "__lastScrape__": 1796691430168,
       "latinName": "Hericium coralloides",
       "identifiers": {
         "Wikidata": "Q1318085",
@@ -25933,7 +26141,7 @@
       ]
     },
     "Hirticlavula": {
-      "__lastScrape__": 1796615794412,
+      "__lastScrape__": 1796690819651,
       "latinName": "Hirticlavula",
       "identifiers": {
         "Wikidata": "Q20720904",
@@ -25981,7 +26189,7 @@
       ]
     },
     "Hortiboletus coccyginus": {
-      "__lastScrape__": 1796583343266,
+      "__lastScrape__": 1796691378778,
       "latinName": "Hortiboletus coccyginus",
       "identifiers": {
         "Wikidata": "Q107742504",
@@ -26122,7 +26330,7 @@
       ]
     },
     "Hydnellum caeruleum": {
-      "__lastScrape__": 1796615766736,
+      "__lastScrape__": 1796690780469,
       "latinName": "Hydnellum caeruleum",
       "identifiers": {
         "Wikidata": "Q3915187",
@@ -26267,7 +26475,7 @@
       ]
     },
     "Hydnellum scrobiculatum": {
-      "__lastScrape__": 1796583334469,
+      "__lastScrape__": 1796690843583,
       "latinName": "Hydnellum scrobiculatum",
       "identifiers": {
         "Wikidata": "Q10670612",
@@ -26297,7 +26505,7 @@
       ]
     },
     "Hydnellum suaveolens": {
-      "__lastScrape__": 1796583368021,
+      "__lastScrape__": 1796690800800,
       "latinName": "Hydnellum suaveolens",
       "identifiers": {
         "Wikidata": "Q2511436",
@@ -26365,7 +26573,7 @@
       ]
     },
     "Hydnum umbilicatum": {
-      "__lastScrape__": 1796583359785,
+      "__lastScrape__": 1796691386849,
       "latinName": "Hydnum umbilicatum",
       "identifiers": {
         "Wikidata": "Q10528029",
@@ -26394,7 +26602,7 @@
       ]
     },
     "Hygrocybe andersonii": {
-      "__lastScrape__": 1796623462777,
+      "__lastScrape__": 1796691367034,
       "latinName": "Hygrocybe andersonii",
       "identifiers": {
         "Wikidata": "Q107749670",
@@ -26499,7 +26707,7 @@
       ]
     },
     "Hygrocybe ceracea": {
-      "__lastScrape__": 1796583198604,
+      "__lastScrape__": 1796690796652,
       "latinName": "Hygrocybe ceracea",
       "identifiers": {
         "Wikidata": "Q3915840",
@@ -26653,7 +26861,7 @@
       ]
     },
     "Hygrocybe lilaceolamellata": {
-      "__lastScrape__": 1796583350023,
+      "__lastScrape__": 1796690843722,
       "latinName": "Hygrocybe lilaceolamellata",
       "identifiers": {
         "Wikidata": "Q10529003",
@@ -26861,7 +27069,7 @@
       ]
     },
     "Hygrophoropsis macrospora": {
-      "__lastScrape__": 1796623248963,
+      "__lastScrape__": 1796691433832,
       "latinName": "Hygrophoropsis macrospora",
       "identifiers": {
         "Wikidata": "Q10529046",
@@ -26880,7 +27088,7 @@
       "morphologyTags": ["hymeniumType:gills", "whichGills:decurrent"]
     },
     "Hygrophorus agathosmus": {
-      "__lastScrape__": 1796583349165,
+      "__lastScrape__": 1796691396340,
       "latinName": "Hygrophorus agathosmus",
       "identifiers": {
         "Wikidata": "Q1897213",
@@ -26937,7 +27145,7 @@
       ]
     },
     "Hygrophorus caeruleus": {
-      "__lastScrape__": 1796623510700,
+      "__lastScrape__": 1796691355073,
       "latinName": "Hygrophorus caeruleus",
       "identifiers": {
         "Wikidata": "Q15637409",
@@ -27021,7 +27229,7 @@
       ]
     },
     "Hygrophorus chrysodon": {
-      "__lastScrape__": 1796615796047,
+      "__lastScrape__": 1796690827302,
       "latinName": "Hygrophorus chrysodon",
       "identifiers": {
         "Wikidata": "Q1536218",
@@ -27054,7 +27262,7 @@
       ]
     },
     "Hygrophorus eburneus": {
-      "__lastScrape__": 1796615766952,
+      "__lastScrape__": 1796690781203,
       "latinName": "Hygrophorus eburneus",
       "identifiers": {
         "Wikidata": "Q1112614",
@@ -27188,7 +27396,7 @@
       ]
     },
     "Hygrophorus olivaceoalbus": {
-      "__lastScrape__": 1796623191593,
+      "__lastScrape__": 1796690847241,
       "latinName": "Hygrophorus olivaceoalbus",
       "identifiers": {
         "Wikidata": "Q1855552",
@@ -27282,7 +27490,7 @@
       ]
     },
     "Hygrophorus purpurascens": {
-      "__lastScrape__": 1796583231660,
+      "__lastScrape__": 1796691384027,
       "latinName": "Hygrophorus purpurascens",
       "identifiers": {
         "Wikidata": "Q76836",
@@ -27594,7 +27802,7 @@
       ]
     },
     "Hypomyces lactifluorum": {
-      "__lastScrape__": 1796623191707,
+      "__lastScrape__": 1796690847332,
       "latinName": "Hypomyces lactifluorum",
       "identifiers": {
         "Wikidata": "Q136866",
@@ -27788,7 +27996,7 @@
       ]
     },
     "Imperator rhodopurpureus": {
-      "__lastScrape__": 1796583389034,
+      "__lastScrape__": 1796690824285,
       "latinName": "Imperator rhodopurpureus",
       "identifiers": {
         "Wikidata": "Q882829",
@@ -27836,7 +28044,7 @@
       ]
     },
     "Infundibulicybe geotropa": {
-      "__lastScrape__": 1796623523174,
+      "__lastScrape__": 1796691399238,
       "latinName": "Infundibulicybe geotropa",
       "identifiers": {
         "Wikidata": "Q1478465",
@@ -27983,7 +28191,7 @@
       ]
     },
     "Inocybe godeyi": {
-      "__lastScrape__": 1796583208408,
+      "__lastScrape__": 1796690820080,
       "latinName": "Inocybe godeyi",
       "identifiers": {
         "Wikidata": "Q3914313",
@@ -28013,7 +28221,7 @@
       ]
     },
     "Inocybe griseolilacina": {
-      "__lastScrape__": 1796625321453,
+      "__lastScrape__": 1796691400560,
       "latinName": "Inocybe griseolilacina",
       "identifiers": {
         "Wikidata": "Q10561628",
@@ -28168,7 +28376,7 @@
       ]
     },
     "Inocybe praetervisa": {
-      "__lastScrape__": 1796583203348,
+      "__lastScrape__": 1796690824161,
       "latinName": "Inocybe praetervisa",
       "identifiers": {
         "Wikidata": "Q3914318",
@@ -28376,7 +28584,7 @@
       ]
     },
     "Inosperma calamistratum": {
-      "__lastScrape__": 1796615780244,
+      "__lastScrape__": 1796690800690,
       "latinName": "Inocybe calamistrata",
       "identifiers": {
         "Wikidata": "Q10510036",
@@ -28409,7 +28617,7 @@
       ]
     },
     "Inosperma cookei": {
-      "__lastScrape__": 1796623182660,
+      "__lastScrape__": 1796690838324,
       "latinName": "Inocybe cookei",
       "identifiers": {
         "Wikidata": "Q6036493",
@@ -28438,7 +28646,7 @@
       ]
     },
     "Inosperma erubescens": {
-      "__lastScrape__": 1796615772267,
+      "__lastScrape__": 1796690789723,
       "latinName": "Inocybe erubescens",
       "identifiers": {
         "Wikidata": "Q198722",
@@ -28617,7 +28825,7 @@
       ]
     },
     "Laccaria amethystina": {
-      "__lastScrape__": 1796583111821,
+      "__lastScrape__": 1796691411431,
       "latinName": "Laccaria amethystina",
       "identifiers": {
         "Wikidata": "Q28492278",
@@ -28816,7 +29024,7 @@
       ]
     },
     "Laccaria violaceonigra": {
-      "__lastScrape__": 1796615784246,
+      "__lastScrape__": 1796690805277,
       "latinName": "Laccaria violaceonigra",
       "identifiers": {
         "Wikidata": "Q10552575",
@@ -28867,7 +29075,7 @@
       ]
     },
     "Laccocephalum mylittae": {
-      "__lastScrape__": 1796583388214,
+      "__lastScrape__": 1796691362898,
       "latinName": "Laccocephalum mylittae",
       "identifiers": {
         "Wikidata": "Q1089601",
@@ -28943,7 +29151,7 @@
       ]
     },
     "Lactarius aestivus": {
-      "__lastScrape__": 1796583204886,
+      "__lastScrape__": 1796690853957,
       "latinName": "Lactarius aestivus",
       "identifiers": {
         "Wikidata": "Q107864085",
@@ -28969,7 +29177,7 @@
       ]
     },
     "Lactarius affinis": {
-      "__lastScrape__": 1796623486975,
+      "__lastScrape__": 1796691421874,
       "latinName": "Lactarius affinis",
       "identifiers": {
         "Wikidata": "Q6468916",
@@ -29126,7 +29334,7 @@
       ]
     },
     "Lactarius blennius": {
-      "__lastScrape__": 1796583373948,
+      "__lastScrape__": 1796690808874,
       "latinName": "Lactarius blennius",
       "identifiers": {
         "Wikidata": "Q1543833",
@@ -29307,7 +29515,7 @@
       ]
     },
     "Lactarius deterrimus": {
-      "__lastScrape__": 1796583183575,
+      "__lastScrape__": 1796690838639,
       "latinName": "Lactarius deterrimus",
       "identifiers": {
         "Wikidata": "Q498221",
@@ -29483,7 +29691,7 @@
       ]
     },
     "Lactarius kauffmanii": {
-      "__lastScrape__": 1796615795826,
+      "__lastScrape__": 1796690824394,
       "latinName": "Lactarius kauffmanii",
       "identifiers": {
         "Wikidata": "Q10315318",
@@ -29512,7 +29720,7 @@
       ]
     },
     "Lactarius occidentalis": {
-      "__lastScrape__": 1796583203505,
+      "__lastScrape__": 1796691400678,
       "latinName": "Lactarius occidentalis",
       "identifiers": {
         "Wikidata": "Q10315361",
@@ -29653,7 +29861,7 @@
       ]
     },
     "Lactarius pseudomucidus": {
-      "__lastScrape__": 1796583237931,
+      "__lastScrape__": 1796690854485,
       "latinName": "Lactarius pseudomucidus",
       "identifiers": {
         "Wikidata": "Q4042540",
@@ -29835,7 +30043,7 @@
       ]
     },
     "Lactarius rufulus": {
-      "__lastScrape__": 1796583367670,
+      "__lastScrape__": 1796691417423,
       "latinName": "Lactarius rufulus",
       "identifiers": {
         "Wikidata": "Q3283832",
@@ -29896,7 +30104,7 @@
       ]
     },
     "Lactarius salmonicolor": {
-      "__lastScrape__": 1796583068502,
+      "__lastScrape__": 1796691359121,
       "latinName": "Lactarius salmonicolor",
       "identifiers": {
         "Wikidata": "Q1303120",
@@ -30022,7 +30230,7 @@
       ]
     },
     "Lactarius subdulcis": {
-      "__lastScrape__": 1796583126119,
+      "__lastScrape__": 1796691429497,
       "latinName": "Lactarius subdulcis",
       "identifiers": {
         "Wikidata": "Q1724711",
@@ -30218,7 +30426,7 @@
       ]
     },
     "Lactarius vietus": {
-      "__lastScrape__": 1796623181529,
+      "__lastScrape__": 1796690835272,
       "latinName": "Lactarius vietus",
       "identifiers": {
         "Wikidata": "Q1543827",
@@ -30281,7 +30489,7 @@
       ]
     },
     "Lactarius xanthogalactus": {
-      "__lastScrape__": 1796583074248,
+      "__lastScrape__": 1796691371180,
       "latinName": "Lactarius xanthogalactus",
       "identifiers": {
         "Wikidata": "Q10315470",
@@ -30401,7 +30609,7 @@
       ]
     },
     "Lactifluus deceptivus": {
-      "__lastScrape__": 1796583184451,
+      "__lastScrape__": 1796691396467,
       "latinName": "Lactarius deceptivus",
       "identifiers": {
         "Wikidata": "Q3283620",
@@ -30536,7 +30744,7 @@
       ]
     },
     "Lactifluus rugulostipitatus": {
-      "__lastScrape__": 1796615771846,
+      "__lastScrape__": 1796690788695,
       "latinName": "Lactifluus rugulostipitatus",
       "identifiers": {
         "Wikidata": "Q108083407",
@@ -30702,7 +30910,7 @@
       ]
     },
     "Lanmaoa asiatica": {
-      "__lastScrape__": 1796583123244,
+      "__lastScrape__": 1796690805393,
       "latinName": "Lanmaoa asiatica",
       "identifiers": {
         "Wikidata": "Q54371296",
@@ -30825,7 +31033,7 @@
       ]
     },
     "Leccinum albostipitatum": {
-      "__lastScrape__": 1796583368974,
+      "__lastScrape__": 1796690855008,
       "latinName": "Leccinum albostipitatum",
       "identifiers": {
         "Wikidata": "Q20078216",
@@ -30853,7 +31061,7 @@
       ]
     },
     "Leccinum arenicola": {
-      "__lastScrape__": 1796583122596,
+      "__lastScrape__": 1796690804923,
       "latinName": "Leccinum arenicola",
       "identifiers": {
         "Wikidata": "Q6511505",
@@ -31023,7 +31231,7 @@
       ]
     },
     "Leccinum scabrum": {
-      "__lastScrape__": 1796583255671,
+      "__lastScrape__": 1796691417603,
       "latinName": "Leccinum scabrum",
       "identifiers": {
         "Wikidata": "Q628977",
@@ -31043,6 +31251,7 @@
         "NCBI": "121051",
         "NZOR": "5a815337-001c-4aa7-8b2a-8a8507c6fafd",
         "Observation.org": "15185",
+        "Open Tree of Life": "168215",
         "SpeciesFungorum": "100712"
       },
       "morphologyTags": [
@@ -31414,7 +31623,7 @@
       ]
     },
     "Lepiota castanea": {
-      "__lastScrape__": 1796583084052,
+      "__lastScrape__": 1796691382991,
       "latinName": "Lepiota castanea",
       "identifiers": {
         "Wikidata": "Q2640668",
@@ -31540,7 +31749,7 @@
       ]
     },
     "Lepiota decorata": {
-      "__lastScrape__": 1796623195303,
+      "__lastScrape__": 1796690854164,
       "latinName": "Lepiota decorata",
       "identifiers": {
         "Wikidata": "Q107975823",
@@ -31563,7 +31772,7 @@
       ]
     },
     "Lepiota helveola": {
-      "__lastScrape__": 1796623495677,
+      "__lastScrape__": 1796691416602,
       "latinName": "Lepiota helveola",
       "identifiers": {
         "Wikidata": "Q2720057",
@@ -31595,7 +31804,7 @@
       ]
     },
     "Lepiota ignivolvata": {
-      "__lastScrape__": 1796583103010,
+      "__lastScrape__": 1796691382543,
       "latinName": "Lepiota ignivolvata",
       "identifiers": {
         "Wikidata": "Q3914308",
@@ -32001,7 +32210,7 @@
       ]
     },
     "Leucoagaricus croceovelutinus": {
-      "__lastScrape__": 1796583354956,
+      "__lastScrape__": 1796690835887,
       "latinName": "Leucoagaricus croceovelutinus",
       "identifiers": {
         "Wikidata": "Q10559954",
@@ -32032,7 +32241,7 @@
       ]
     },
     "Leucoagaricus croceus": {
-      "__lastScrape__": 1796583112092,
+      "__lastScrape__": 1796690784605,
       "latinName": "Leucoagaricus croceus",
       "identifiers": {
         "Wikidata": "Q117323917",
@@ -32368,7 +32577,7 @@
       ]
     },
     "Leucocoprinus acutoumbonatus": {
-      "__lastScrape__": 1796583103190,
+      "__lastScrape__": 1796691403527,
       "latinName": "Leucocoprinus acutoumbonatus",
       "identifiers": {
         "Wikidata": "Q107989630",
@@ -32505,7 +32714,7 @@
       ]
     },
     "Leucocoprinus bakeri": {
-      "__lastScrape__": 1796583112856,
+      "__lastScrape__": 1796690785795,
       "latinName": "Lepiota bakeri",
       "identifiers": {
         "Wikidata": "Q107975537",
@@ -32668,7 +32877,7 @@
       ]
     },
     "Leucocoprinus brebissonii": {
-      "__lastScrape__": 1796615794520,
+      "__lastScrape__": 1796690819738,
       "latinName": "Leucocoprinus brebissonii",
       "identifiers": {
         "Wikidata": "Q6534109",
@@ -32701,7 +32910,7 @@
       ]
     },
     "Leucocoprinus breviramus": {
-      "__lastScrape__": 1796583089870,
+      "__lastScrape__": 1796691374782,
       "latinName": "Leucocoprinus breviramus",
       "identifiers": {
         "Wikidata": "Q107989714",
@@ -32812,7 +33021,7 @@
       ]
     },
     "Leucocoprinus castroi": {
-      "__lastScrape__": 1796583121767,
+      "__lastScrape__": 1796691387808,
       "latinName": "Leucocoprinus castroi",
       "identifiers": {
         "Wikidata": "Q81155717",
@@ -32835,7 +33044,7 @@
       ]
     },
     "Leucocoprinus cepistipes": {
-      "__lastScrape__": 1796583194094,
+      "__lastScrape__": 1796691358663,
       "latinName": "Leucocoprinus cepistipes",
       "identifiers": {
         "Wikidata": "Q10546840",
@@ -32942,7 +33151,7 @@
       ]
     },
     "Leucocoprinus cygneus": {
-      "__lastScrape__": 1796625322188,
+      "__lastScrape__": 1796691422670,
       "latinName": "Leucocoprinus cygneus",
       "identifiers": {
         "Wikidata": "Q10560184",
@@ -32971,7 +33180,7 @@
       ]
     },
     "Leucocoprinus delicatulus": {
-      "__lastScrape__": 1796583233028,
+      "__lastScrape__": 1796691399971,
       "latinName": "Leucocoprinus delicatulus",
       "identifiers": {
         "Wikidata": "Q107989930",
@@ -33079,7 +33288,7 @@
       ]
     },
     "Leucocoprinus erythrophaeus": {
-      "__lastScrape__": 1796623519807,
+      "__lastScrape__": 1796691434018,
       "latinName": "Leucoagaricus erythrophaeus",
       "identifiers": {
         "Wikidata": "Q19597723",
@@ -33192,7 +33401,7 @@
       ]
     },
     "Leucocoprinus fragilissimus": {
-      "__lastScrape__": 1796583199684,
+      "__lastScrape__": 1796690850875,
       "latinName": "Leucocoprinus fragilissimus",
       "identifiers": {
         "Wikidata": "Q4042819",
@@ -33221,7 +33430,7 @@
       ]
     },
     "Leucocoprinus fuligineopunctatus": {
-      "__lastScrape__": 1796583384452,
+      "__lastScrape__": 1796690781513,
       "latinName": "Leucocoprinus fuligineopunctatus",
       "identifiers": {
         "Wikidata": "Q117007041",
@@ -33544,7 +33753,7 @@
       ]
     },
     "Leucocoprinus mauritianus": {
-      "__lastScrape__": 1796583117695,
+      "__lastScrape__": 1796690800311,
       "latinName": "Leucocoprinus mauritianus",
       "identifiers": {
         "Wikidata": "Q107990181",
@@ -33566,7 +33775,7 @@
       ]
     },
     "Leucocoprinus medioflavus": {
-      "__lastScrape__": 1796583407496,
+      "__lastScrape__": 1796691378629,
       "latinName": "Leucocoprinus medioflavus",
       "identifiers": {
         "Wikidata": "Q10560187",
@@ -33595,7 +33804,7 @@
       ]
     },
     "Leucocoprinus microlepis": {
-      "__lastScrape__": 1796583363236,
+      "__lastScrape__": 1796691355423,
       "latinName": "Leucocoprinus microlepis",
       "identifiers": {
         "Wikidata": "Q117062794",
@@ -33688,7 +33897,7 @@
       ]
     },
     "Leucocoprinus nigricans": {
-      "__lastScrape__": 1796583241069,
+      "__lastScrape__": 1796690831638,
       "latinName": "Leucocoprinus nigricans",
       "identifiers": {
         "Wikidata": "Q107990246",
@@ -33825,7 +34034,7 @@
       ]
     },
     "Leucocoprinus scissus": {
-      "__lastScrape__": 1796583377261,
+      "__lastScrape__": 1796690816507,
       "latinName": "Leucocoprinus scissus",
       "identifiers": {
         "Wikidata": "Q117064482",
@@ -33847,7 +34056,7 @@
       ]
     },
     "Leucocoprinus straminellus": {
-      "__lastScrape__": 1796583107134,
+      "__lastScrape__": 1796691387157,
       "latinName": "Leucocoprinus straminellus",
       "identifiers": {
         "Wikidata": "Q10560188",
@@ -33990,7 +34199,7 @@
       ]
     },
     "Leucocoprinus tricolor": {
-      "__lastScrape__": 1796583104108,
+      "__lastScrape__": 1796691425441,
       "latinName": "Leucocoprinus tricolor",
       "identifiers": {
         "Wikidata": "Q107990526",
@@ -34037,7 +34246,7 @@
       ]
     },
     "Leucocoprinus truncatus": {
-      "__lastScrape__": 1796583406810,
+      "__lastScrape__": 1796691350581,
       "latinName": "Lepiota truncata",
       "identifiers": {
         "Wikidata": "Q107977592",
@@ -34129,7 +34338,7 @@
       ]
     },
     "Leucocoprinus viridiflavoides": {
-      "__lastScrape__": 1796583132047,
+      "__lastScrape__": 1796690823549,
       "latinName": "Leucoagaricus viridiflavoides",
       "identifiers": {
         "Wikidata": "Q10559977",
@@ -34474,7 +34683,7 @@
       ]
     },
     "Lycoperdon marginatum": {
-      "__lastScrape__": 1796583231851,
+      "__lastScrape__": 1796690839817,
       "latinName": "Lycoperdon marginatum",
       "identifiers": {
         "Wikidata": "Q306634",
@@ -34827,7 +35036,7 @@
       ]
     },
     "Lysurus periphragmoides": {
-      "__lastScrape__": 1796583354112,
+      "__lastScrape__": 1796690858509,
       "latinName": "Lysurus periphragmoides",
       "identifiers": {
         "Wikidata": "Q6710302",
@@ -34853,7 +35062,7 @@
       ]
     },
     "Macrocybe titans": {
-      "__lastScrape__": 1796583108252,
+      "__lastScrape__": 1796690785421,
       "latinName": "Macrocybe titans",
       "identifiers": {
         "Wikidata": "Q6725242",
@@ -34880,7 +35089,7 @@
       ]
     },
     "Macrolepiota mastoidea": {
-      "__lastScrape__": 1796583198813,
+      "__lastScrape__": 1796691370923,
       "latinName": "Macrolepiota mastoidea",
       "identifiers": {
         "Wikidata": "Q206727",
@@ -35022,7 +35231,7 @@
       ]
     },
     "Macropsalliota meleagris": {
-      "__lastScrape__": 1796583334161,
+      "__lastScrape__": 1796690820304,
       "latinName": "Leucoagaricus meleagris",
       "identifiers": {
         "Wikidata": "Q4042817",
@@ -35189,7 +35398,7 @@
       ]
     },
     "Marasmius oreades": {
-      "__lastScrape__": 1796583118441,
+      "__lastScrape__": 1796690804478,
       "latinName": "Marasmius oreades",
       "identifiers": {
         "Wikidata": "Q752492",
@@ -35253,7 +35462,7 @@
       ]
     },
     "Marasmius rotula": {
-      "__lastScrape__": 1796625370640,
+      "__lastScrape__": 1796691354678,
       "latinName": "Marasmius rotula",
       "identifiers": {
         "Wikidata": "Q1572207",
@@ -35368,7 +35577,7 @@
       ]
     },
     "Melanoleuca": {
-      "__lastScrape__": 1796583131499,
+      "__lastScrape__": 1796691395748,
       "latinName": "Melanoleuca",
       "identifiers": {
         "Wikidata": "Q588312",
@@ -35406,7 +35615,7 @@
       ]
     },
     "Melanoleuca angelesiana": {
-      "__lastScrape__": 1796583349536,
+      "__lastScrape__": 1796691367240,
       "latinName": "Melanoleuca angelesiana",
       "identifiers": {
         "Wikidata": "Q49632591",
@@ -35558,7 +35767,7 @@
       ]
     },
     "Meripilus giganteus": {
-      "__lastScrape__": 1796583113956,
+      "__lastScrape__": 1796690797007,
       "latinName": "Meripilus giganteus",
       "identifiers": {
         "Wikidata": "Q2030825",
@@ -35722,7 +35931,7 @@
       ]
     },
     "Morchella conica": {
-      "__lastScrape__": 1796625346304,
+      "__lastScrape__": 1796691407611,
       "latinName": "Morchella conica",
       "identifiers": {
         "Wikidata": "Q1327882",
@@ -35899,7 +36108,7 @@
       ]
     },
     "Morchella punctipes": {
-      "__lastScrape__": 1796583122787,
+      "__lastScrape__": 1796690815895,
       "latinName": "Morchella punctipes",
       "identifiers": {
         "Wikidata": "Q3323815",
@@ -36073,7 +36282,7 @@
       ]
     },
     "Mutinus caninus": {
-      "__lastScrape__": 1796583114201,
+      "__lastScrape__": 1796690797461,
       "latinName": "Mutinus caninus",
       "identifiers": {
         "Wikidata": "Q1500672",
@@ -36133,7 +36342,7 @@
       ]
     },
     "Mutinus ravenelii": {
-      "__lastScrape__": 1796583059496,
+      "__lastScrape__": 1796691350272,
       "latinName": "Mutinus ravenelii",
       "identifiers": {
         "Wikidata": "Q788213",
@@ -36267,7 +36476,7 @@
       ]
     },
     "Mycena aetites": {
-      "__lastScrape__": 1796583126314,
+      "__lastScrape__": 1796690819567,
       "latinName": "Mycena aetites",
       "identifiers": {
         "Wikidata": "Q3912823",
@@ -36329,7 +36538,7 @@
       ]
     },
     "Mycena alnicola": {
-      "__lastScrape__": 1796583223067,
+      "__lastScrape__": 1796691358437,
       "latinName": "Mycena alnicola",
       "identifiers": {
         "Wikidata": "Q55624281",
@@ -36442,7 +36651,7 @@
       ]
     },
     "Mycena aurantiomarginata": {
-      "__lastScrape__": 1796583411704,
+      "__lastScrape__": 1796691430416,
       "latinName": "Mycena aurantiomarginata",
       "identifiers": {
         "Wikidata": "Q6946864",
@@ -36499,7 +36708,7 @@
       ]
     },
     "Mycena chlorophos": {
-      "__lastScrape__": 1796583064660,
+      "__lastScrape__": 1796691366732,
       "latinName": "Mycena chlorophos",
       "identifiers": {
         "Wikidata": "Q985826",
@@ -36661,7 +36870,7 @@
       ]
     },
     "Mycena cystidiosa": {
-      "__lastScrape__": 1796583059210,
+      "__lastScrape__": 1796691366380,
       "latinName": "Mycena cystidiosa",
       "identifiers": {
         "Wikidata": "Q10590942",
@@ -36768,7 +36977,7 @@
       ]
     },
     "Mycena fuscoaurantiaca": {
-      "__lastScrape__": 1796623210336,
+      "__lastScrape__": 1796691429734,
       "latinName": "Mycena fuscoaurantiaca",
       "identifiers": {
         "Wikidata": "Q5681413",
@@ -36825,7 +37034,7 @@
       ]
     },
     "Mycena galopus": {
-      "__lastScrape__": 1796625383120,
+      "__lastScrape__": 1796691355297,
       "latinName": "Mycena galopus",
       "identifiers": {
         "Wikidata": "Q1806243",
@@ -36956,7 +37165,7 @@
       ]
     },
     "Mycena intersecta": {
-      "__lastScrape__": 1796583373317,
+      "__lastScrape__": 1796690854886,
       "latinName": "Mycena intersecta",
       "identifiers": {
         "Wikidata": "Q9047459",
@@ -37001,7 +37210,7 @@
       ]
     },
     "Mycena lazulina": {
-      "__lastScrape__": 1796583213336,
+      "__lastScrape__": 1796691354785,
       "latinName": "Mycena lazulina",
       "identifiers": {
         "Wikidata": "Q65049560",
@@ -37110,7 +37319,7 @@
       ]
     },
     "Mycena maculata": {
-      "__lastScrape__": 1796583135867,
+      "__lastScrape__": 1796690834594,
       "latinName": "Mycena maculata",
       "identifiers": {
         "Wikidata": "Q5232097",
@@ -37295,7 +37504,7 @@
       ]
     },
     "Mycena olida": {
-      "__lastScrape__": 1796583108642,
+      "__lastScrape__": 1796691390548,
       "latinName": "Mycena olida",
       "identifiers": {
         "Wikidata": "Q6946904",
@@ -37455,7 +37664,7 @@
       ]
     },
     "Mycena renati": {
-      "__lastScrape__": 1796583332763,
+      "__lastScrape__": 1796690851456,
       "latinName": "Mycena renati",
       "identifiers": {
         "Wikidata": "Q3066470",
@@ -37486,7 +37695,7 @@
       ]
     },
     "Mycena rosea": {
-      "__lastScrape__": 1796583107938,
+      "__lastScrape__": 1796690789633,
       "latinName": "Mycena rosea",
       "identifiers": {
         "Wikidata": "Q1757505",
@@ -37667,7 +37876,7 @@
       ]
     },
     "Mycena vinacea": {
-      "__lastScrape__": 1796615786761,
+      "__lastScrape__": 1796690811896,
       "latinName": "Mycena vinacea",
       "identifiers": {
         "Wikidata": "Q5229677",
@@ -37864,7 +38073,7 @@
       ]
     },
     "Mycopan": {
-      "__lastScrape__": 1796625354531,
+      "__lastScrape__": 1796691375509,
       "latinName": "Mycopan",
       "identifiers": {
         "Wikidata": "Q16986102",
@@ -38004,7 +38213,7 @@
       ]
     },
     "Neoboletus luridiformis": {
-      "__lastScrape__": 1796583132213,
+      "__lastScrape__": 1796690831123,
       "latinName": "Neoboletus luridiformis",
       "identifiers": {
         "Wikidata": "Q26203718",
@@ -38029,7 +38238,7 @@
       ]
     },
     "Neofavolus alveolaris": {
-      "__lastScrape__": 1796583259806,
+      "__lastScrape__": 1796691387315,
       "latinName": "Polyporus alveolaris",
       "identifiers": {
         "Wikidata": "Q1807951",
@@ -38175,7 +38384,7 @@
       ]
     },
     "Omphalotus": {
-      "__lastScrape__": 1796583380139,
+      "__lastScrape__": 1796690851082,
       "latinName": "Omphalotus",
       "identifiers": {
         "Wikidata": "Q2521208",
@@ -38208,7 +38417,7 @@
       ]
     },
     "Omphalotus illudens": {
-      "__lastScrape__": 1796615771414,
+      "__lastScrape__": 1796690788513,
       "latinName": "Omphalotus illudens",
       "identifiers": {
         "Wikidata": "Q7090729",
@@ -38357,7 +38566,7 @@
       ]
     },
     "Omphalotus subilludens": {
-      "__lastScrape__": 1796625369279,
+      "__lastScrape__": 1796691395978,
       "latinName": "Omphalotus subilludens",
       "identifiers": {
         "Wikidata": "Q11269625",
@@ -38523,7 +38732,7 @@
       ]
     },
     "Otidea onotica": {
-      "__lastScrape__": 1796583116921,
+      "__lastScrape__": 1796691422093,
       "latinName": "Otidea onotica",
       "identifiers": {
         "Wikidata": "Q1367539",
@@ -38700,7 +38909,7 @@
       ]
     },
     "Panaeolus africanus": {
-      "__lastScrape__": 1796583127370,
+      "__lastScrape__": 1796690827219,
       "latinName": "Panaeolus africanus",
       "identifiers": {
         "Wikidata": "Q7129779",
@@ -38932,7 +39141,7 @@
       ]
     },
     "Panaeolus microsporus": {
-      "__lastScrape__": 1796583126509,
+      "__lastScrape__": 1796690823879,
       "latinName": "Panaeolus microsporus",
       "identifiers": {
         "Wikidata": "Q7129787",
@@ -38956,7 +39165,7 @@
       ]
     },
     "Panaeolus olivaceus": {
-      "__lastScrape__": 1796583077518,
+      "__lastScrape__": 1796691382281,
       "latinName": "Panaeolus olivaceus",
       "identifiers": {
         "Wikidata": "Q7129790",
@@ -39100,7 +39309,7 @@
       ]
     },
     "Panaeolus tropicalis": {
-      "__lastScrape__": 1796623190588,
+      "__lastScrape__": 1796690846326,
       "latinName": "Panaeolus tropicalis",
       "identifiers": {
         "Wikidata": "Q7129794",
@@ -39125,7 +39334,7 @@
       ]
     },
     "Panellus pusillus": {
-      "__lastScrape__": 1796583102425,
+      "__lastScrape__": 1796690780931,
       "latinName": "Panellus pusillus",
       "identifiers": {
         "Wikidata": "Q10615926",
@@ -39271,7 +39480,7 @@
       ]
     },
     "Papiliomyces australis": {
-      "__lastScrape__": 1796623187673,
+      "__lastScrape__": 1796690843209,
       "latinName": "Papiliomyces australis",
       "identifiers": {
         "Wikidata": "Q141698604",
@@ -39444,7 +39653,7 @@
       ]
     },
     "Parasola plicatilis": {
-      "__lastScrape__": 1796583103347,
+      "__lastScrape__": 1796690781898,
       "latinName": "Parasola plicatilis",
       "identifiers": {
         "Wikidata": "Q2519015",
@@ -39618,7 +39827,7 @@
       ]
     },
     "Pestalotiopsis microspora": {
-      "__lastScrape__": 1796583408295,
+      "__lastScrape__": 1796690823303,
       "latinName": "Pestalotiopsis microspora",
       "identifiers": {
         "Wikidata": "Q141442",
@@ -39645,7 +39854,7 @@
       ]
     },
     "Peziza arvernensis": {
-      "__lastScrape__": 1796583073997,
+      "__lastScrape__": 1796691363093,
       "latinName": "Peziza arvernensis",
       "identifiers": {
         "Wikidata": "Q6665413",
@@ -39808,7 +40017,7 @@
       ]
     },
     "Peziza violacea": {
-      "__lastScrape__": 1796583113667,
+      "__lastScrape__": 1796690804262,
       "latinName": "Peziza violacea",
       "identifiers": {
         "Wikidata": "Q2065234",
@@ -39978,7 +40187,7 @@
       ]
     },
     "Phaeocollybia lilacifolia": {
-      "__lastScrape__": 1796583103539,
+      "__lastScrape__": 1796691408139,
       "latinName": "Phaeocollybia lilacifolia",
       "identifiers": {
         "Wikidata": "Q49632576",
@@ -40112,7 +40321,7 @@
       ]
     },
     "Phaeolus schweinitzii": {
-      "__lastScrape__": 1796583190912,
+      "__lastScrape__": 1796690851343,
       "latinName": "Phaeolus schweinitzii",
       "identifiers": {
         "Wikidata": "Q1314913",
@@ -40148,7 +40357,7 @@
       ]
     },
     "Phaeotremella foliacea": {
-      "__lastScrape__": 1796583117153,
+      "__lastScrape__": 1796690809198,
       "latinName": "Tremella foliacea",
       "identifiers": {
         "Wikidata": "Q882168",
@@ -40319,7 +40528,7 @@
       ]
     },
     "Phallus ravenelii": {
-      "__lastScrape__": 1796583116835,
+      "__lastScrape__": 1796690808344,
       "latinName": "Phallus ravenelii",
       "identifiers": {
         "Wikidata": "Q7180345",
@@ -40480,7 +40689,7 @@
       ]
     },
     "Phlebia incarnata": {
-      "__lastScrape__": 1796583127818,
+      "__lastScrape__": 1796690831001,
       "latinName": "Phlebia incarnata",
       "identifiers": {
         "Wikidata": "Q15632503",
@@ -40638,7 +40847,7 @@
       ]
     },
     "Phlegmacium ponderosum": {
-      "__lastScrape__": 1796583126772,
+      "__lastScrape__": 1796690827831,
       "latinName": "Cortinarius ponderosus",
       "identifiers": {
         "Wikidata": "Q5173323",
@@ -40795,8 +41004,37 @@
         "howEdible:unknown"
       ]
     },
+    "Phloeomana speirea": {
+      "__lastScrape__": 1796691672794,
+      "latinName": "Phloeomana speirea",
+      "identifiers": {
+        "Wikidata": "Q22286246",
+        "CoL": "4GGDF",
+        "GBIF (old)": "8213692",
+        "iNaturalist": "499673",
+        "IndexFungorum": "550124",
+        "MycoBank": "550124",
+        "NatureServe": "2.1062811",
+        "NBN": "BMSSYS0000049406",
+        "NCBI": "2135320",
+        "NZOR": "e8243a52-a05e-4ddb-9548-30e681f33624",
+        "Open Tree of Life": "726968",
+        "SpeciesFungorum": "550124"
+      },
+      "morphologyTags": [
+        "hymeniumType:gills",
+        "capShape:convex",
+        "capShape:flat",
+        "whichGills:decurrent",
+        "whichGills:adnate",
+        "stipeCharacter:bare",
+        "sporePrintColor:ffffff",
+        "ecologicalType:saprotrophic",
+        "howEdible:unknown"
+      ]
+    },
     "Pholiota aurivella": {
-      "__lastScrape__": 1796583236638,
+      "__lastScrape__": 1796691395158,
       "latinName": "Pholiota aurivella",
       "identifiers": {
         "Wikidata": "Q919327",
@@ -40977,7 +41215,7 @@
       ]
     },
     "Pholiota lignicola": {
-      "__lastScrape__": 1796583228553,
+      "__lastScrape__": 1796691392191,
       "latinName": "Pholiota lignicola",
       "identifiers": {
         "Wikidata": "Q108183104",
@@ -41113,7 +41351,7 @@
       ]
     },
     "Pholiota scamba": {
-      "__lastScrape__": 1796623262591,
+      "__lastScrape__": 1796691416866,
       "latinName": "Pholiota scamba",
       "identifiers": {
         "Wikidata": "Q10567574",
@@ -41144,7 +41382,7 @@
       ]
     },
     "Pholiota spumosa": {
-      "__lastScrape__": 1796583377829,
+      "__lastScrape__": 1796691370013,
       "latinName": "Pholiota spumosa",
       "identifiers": {
         "Wikidata": "Q10546232",
@@ -41179,7 +41417,7 @@
       ]
     },
     "Pholiota squarrosa": {
-      "__lastScrape__": 1796583250930,
+      "__lastScrape__": 1796690785287,
       "latinName": "Pholiota squarrosa",
       "identifiers": {
         "Wikidata": "Q1574926",
@@ -41285,7 +41523,7 @@
       ]
     },
     "Phylloporus pelletieri": {
-      "__lastScrape__": 1796623235862,
+      "__lastScrape__": 1796691403619,
       "latinName": "Phylloporus pelletieri",
       "identifiers": {
         "Wikidata": "Q249595",
@@ -41313,7 +41551,7 @@
       ]
     },
     "Phylloporus rhodoxanthus": {
-      "__lastScrape__": 1796583374153,
+      "__lastScrape__": 1796690823425,
       "latinName": "Phylloporus rhodoxanthus",
       "identifiers": {
         "Wikidata": "Q1323169",
@@ -41459,7 +41697,7 @@
       ]
     },
     "Plectania nannfeldtii": {
-      "__lastScrape__": 1796583236844,
+      "__lastScrape__": 1796691417735,
       "latinName": "Plectania nannfeldtii",
       "identifiers": {
         "Wikidata": "Q7204379",
@@ -41484,7 +41722,7 @@
       ]
     },
     "Pleurocybella porrigens": {
-      "__lastScrape__": 1796583121582,
+      "__lastScrape__": 1796690820191,
       "latinName": "Pleurocybella porrigens",
       "identifiers": {
         "Wikidata": "Q2450117",
@@ -41823,7 +42061,7 @@
       ]
     },
     "Pleurotus euosmus": {
-      "__lastScrape__": 1796623239395,
+      "__lastScrape__": 1796691432949,
       "latinName": "Pleurotus euosmus",
       "identifiers": {
         "Wikidata": "Q10634526",
@@ -41851,7 +42089,7 @@
       ]
     },
     "Pleurotus nebrodensis": {
-      "__lastScrape__": 1796583204019,
+      "__lastScrape__": 1796691386724,
       "latinName": "Pleurotus nebrodensis",
       "identifiers": {
         "Wikidata": "Q1936172",
@@ -41877,7 +42115,7 @@
       ]
     },
     "Pleurotus opuntiae": {
-      "__lastScrape__": 1796615776688,
+      "__lastScrape__": 1796690797101,
       "latinName": "Pleurotus opuntiae",
       "identifiers": {
         "Wikidata": "Q12239196",
@@ -42034,7 +42272,7 @@
       ]
     },
     "Pleurotus tuber-regium": {
-      "__lastScrape__": 1796623202618,
+      "__lastScrape__": 1796691400444,
       "latinName": "Pleurotus tuber-regium",
       "identifiers": {
         "Wikidata": "Q6812166",
@@ -42248,7 +42486,7 @@
       ]
     },
     "Pluteus exilis": {
-      "__lastScrape__": 1796583385170,
+      "__lastScrape__": 1796691416524,
       "latinName": "Pluteus exilis",
       "identifiers": {
         "Wikidata": "Q22286442",
@@ -42273,7 +42511,7 @@
       ]
     },
     "Pluteus leoninus": {
-      "__lastScrape__": 1796583118611,
+      "__lastScrape__": 1796690816904,
       "latinName": "Pluteus leoninus",
       "identifiers": {
         "Wikidata": "Q1314968",
@@ -42456,7 +42694,7 @@
       ]
     },
     "Podaxis pistillaris": {
-      "__lastScrape__": 1796583107586,
+      "__lastScrape__": 1796690797338,
       "latinName": "Podaxis pistillaris",
       "identifiers": {
         "Wikidata": "Q844279",
@@ -42622,7 +42860,7 @@
       ]
     },
     "Porodaedalea pini": {
-      "__lastScrape__": 1796583121413,
+      "__lastScrape__": 1796690820601,
       "latinName": "Porodaedalea pini",
       "identifiers": {
         "Wikidata": "Q3537280",
@@ -42653,7 +42891,7 @@
       ]
     },
     "Porphyrellus indecisus": {
-      "__lastScrape__": 1796583077762,
+      "__lastScrape__": 1796691359252,
       "latinName": "Porphyrellus indecisus",
       "identifiers": {
         "Wikidata": "Q108283178",
@@ -42786,7 +43024,7 @@
       ]
     },
     "Protostropharia alcis": {
-      "__lastScrape__": 1796583251248,
+      "__lastScrape__": 1796691390702,
       "latinName": "Protostropharia alcis",
       "identifiers": {
         "Wikidata": "Q7252138",
@@ -42812,7 +43050,7 @@
       ]
     },
     "Protostropharia semiglobata": {
-      "__lastScrape__": 1796583109265,
+      "__lastScrape__": 1796690804687,
       "latinName": "Protostropharia semiglobata",
       "identifiers": {
         "Wikidata": "Q46810615",
@@ -42978,13 +43216,13 @@
       ]
     },
     "Psathyrella longipes": {
-      "__lastScrape__": 1796583108457,
+      "__lastScrape__": 1796690801297,
       "latinName": "Psathyrella longipes",
       "identifiers": {
         "Wikidata": "Q7254040",
         "EoL": "6690376",
         "GBIF (old)": "3319595",
-        "iNaturalist": "118272",
+        "iNaturalist": "1702114",
         "IndexFungorum": "290042",
         "MycoBank": "290042",
         "NatureServe": "2.1072062",
@@ -43124,7 +43362,7 @@
       ]
     },
     "Pseudoclitocybe cyathiformis": {
-      "__lastScrape__": 1796583407687,
+      "__lastScrape__": 1796691433066,
       "latinName": "Pseudoclitocybe cyathiformis",
       "identifiers": {
         "Wikidata": "Q2591272",
@@ -43158,7 +43396,7 @@
       ]
     },
     "Pseudocolus fusiformis": {
-      "__lastScrape__": 1796583122231,
+      "__lastScrape__": 1796690824703,
       "latinName": "Pseudocolus fusiformis",
       "identifiers": {
         "Wikidata": "Q7254684",
@@ -43298,7 +43536,7 @@
       ]
     },
     "Psilocybe alutacea": {
-      "__lastScrape__": 1796583212940,
+      "__lastScrape__": 1796691417895,
       "latinName": "Psilocybe alutacea",
       "identifiers": {
         "Wikidata": "Q105066196",
@@ -43323,7 +43561,7 @@
       ]
     },
     "Psilocybe angulospora": {
-      "__lastScrape__": 1796583338287,
+      "__lastScrape__": 1796690850020,
       "latinName": "Psilocybe angulospora",
       "identifiers": {
         "Wikidata": "Q108300984",
@@ -43492,7 +43730,7 @@
       ]
     },
     "Psilocybe caeruleorhiza": {
-      "__lastScrape__": 1796583136565,
+      "__lastScrape__": 1796691386958,
       "latinName": "Psilocybe caeruleorhiza",
       "identifiers": {
         "Wikidata": "Q133154734",
@@ -43638,7 +43876,7 @@
       ]
     },
     "Psilocybe cyanofibrillosa": {
-      "__lastScrape__": 1796583232902,
+      "__lastScrape__": 1796691433188,
       "latinName": "Psilocybe cyanofibrillosa",
       "identifiers": {
         "Wikidata": "Q7255866",
@@ -43666,7 +43904,7 @@
       ]
     },
     "Psilocybe fimetaria": {
-      "__lastScrape__": 1796623207532,
+      "__lastScrape__": 1796691403272,
       "latinName": "Psilocybe fimetaria",
       "identifiers": {
         "Wikidata": "Q7255873",
@@ -43700,7 +43938,7 @@
       ]
     },
     "Psilocybe fuscofulva": {
-      "__lastScrape__": 1796583106850,
+      "__lastScrape__": 1796690797854,
       "latinName": "Psilocybe atrobrunnea",
       "identifiers": {
         "Wikidata": "Q7255847",
@@ -43828,7 +44066,7 @@
       ]
     },
     "Psilocybe hoogshagenii": {
-      "__lastScrape__": 1796583256205,
+      "__lastScrape__": 1796691400112,
       "latinName": "Psilocybe hoogshagenii",
       "identifiers": {
         "Wikidata": "Q7255886",
@@ -43947,7 +44185,7 @@
       ]
     },
     "Psilocybe mescaleroensis": {
-      "__lastScrape__": 1796583384649,
+      "__lastScrape__": 1796691425718,
       "latinName": "Psilocybe mescaleroensis",
       "identifiers": {
         "Wikidata": "Q7255901",
@@ -43973,7 +44211,7 @@
       ]
     },
     "Psilocybe mexicana": {
-      "__lastScrape__": 1796623225148,
+      "__lastScrape__": 1796691371048,
       "latinName": "Psilocybe mexicana",
       "identifiers": {
         "Wikidata": "Q1477279",
@@ -44003,7 +44241,7 @@
       ]
     },
     "Psilocybe naematoliformis": {
-      "__lastScrape__": 1796583107752,
+      "__lastScrape__": 1796690801414,
       "latinName": "Psilocybe naematoliformis",
       "identifiers": {
         "Wikidata": "Q7255904",
@@ -44109,7 +44347,7 @@
       ]
     },
     "Psilocybe quebecensis": {
-      "__lastScrape__": 1796583184292,
+      "__lastScrape__": 1796691411553,
       "latinName": "Psilocybe quebecensis",
       "identifiers": {
         "Wikidata": "Q7255929",
@@ -44138,7 +44376,7 @@
       ]
     },
     "Psilocybe samuiensis": {
-      "__lastScrape__": 1796583131857,
+      "__lastScrape__": 1796690840005,
       "latinName": "Psilocybe samuiensis",
       "identifiers": {
         "Wikidata": "Q7255930",
@@ -44324,7 +44562,7 @@
       ]
     },
     "Psilocybe subaeruginosa": {
-      "__lastScrape__": 1796583130543,
+      "__lastScrape__": 1796690838863,
       "latinName": "Psilocybe subaeruginosa",
       "identifiers": {
         "Wikidata": "Q3330447",
@@ -44463,7 +44701,7 @@
       ]
     },
     "Psilocybe yungensis": {
-      "__lastScrape__": 1796583208585,
+      "__lastScrape__": 1796691425874,
       "latinName": "Psilocybe yungensis",
       "identifiers": {
         "Wikidata": "Q7255962",
@@ -44520,7 +44758,7 @@
       ]
     },
     "Pterula multifida": {
-      "__lastScrape__": 1796583099312,
+      "__lastScrape__": 1796690789111,
       "latinName": "Pterula multifida",
       "identifiers": {
         "Wikidata": "Q11818794",
@@ -44619,7 +44857,7 @@
       ]
     },
     "Pulveroboletus bembae": {
-      "__lastScrape__": 1796583237386,
+      "__lastScrape__": 1796691392423,
       "latinName": "Pulveroboletus bembae",
       "identifiers": {
         "Wikidata": "Q7259749",
@@ -44666,6 +44904,24 @@
         "sporePrintColor:878156",
         "ecologicalType:mycorrhizal",
         "howEdible:edible"
+      ]
+    },
+    "Pulverolepiota petasiformis": {
+      "__lastScrape__": 1796691671873,
+      "latinName": "Pulverolepiota petasiformis",
+      "identifiers": {
+        "Wikidata": "Q135192825",
+        "CoL": "S43ST",
+        "iNaturalist": "1564981"
+      },
+      "morphologyTags": [
+        "hymeniumType:gills",
+        "capShape:campanulate",
+        "capShape:convex",
+        "whichGills:adnexed",
+        "whichGills:free",
+        "sporePrintColor:ffffff",
+        "howEdible:unknown"
       ]
     },
     "Pycnoporellus fulgens": {
@@ -44761,7 +45017,7 @@
       ]
     },
     "Pycnoporus sanguineus": {
-      "__lastScrape__": 1796583233765,
+      "__lastScrape__": 1796691407903,
       "latinName": "Pycnoporus sanguineus",
       "identifiers": {
         "Wikidata": "Q1316813",
@@ -44793,7 +45049,7 @@
       ]
     },
     "Pyrrhulomyces astragalinus": {
-      "__lastScrape__": 1796583102816,
+      "__lastScrape__": 1796690792845,
       "latinName": "Pholiota astragalina",
       "identifiers": {
         "Wikidata": "Q10658810",
@@ -44944,7 +45200,7 @@
       ]
     },
     "Ramaria gelatinosa": {
-      "__lastScrape__": 1796583254914,
+      "__lastScrape__": 1796691407333,
       "latinName": "Ramaria gelatinosa",
       "identifiers": {
         "Wikidata": "Q7289055",
@@ -44968,7 +45224,7 @@
       ]
     },
     "Ramaria myceliosa": {
-      "__lastScrape__": 1796623181789,
+      "__lastScrape__": 1796690835357,
       "latinName": "Ramaria myceliosa",
       "identifiers": {
         "Wikidata": "Q10648886",
@@ -45148,7 +45404,7 @@
       ]
     },
     "Retiboletus griseus": {
-      "__lastScrape__": 1796583113775,
+      "__lastScrape__": 1796690815782,
       "latinName": "Retiboletus griseus",
       "identifiers": {
         "Wikidata": "Q10651378",
@@ -45285,7 +45541,7 @@
       ]
     },
     "Rhizopogon roseolus": {
-      "__lastScrape__": 1796623257428,
+      "__lastScrape__": 1796691404005,
       "latinName": "Rhizopogon roseolus",
       "identifiers": {
         "Wikidata": "Q5351663",
@@ -45318,7 +45574,7 @@
       ]
     },
     "Rhodocollybia butyracea": {
-      "__lastScrape__": 1796583353586,
+      "__lastScrape__": 1796690858367,
       "latinName": "Rhodocollybia butyracea",
       "identifiers": {
         "Wikidata": "Q1018043",
@@ -45457,7 +45713,7 @@
       ]
     },
     "Rhodophana nitellina": {
-      "__lastScrape__": 1796583214003,
+      "__lastScrape__": 1796691403420,
       "latinName": "Rhodophana nitellina",
       "identifiers": {
         "Wikidata": "Q51954845",
@@ -45482,7 +45738,7 @@
       ]
     },
     "Rhodotus": {
-      "__lastScrape__": 1796623182435,
+      "__lastScrape__": 1796690835791,
       "latinName": "Rhodotus palmatus",
       "identifiers": {
         "Wikidata": "Q2580187",
@@ -45636,7 +45892,7 @@
       ]
     },
     "Rubroboletus eastwoodiae": {
-      "__lastScrape__": 1796583382686,
+      "__lastScrape__": 1796691420370,
       "latinName": "Rubroboletus eastwoodiae",
       "identifiers": {
         "Wikidata": "Q57832964",
@@ -45660,7 +45916,7 @@
       ]
     },
     "Rubroboletus esculentus": {
-      "__lastScrape__": 1796583242598,
+      "__lastScrape__": 1796690808675,
       "latinName": "Rubroboletus esculentus",
       "identifiers": {
         "Wikidata": "Q42955842",
@@ -45788,7 +46044,7 @@
       ]
     },
     "Rubroboletus rhodosanguineus": {
-      "__lastScrape__": 1796623253712,
+      "__lastScrape__": 1796691417194,
       "latinName": "Rubroboletus rhodosanguineus",
       "identifiers": {
         "Wikidata": "Q96775821",
@@ -45812,7 +46068,7 @@
       ]
     },
     "Rubroboletus rhodoxanthus": {
-      "__lastScrape__": 1796583136738,
+      "__lastScrape__": 1796690854077,
       "latinName": "Rubroboletus rhodoxanthus",
       "identifiers": {
         "Wikidata": "Q26203742",
@@ -45949,7 +46205,7 @@
       ]
     },
     "Russula aeruginea": {
-      "__lastScrape__": 1796623250092,
+      "__lastScrape__": 1796691433513,
       "latinName": "Russula aeruginea",
       "identifiers": {
         "Wikidata": "Q1323740",
@@ -45985,7 +46241,7 @@
       ]
     },
     "Russula albidula": {
-      "__lastScrape__": 1796583122423,
+      "__lastScrape__": 1796690831438,
       "latinName": "Russula albidula",
       "identifiers": {
         "Wikidata": "Q7382364",
@@ -46174,7 +46430,7 @@
       ]
     },
     "Russula benwooi": {
-      "__lastScrape__": 1796583401615,
+      "__lastScrape__": 1796691399854,
       "latinName": "Russula benwooii",
       "identifiers": {
         "Wikidata": "Q108332103",
@@ -46198,7 +46454,7 @@
       ]
     },
     "Russula betularum": {
-      "__lastScrape__": 1796583092648,
+      "__lastScrape__": 1796690780678,
       "latinName": "Russula betularum",
       "identifiers": {
         "Wikidata": "Q580098",
@@ -46339,7 +46595,7 @@
       ]
     },
     "Russula claroflava": {
-      "__lastScrape__": 1796583137031,
+      "__lastScrape__": 1796690854370,
       "latinName": "Russula claroflava",
       "identifiers": {
         "Wikidata": "Q1462183",
@@ -46372,7 +46628,7 @@
       ]
     },
     "Russula crassotunicata": {
-      "__lastScrape__": 1796583107374,
+      "__lastScrape__": 1796690805055,
       "latinName": "Russula crassotunicata",
       "identifiers": {
         "Wikidata": "Q20720732",
@@ -46530,7 +46786,7 @@
       ]
     },
     "Russula densifolia": {
-      "__lastScrape__": 1796583219405,
+      "__lastScrape__": 1796691413559,
       "latinName": "Russula densifolia",
       "identifiers": {
         "Wikidata": "Q1209460",
@@ -46562,7 +46818,7 @@
       ]
     },
     "Russula emetica": {
-      "__lastScrape__": 1796583103926,
+      "__lastScrape__": 1796690801547,
       "latinName": "Russula emetica",
       "identifiers": {
         "Wikidata": "Q614625",
@@ -46723,7 +46979,7 @@
       ]
     },
     "Russula gracillima": {
-      "__lastScrape__": 1796583218365,
+      "__lastScrape__": 1796691399586,
       "latinName": "Russula gracillima",
       "identifiers": {
         "Wikidata": "Q148100",
@@ -46754,7 +47010,7 @@
       ]
     },
     "Russula heterophylla": {
-      "__lastScrape__": 1796583121188,
+      "__lastScrape__": 1796690827968,
       "latinName": "Russula heterophylla",
       "identifiers": {
         "Wikidata": "Q1415480",
@@ -46877,7 +47133,7 @@
       ]
     },
     "Russula mustelina": {
-      "__lastScrape__": 1796623487190,
+      "__lastScrape__": 1796691426291,
       "latinName": "Russula mustelina",
       "identifiers": {
         "Wikidata": "Q352153",
@@ -46906,7 +47162,7 @@
       ]
     },
     "Russula nobilis": {
-      "__lastScrape__": 1796583378523,
+      "__lastScrape__": 1796691370512,
       "latinName": "Russula nobilis",
       "identifiers": {
         "Wikidata": "Q978751",
@@ -46937,7 +47193,7 @@
       ]
     },
     "Russula ochroleuca": {
-      "__lastScrape__": 1796583117885,
+      "__lastScrape__": 1796690824508,
       "latinName": "Russula ochroleuca",
       "identifiers": {
         "Wikidata": "Q206438",
@@ -47285,7 +47541,7 @@
       ]
     },
     "Russula vinosa": {
-      "__lastScrape__": 1796583130733,
+      "__lastScrape__": 1796690843815,
       "latinName": "Russula vinosa",
       "identifiers": {
         "Wikidata": "Q113988",
@@ -47321,7 +47577,7 @@
       ]
     },
     "Russula virescens": {
-      "__lastScrape__": 1796583099532,
+      "__lastScrape__": 1796690793860,
       "latinName": "Russula virescens",
       "identifiers": {
         "Wikidata": "Q677341",
@@ -47456,7 +47712,7 @@
       ]
     },
     "Saproamanita thiersii": {
-      "__lastScrape__": 1796623207305,
+      "__lastScrape__": 1796691407216,
       "latinName": "Saproamanita thiersii",
       "identifiers": {
         "Wikidata": "Q30327551",
@@ -47479,7 +47735,7 @@
       ]
     },
     "Saproamanita vittadinii": {
-      "__lastScrape__": 1796625370311,
+      "__lastScrape__": 1796691358084,
       "latinName": "Saproamanita vittadinii",
       "identifiers": {
         "Wikidata": "Q30327546",
@@ -47619,7 +47875,7 @@
       ]
     },
     "Sarcoscypha coccinea": {
-      "__lastScrape__": 1796583190646,
+      "__lastScrape__": 1796691391509,
       "latinName": "Sarcoscypha coccinea",
       "identifiers": {
         "Wikidata": "Q937345",
@@ -47650,7 +47906,7 @@
       ]
     },
     "Sarcoscypha dudleyi": {
-      "__lastScrape__": 1796583113409,
+      "__lastScrape__": 1796690817105,
       "latinName": "Sarcoscypha dudleyi",
       "identifiers": {
         "Wikidata": "Q4408677",
@@ -47798,7 +48054,7 @@
       ]
     },
     "Scleroderma areolatum": {
-      "__lastScrape__": 1796623225303,
+      "__lastScrape__": 1796691407790,
       "latinName": "Scleroderma areolatum",
       "identifiers": {
         "Wikidata": "Q448198",
@@ -47833,7 +48089,7 @@
       ]
     },
     "Scleroderma cepa": {
-      "__lastScrape__": 1796583112293,
+      "__lastScrape__": 1796690816008,
       "latinName": "Scleroderma cepa",
       "identifiers": {
         "Wikidata": "Q1611092",
@@ -48021,7 +48277,7 @@
       ]
     },
     "Serpula lacrymans": {
-      "__lastScrape__": 1796583126597,
+      "__lastScrape__": 1796690842555,
       "latinName": "Pseudomerulius aureus",
       "identifiers": {
         "Wikidata": "Q10510655",
@@ -48049,6 +48305,28 @@
         "stipeCharacter:not-applicable",
         "ecologicalType:saprotrophic",
         "howEdible:inedible"
+      ]
+    },
+    "Shaggy parasol": {
+      "__lastScrape__": 1796691673021,
+      "latinName": "Chlorophyllum sect. Rhacodium",
+      "identifiers": {
+        "Wikidata": "Q95493892",
+        "Wikispecies": "Chlorophyllum sect. Rhacodium",
+        "IndexFungorum": "823865",
+        "MycoBank": "823865",
+        "SpeciesFungorum": "823865"
+      },
+      "morphologyTags": [
+        "hymeniumType:gills",
+        "capShape:umbonate",
+        "capShape:convex",
+        "whichGills:free",
+        "stipeCharacter:ring",
+        "sporePrintColor:ffffff",
+        "ecologicalType:saprotrophic",
+        "howEdible:choice",
+        "howEdible:caution-not-recommended"
       ]
     },
     "Shiitake": {
@@ -48150,7 +48428,7 @@
       ]
     },
     "Spathularia flavida": {
-      "__lastScrape__": 1796623244512,
+      "__lastScrape__": 1796691425297,
       "latinName": "Spathularia flavida",
       "identifiers": {
         "Wikidata": "Q3914274",
@@ -48183,7 +48461,7 @@
       ]
     },
     "Sphagnurus paluster": {
-      "__lastScrape__": 1796583245669,
+      "__lastScrape__": 1796691375202,
       "latinName": "Tephrocybe palustris",
       "identifiers": {
         "Wikidata": "Q4355424",
@@ -48212,7 +48490,7 @@
       ]
     },
     "Staheliomyces": {
-      "__lastScrape__": 1796583093549,
+      "__lastScrape__": 1796690788422,
       "latinName": "Staheliomyces",
       "identifiers": {
         "Wikidata": "Q7596977",
@@ -48369,7 +48647,7 @@
       ]
     },
     "Strobilomyces foveatus": {
-      "__lastScrape__": 1796583411316,
+      "__lastScrape__": 1796691411034,
       "latinName": "Strobilomyces foveatus",
       "identifiers": {
         "Wikidata": "Q1947539",
@@ -48548,7 +48826,7 @@
       ]
     },
     "Stropharia coronilla": {
-      "__lastScrape__": 1796583209203,
+      "__lastScrape__": 1796691426718,
       "latinName": "Stropharia coronilla",
       "identifiers": {
         "Wikidata": "Q948394",
@@ -48581,7 +48859,7 @@
       ]
     },
     "Stropharia hornemannii": {
-      "__lastScrape__": 1796583130340,
+      "__lastScrape__": 1796691378421,
       "latinName": "Stropharia hornemannii",
       "identifiers": {
         "Wikidata": "Q334957",
@@ -48734,7 +49012,7 @@
       ]
     },
     "Suillellus queletii": {
-      "__lastScrape__": 1796583373120,
+      "__lastScrape__": 1796691426188,
       "latinName": "Suillellus queletii",
       "identifiers": {
         "Wikidata": "Q26203737",
@@ -48760,7 +49038,7 @@
       ]
     },
     "Suillus americanus": {
-      "__lastScrape__": 1796583116666,
+      "__lastScrape__": 1796690823655,
       "latinName": "Suillus americanus",
       "identifiers": {
         "Wikidata": "Q10683512",
@@ -48954,7 +49232,7 @@
       ]
     },
     "Suillus collinitus": {
-      "__lastScrape__": 1796583131685,
+      "__lastScrape__": 1796690850151,
       "latinName": "Suillus collinitus",
       "identifiers": {
         "Wikidata": "Q1855565",
@@ -49140,7 +49418,7 @@
       ]
     },
     "Suillus lakei": {
-      "__lastScrape__": 1796583229096,
+      "__lastScrape__": 1796691378270,
       "latinName": "Suillus lakei",
       "identifiers": {
         "Wikidata": "Q2523582",
@@ -49176,7 +49454,7 @@
       ]
     },
     "Suillus luteus": {
-      "__lastScrape__": 1796583098673,
+      "__lastScrape__": 1796690796428,
       "latinName": "Suillus luteus",
       "identifiers": {
         "Wikidata": "Q816730",
@@ -49324,7 +49602,7 @@
       ]
     },
     "Suillus pungens": {
-      "__lastScrape__": 1796583394142,
+      "__lastScrape__": 1796691391670,
       "latinName": "Suillus pungens",
       "identifiers": {
         "Wikidata": "Q7635502",
@@ -49351,7 +49629,7 @@
       ]
     },
     "Suillus quiescens": {
-      "__lastScrape__": 1796583097170,
+      "__lastScrape__": 1796690792717,
       "latinName": "Suillus quiescens",
       "identifiers": {
         "Wikidata": "Q7635501",
@@ -49493,7 +49771,7 @@
       ]
     },
     "Suillus variegatus": {
-      "__lastScrape__": 1796623247965,
+      "__lastScrape__": 1796691422829,
       "latinName": "Suillus variegatus",
       "identifiers": {
         "Wikidata": "Q1347128",
@@ -49524,7 +49802,7 @@
       ]
     },
     "Suillus viscidus": {
-      "__lastScrape__": 1796583112659,
+      "__lastScrape__": 1796690819872,
       "latinName": "Suillus viscidus",
       "identifiers": {
         "Wikidata": "Q1543795",
@@ -49676,7 +49954,7 @@
       ]
     },
     "Tephrocybe rancida": {
-      "__lastScrape__": 1796583214395,
+      "__lastScrape__": 1796691407466,
       "latinName": "Tephrocybe rancida",
       "identifiers": {
         "Wikidata": "Q3914315",
@@ -49708,7 +49986,7 @@
       ]
     },
     "Termitomyces titanicus": {
-      "__lastScrape__": 1796583127153,
+      "__lastScrape__": 1796690846649,
       "latinName": "Termitomyces titanicus",
       "identifiers": {
         "Wikidata": "Q7702895",
@@ -49844,7 +50122,7 @@
       ]
     },
     "Thaxterogaster purpurascens": {
-      "__lastScrape__": 1796583203123,
+      "__lastScrape__": 1796691382767,
       "latinName": "Cortinarius purpurascens",
       "identifiers": {
         "Wikidata": "Q2998122",
@@ -49876,7 +50154,7 @@
       ]
     },
     "Thaxterogaster riederi": {
-      "__lastScrape__": 1796583125951,
+      "__lastScrape__": 1796690843132,
       "latinName": "Thaxterogaster riederi",
       "identifiers": {
         "Wikidata": "Q115619908",
@@ -49997,7 +50275,7 @@
       ]
     },
     "Tomentellopsis rosannae": {
-      "__lastScrape__": 1796583259968,
+      "__lastScrape__": 1796691433704,
       "latinName": "Tomentellopsis rosannae",
       "identifiers": {
         "Wikidata": "Q128829676",
@@ -50010,7 +50288,7 @@
       "morphologyTags": ["hymeniumType:smooth"]
     },
     "Trametes betulina": {
-      "__lastScrape__": 1796583199247,
+      "__lastScrape__": 1796691371329,
       "latinName": "Trametes betulina",
       "identifiers": {
         "Wikidata": "Q108438387",
@@ -50033,7 +50311,7 @@
       ]
     },
     "Trametes elegans": {
-      "__lastScrape__": 1796583089678,
+      "__lastScrape__": 1796691350710,
       "latinName": "Lenzites elegans",
       "identifiers": {
         "Wikidata": "Q8007721",
@@ -50209,7 +50487,7 @@
       ]
     },
     "Tremella fuciformis": {
-      "__lastScrape__": 1796583364876,
+      "__lastScrape__": 1796691383717,
       "latinName": "Tremella fuciformis",
       "identifiers": {
         "Wikidata": "Q1309195",
@@ -50241,7 +50519,7 @@
       ]
     },
     "Tremella mesenterica": {
-      "__lastScrape__": 1796583088960,
+      "__lastScrape__": 1796690781098,
       "latinName": "Tremella mesenterica",
       "identifiers": {
         "Wikidata": "Q19733",
@@ -50404,7 +50682,7 @@
       ]
     },
     "Trichoglossum hirsutum": {
-      "__lastScrape__": 1796583403484,
+      "__lastScrape__": 1796691413930,
       "latinName": "Trichoglossum hirsutum",
       "identifiers": {
         "Wikidata": "Q2010771",
@@ -50437,7 +50715,7 @@
       ]
     },
     "Tricholoma aestuans": {
-      "__lastScrape__": 1796583103739,
+      "__lastScrape__": 1796690808465,
       "latinName": "Tricholoma aestuans",
       "identifiers": {
         "Wikidata": "Q10430335",
@@ -50587,7 +50865,7 @@
       ]
     },
     "Tricholoma arvernense": {
-      "__lastScrape__": 1796583184085,
+      "__lastScrape__": 1796691399378,
       "latinName": "Tricholoma arvernense",
       "identifiers": {
         "Wikidata": "Q10543386",
@@ -50735,7 +51013,7 @@
       ]
     },
     "Tricholoma caligatum": {
-      "__lastScrape__": 1796623243948,
+      "__lastScrape__": 1796691430267,
       "latinName": "Tricholoma caligatum",
       "identifiers": {
         "Wikidata": "Q3998692",
@@ -50768,7 +51046,7 @@
       ]
     },
     "Tricholoma columbetta": {
-      "__lastScrape__": 1796583118059,
+      "__lastScrape__": 1796690831748,
       "latinName": "Tricholoma columbetta",
       "identifiers": {
         "Wikidata": "Q2640522",
@@ -50921,7 +51199,7 @@
       ]
     },
     "Tricholoma fracticum": {
-      "__lastScrape__": 1796583212750,
+      "__lastScrape__": 1796691413789,
       "latinName": "Tricholoma fracticum",
       "identifiers": {
         "Wikidata": "Q10702809",
@@ -50951,7 +51229,7 @@
       ]
     },
     "Tricholoma fulvum": {
-      "__lastScrape__": 1796583136214,
+      "__lastScrape__": 1796691379394,
       "latinName": "Tricholoma fulvum",
       "identifiers": {
         "Wikidata": "Q2062226",
@@ -51069,7 +51347,7 @@
       ]
     },
     "Tricholoma murrillianum": {
-      "__lastScrape__": 1796583378929,
+      "__lastScrape__": 1796691433340,
       "latinName": "Tricholoma murrillianum",
       "identifiers": {
         "Wikidata": "Q47457425",
@@ -51094,7 +51372,7 @@
       ]
     },
     "Tricholoma nigrum": {
-      "__lastScrape__": 1796583132538,
+      "__lastScrape__": 1796690857714,
       "latinName": "Tricholoma nigrum",
       "identifiers": {
         "Wikidata": "Q7840805",
@@ -51246,7 +51524,7 @@
       ]
     },
     "Tricholoma portentosum": {
-      "__lastScrape__": 1796583241445,
+      "__lastScrape__": 1796691366949,
       "latinName": "Tricholoma portentosum",
       "identifiers": {
         "Wikidata": "Q261047",
@@ -51399,7 +51677,7 @@
       ]
     },
     "Tricholoma subannulatum": {
-      "__lastScrape__": 1796623462365,
+      "__lastScrape__": 1796691408238,
       "latinName": "Tricholoma subannulatum",
       "identifiers": {
         "Wikidata": "Q105068296",
@@ -51424,7 +51702,7 @@
       ]
     },
     "Tricholoma sulphureum": {
-      "__lastScrape__": 1796583131261,
+      "__lastScrape__": 1796690854267,
       "latinName": "Tricholoma sulphureum",
       "identifiers": {
         "Wikidata": "Q583388",
@@ -51611,7 +51889,7 @@
       ]
     },
     "Tricholoma virgatum": {
-      "__lastScrape__": 1796583127573,
+      "__lastScrape__": 1796690850650,
       "latinName": "Tricholoma virgatum",
       "identifiers": {
         "Wikidata": "Q594027",
@@ -51754,7 +52032,7 @@
       ]
     },
     "Tricholomopsis rutilans": {
-      "__lastScrape__": 1796583251604,
+      "__lastScrape__": 1796691426074,
       "latinName": "Tricholomopsis rutilans",
       "identifiers": {
         "Wikidata": "Q977364",
@@ -51789,7 +52067,7 @@
       ]
     },
     "Trogia venenata": {
-      "__lastScrape__": 1796583190483,
+      "__lastScrape__": 1796691391138,
       "latinName": "Trogia venenata",
       "identifiers": {
         "Wikidata": "Q15637423",
@@ -51805,7 +52083,7 @@
       "morphologyTags": ["hymeniumType:gills", "ecologicalType:saprotrophic", "howEdible:deadly"]
     },
     "Tubaria conspersa": {
-      "__lastScrape__": 1796583093185,
+      "__lastScrape__": 1796690793138,
       "latinName": "Tubaria conspersa",
       "identifiers": {
         "Wikidata": "Q10431205",
@@ -51964,7 +52242,7 @@
       ]
     },
     "Tuber gibbosum": {
-      "__lastScrape__": 1796583357846,
+      "__lastScrape__": 1796691387546,
       "latinName": "Tuber gibbosum",
       "identifiers": {
         "Wikidata": "Q7850810",
@@ -52125,7 +52403,7 @@
       ]
     },
     "Turbinellus floccosus": {
-      "__lastScrape__": 1796623233633,
+      "__lastScrape__": 1796691404565,
       "latinName": "Turbinellus floccosus",
       "identifiers": {
         "Wikidata": "Q54370385",
@@ -52152,7 +52430,7 @@
       ]
     },
     "Turbinellus kauffmanii": {
-      "__lastScrape__": 1796583094394,
+      "__lastScrape__": 1796690796810,
       "latinName": "Turbinellus kauffmanii",
       "identifiers": {
         "Wikidata": "Q56556387",
@@ -52292,7 +52570,7 @@
       ]
     },
     "Tylopilus plumbeoviolaceus": {
-      "__lastScrape__": 1796583388436,
+      "__lastScrape__": 1796691403750,
       "latinName": "Tylopilus plumbeoviolaceus",
       "identifiers": {
         "Wikidata": "Q7860276",
@@ -52319,7 +52597,7 @@
       ]
     },
     "Tylopilus tabacinus": {
-      "__lastScrape__": 1796583123105,
+      "__lastScrape__": 1796690846798,
       "latinName": "Tylopilus tabacinus",
       "identifiers": {
         "Wikidata": "Q4051901",
@@ -52471,7 +52749,7 @@
       ]
     },
     "Verpa conica": {
-      "__lastScrape__": 1796623254130,
+      "__lastScrape__": 1796691422456,
       "latinName": "Verpa conica",
       "identifiers": {
         "Wikidata": "Q1417061",
@@ -52501,7 +52779,7 @@
       ]
     },
     "Volvariella bombycina": {
-      "__lastScrape__": 1796583109060,
+      "__lastScrape__": 1796690820829,
       "latinName": "Volvariella bombycina",
       "identifiers": {
         "Wikidata": "Q1654979",
@@ -52658,7 +52936,7 @@
       ]
     },
     "Volvopluteus asiaticus": {
-      "__lastScrape__": 1796623456751,
+      "__lastScrape__": 1796691382449,
       "latinName": "Volvopluteus asiaticus",
       "identifiers": {
         "Wikidata": "Q16760245",
@@ -52832,7 +53110,7 @@
       ]
     },
     "Xerocomellus diffractus": {
-      "__lastScrape__": 1796583257063,
+      "__lastScrape__": 1796691379108,
       "latinName": "Xerocomellus diffractus",
       "identifiers": {
         "Wikidata": "Q108479599",
@@ -52854,7 +53132,7 @@
       ]
     },
     "Xerocomellus dryophilus": {
-      "__lastScrape__": 1796583122866,
+      "__lastScrape__": 1796690846953,
       "latinName": "Xerocomellus dryophilus",
       "identifiers": {
         "Wikidata": "Q64785375",
@@ -53001,7 +53279,7 @@
       ]
     },
     "Xeromphalina cauticinalis": {
-      "__lastScrape__": 1796583256022,
+      "__lastScrape__": 1796691396196,
       "latinName": "Xeromphalina cauticinalis",
       "identifiers": {
         "Wikidata": "Q10432608",
@@ -53035,7 +53313,7 @@
       ]
     },
     "Xeromphalina setulipes": {
-      "__lastScrape__": 1796583088251,
+      "__lastScrape__": 1796690784382,
       "latinName": "Xeromphalina setulipes",
       "identifiers": {
         "Wikidata": "Q8043871",
@@ -53179,7 +53457,7 @@
       ]
     },
     "Xylaria polymorpha": {
-      "__lastScrape__": 1796583354547,
+      "__lastScrape__": 1796691395400,
       "latinName": "Xylaria polymorpha",
       "identifiers": {
         "Wikidata": "Q241408",
@@ -53216,7 +53494,7 @@
       ]
     },
     "Zhuliangomyces illinitus": {
-      "__lastScrape__": 1796583117506,
+      "__lastScrape__": 1796690835092,
       "latinName": "Zhuliangomyces illinitus",
       "identifiers": {
         "Wikidata": "Q104862057",
