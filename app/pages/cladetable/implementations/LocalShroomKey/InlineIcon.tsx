@@ -23,7 +23,7 @@ const InlineIcon = ({ altText, className, fallback, path, title }: Props) => {
     fallback
   ) : (
     <Wrapper className={className} title={title}>
-      <img alt={altText || title} onError={handleNoImage} src={path} />
+      <img alt={altText || title} crossOrigin="anonymous" onError={handleNoImage} src={path} />
     </Wrapper>
   );
 };
