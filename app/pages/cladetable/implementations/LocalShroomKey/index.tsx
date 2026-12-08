@@ -15,6 +15,7 @@ import FiltersForm from './DiagnosticFeaturesFiltersForm';
 import useDiagnosticFeaturesFilters from './useDiagnosticFeaturesFilters';
 import { makePredefinedColumn } from './utils/column-rendering';
 import { prettyCoord } from './utils/common';
+import ProjectDescription from './ProjectDescription';
 
 const CoordinateActions = styled.form`
   display: flex;
@@ -136,6 +137,7 @@ const LocalShroomKey = () => {
           )}
         </ActionArea>
       )}
+      <ProjectDescription />
     </>
   );
 };
