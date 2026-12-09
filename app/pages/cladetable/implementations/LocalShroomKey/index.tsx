@@ -23,6 +23,11 @@ const CoordinateActions = styled.form`
    flex-wrap: wrap;
    gap: 1rem;
   margin-top: 1rem;
+
+  & > .input.number {
+    min-width: 6rem;
+    &:nth-of-type(3) { min-width: 3.5rem; }
+  }
 `;
 
 const DEFAULT_CITIES = [
@@ -61,6 +66,7 @@ const LocalShroomKey = () => {
 
   const [latitude, setLatitude] = useState(defaultOfTheDay[0]);
   const [longitude, setLongitude] = useState(defaultOfTheDay[1]);
+  const [radius, setRadius] = useState(30);
 
   const handleFindMy = useCallback(() => {
     if (!('geolocation' in navigator)) return console.warn('Geolocation is not supported');
@@ -76,13 +82,14 @@ const LocalShroomKey = () => {
     const { csv, newick, tallies } = await withInMemoryCache(
       generateMycomorphboxViz,
       latitude,
-      longitude
+      longitude,
+      { radius }
     );
 
     setCsv(csv);
     setNewick(newick);
     setTallies(tallies);
-  }, [latitude, longitude]);
+  }, [latitude, longitude, radius]);
 
   const { toggles, handleToggle } = useDiagnosticFeaturesFilters();
 
@@ -101,23 +108,31 @@ const LocalShroomKey = () => {
           kind="number"
           label="Latitude"
           name="latitude"
-          step="any"
+          onChange={e => setLatitude(Number(e.target.value) || 0)}
+          step="0.001"
           type="number"
           value={latitude}
-          onChange={e => setLatitude(Number(e.target.value) || 0)}
         />
         <Input
           kind="number"
           label="Longitude"
           name="longitude"
-          step="any"
+          onChange={e => setLongitude(Number(e.target.value) || 0)}
+          step="0.001"
           type="number"
           value={longitude}
-          onChange={e => setLongitude(Number(e.target.value) || 0)}
         />
         <Button kind="secondary" onClick={handleFindMy} type="button">
           Find My Location
         </Button>
+        <Input
+          kind="number"
+          label="Radius (km)"
+          name="longitude"
+          onChange={e => setRadius(Number(e.target.value) || 0)}
+          type="number"
+          value={radius}
+        />
         <Button>Submit</Button>
       </CoordinateActions>
       {csv && newick && <FiltersForm csv={csv} handleToggle={handleToggle} toggles={toggles} />}

@@ -42,8 +42,8 @@ const Page = styled.div`
      border-bottom: 4px double var(--clr-line);
     padding: 1rem;
     width: 100%;
-     max-width: min(90ch, calc(100vw - 4rem));
-     min-width: 250px;
+     max-width: min(90ch, calc(100vw));
+     min-width: 300px;
   }
 
   & > main {
@@ -51,6 +51,12 @@ const Page = styled.div`
      flex-direction: column;
      gap: 1rem;
     min-height: 50vh;
+
+    & > .implementation-wrapper:not(.isnt-active) {
+      display: flex;
+       flex-direction: column;
+       gap: 1rem;
+    }
   }
 
   & > footer {
@@ -153,7 +159,10 @@ const CladeTablePage = () => {
           ))}
         </ImplementationSelector>
         {Object.entries(IMPLEMENTATIONS).map(([key, props]) => (
-          <div key={key} className={key === selectedKey ? undefined : 'isnt-active'}>
+          <div
+            key={key}
+            className={`implementation-wrapper ${key === selectedKey ? undefined : 'isnt-active'}`}
+          >
             <props.component />
           </div>
         ))}

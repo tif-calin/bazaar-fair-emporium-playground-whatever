@@ -9,6 +9,15 @@ My goal here is to create a reusable component that renders such visualizations.
 
 ## LOG
 
+### 2026-12-09
+A year later. Forgot about the logs. Since then I:
+- Refactored so you can choose a implementation/toy to try out. Right now there's two: LocalShroomKey and SpeciesRelativeSnapshot
+  - LocalShroomKey grabs the nearest fungi species near you (using iNaturalist) and maps them to OTOL to create a cladogram. I also scraped all the Wikipedia pages with Mycomorphboxes to display identifying features of local mushrooms
+  - SpeciesRelativesSnapshot was the original toy this was supposed to be focused on
+  - BuildYourOwn is not yet implemented but is meant to use `FromNewickAndCsv` to let you display whatever you want using just a newick and a csv.
+- I also used `FromNewickAndCsv` to build `LocalShroomKey` but it turned into a bit of a leaky abstraction once I needed custom cell rendering logic.
+- I've also
+
 ### 2025-12-03
 Actually I've decided to put this project on hold a little bit. I created a new component called `FromNewickAndCsv` that... renders a diagram from just a newick string and a csv string. I added some default data that I think displays a great use-case for this tool. Something I can present and deploy but won't expose any APIs it calls to potential spam #just[localfirstsoftware](https://lofi.so/)problems.
 

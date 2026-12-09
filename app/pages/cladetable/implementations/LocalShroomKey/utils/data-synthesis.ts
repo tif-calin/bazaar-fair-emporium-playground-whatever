@@ -45,6 +45,7 @@ const ottidsThatCauseErrors = new Set([
   '466871', // Tremellodendropsis tuberosa (ashen coral)
   '620435', // Nidulariaceae (bird's nest fungi)
   '687148', // Trichaptum biforme (violet-toothed polypore)
+  '717391', // Plicaturopsis crispa (crimped gill)
 ]);
 
 /**

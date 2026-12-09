@@ -41,6 +41,7 @@ const InputStyled = styled.div<{ gridSpan: number }>`
      left: 0.5rem;
     transition: all 0.15s ease-in-out;
      transition-property: top, left, color;
+    white-space: nowrap;
     z-index: 1;
   }
 
@@ -54,6 +55,7 @@ const InputStyled = styled.div<{ gridSpan: number }>`
      border-radius: var(--msr-radius);
     flex-grow: 1;
     line-height: 1.25;
+    max-width: 100%;
     outline: none;
     padding: 0.25rem 0.5rem;
     z-index: 1;
@@ -104,7 +106,7 @@ const Input = (props: Props) => {
   const id = useId();
 
   return (
-    <InputStyled gridSpan={gridSpan} className={status}>
+    <InputStyled gridSpan={gridSpan} className={`input ${inputProps.kind} ${status}`}>
       {inputProps.kind === 'number' && <input id={id} placeholder="&nbsp;" {...inputProps} />}
       {inputProps.kind === 'select' && (
         <select id={id} {...inputProps}>

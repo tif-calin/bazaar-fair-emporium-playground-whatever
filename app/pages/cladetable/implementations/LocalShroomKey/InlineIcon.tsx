@@ -23,7 +23,13 @@ const InlineIcon = ({ altText, className, fallback, path, title }: Props) => {
     fallback
   ) : (
     <Wrapper className={className} title={title}>
-      <img alt={altText || title} crossOrigin="anonymous" onError={handleNoImage} src={path} />
+      <img
+        alt={altText || title}
+        // TODO: this breaks the older photos hosted on static.inaturalist.org/photos/
+        crossOrigin="anonymous"
+        onError={handleNoImage}
+        src={path}
+      />
     </Wrapper>
   );
 };
