@@ -11,6 +11,15 @@ const ScrollContainer = styled.div`
   display: flex;
   overflow-y: hidden;
   padding: 2px 0;
+
+  // TODO: better dark mode solution. Maybe an option in Settings
+  --clr-bg: var(--color-offwhite);
+  --clr-fg: var(--color-white);
+  --clr-txt: var(--color-offblack);
+  --clr-line: var(--color-black);
+
+  background-color: var(--clr-bg);
+  color: var(--clr-txt);
 `;
 
 type Props = {
