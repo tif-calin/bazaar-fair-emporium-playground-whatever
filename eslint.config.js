@@ -25,7 +25,24 @@ export default defineConfig([
         { argsIgnorePattern: '^_', caughtErrorsIgnorePattern: '^_', varsIgnorePattern: '^_' },
       ],
       'max-len': ['warn', { code: 100 }],
-      'react-refresh/only-export-components': ['warn', { allowConstantExport: true }],
+      'react-refresh/only-export-components': [
+        'warn',
+        {
+          allowConstantExport: true,
+          /* React Router route module exports */
+          allowExportNames: [
+            'action',
+            'clientAction',
+            'clientLoader',
+            'handle',
+            'headers',
+            'links',
+            'loader',
+            'meta',
+            'shouldRevalidate',
+          ],
+        },
+      ],
       'react-hooks/exhaustive-deps': 'error',
     },
   },
