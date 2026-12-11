@@ -4,7 +4,7 @@
   "version": "0.2.2",
   "type": "module",
   "scripts": {
-    "build": "react-router typegen && tsc -b && vite build",
+    "build": "react-router typegen && tsc -b && react-router build",
     "dev": "vite",
     "lint": "eslint .",
     "preview": "vite preview",
