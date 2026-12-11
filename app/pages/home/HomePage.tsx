@@ -1,8 +1,7 @@
-import React from "react";
-import { styled } from "@linaria/react";
-import RainbowText from "~/components/RainbowText";
-import { PAGES } from "~/routes";
-import { Link } from "react-router";
+import { styled } from '@linaria/react';
+import RainbowText from '~/components/RainbowText';
+import { PAGES } from '~/routes';
+import { Link } from 'react-router';
 
 const Page = styled.div`
   display: flex;
@@ -26,9 +25,6 @@ const Page = styled.div`
   & > main {
     flex-grow: 1;
 
-    --shadow-color: 0deg 0% 80%;
-    box-shadow: var(--shadow-inset-medium), inset 0 0 2px hsl(var(--shadow-color));
-
     & ul.page-list {
       list-style: disc;
       margin-left: 1rem;
@@ -38,7 +34,7 @@ const Page = styled.div`
 
 type Props = {};
 
-const HomePage = (_: Props): React.ReactElement => {
+const HomePage = (_: Props) => {
   return (
     <>
       <Page>
