@@ -19,9 +19,18 @@ export const MORPHOLOGY_CATEGORIES = [
 export type MorphologyCategory = (typeof MORPHOLOGY_CATEGORIES)[number];
 export type MorphologyTag = `${MorphologyCategory}:${string}`;
 type MycomorphboxData = {
+  __version__: '0.3';
+  __lastTaxaListScrape__: number | undefined;
+  taxaList: string[];
+  taxaToSkip: string[];
   pages: Record<
     string,
-    { latinName: string; identifiers: Record<string, string>; morphologyTags: MorphologyTag[] }
+    {
+      __lastScrape__: number;
+      identifiers: Record<string, Record<string, string>>;
+      latinName: string;
+      morphologyTags: string[];
+    }
   >;
 };
 
@@ -93,7 +102,7 @@ export const generateMycomorphboxViz = async (
     /** Console logs the most observed iNat fungi species not included in this. */
     logMissingSpecies: true,
     perPage: 200,
-    radius: 30,
+    radius: 20,
     trimSingleParents: true,
     ...options,
   };
@@ -123,9 +132,9 @@ export const generateMycomorphboxViz = async (
 
       // sometimes the accepted latin name is different from the page name
       if ([k, p.latinName].some(s => speciesNearMe.has(s))) inatMatch = true;
-      if (speciesNearMeById.has(p.identifiers['iNaturalist'])) inatMatch = true;
+      if (speciesNearMeById.has(p.identifiers[p.latinName]['iNaturalist'])) inatMatch = true;
 
-      const ottid = p.identifiers['Open Tree of Life'];
+      const ottid = p.identifiers[p.latinName]['Open Tree of Life'];
       if (!ottid) {
         if (inatMatch) console.log(`No Open Tree of Life ID for ${p.latinName}`, p);
         return false;
@@ -135,13 +144,14 @@ export const generateMycomorphboxViz = async (
       return inatMatch;
     })
     .map(([k, s]) => {
-      const inatid = s.identifiers['iNaturalist'];
+      const primaryWikidataEntry = s.identifiers[s.latinName];
+      const inatid = primaryWikidataEntry['iNaturalist'];
       const inatEntry = inatData.results.find(
         res => `${res.taxon.id}` === inatid || [k, s.latinName].includes(res.taxon.name)
       );
 
       const row = {
-        ottid: s.identifiers['Open Tree of Life'],
+        ottid: primaryWikidataEntry['Open Tree of Life'],
         name: s.latinName,
         ...objectFromEntries(
           MORPHOLOGY_CATEGORIES.map(colKey => [
